@@ -90,6 +90,22 @@ export const POST: APIRoute = async ({ request }) => {
     formData.forEach((value, key) => {
       if (typeof value === 'string') payload[key] = value;
     });
+    delete payload['g-recaptcha-response'];
+    delete payload['bot-field'];
+
+    // Para GoHighLevel: origen del contacto y una nota legible con lo que escribió.
+    payload.source = 'Sitio web: /contactus';
+    payload.details = [
+      'Formulario: /contactus',
+      `Asunto: ${getString(formData, 'subject')}`,
+      `Mensaje: ${getString(formData, 'message')}`,
+      getString(formData, 'landing_page') ? `Página: ${getString(formData, 'landing_page')}` : '',
+      getString(formData, 'utm_source')
+        ? `UTM: ${['utm_source', 'utm_medium', 'utm_campaign'].map((k) => getString(formData, k)).filter(Boolean).join(' / ')}`
+        : '',
+    ]
+      .filter(Boolean)
+      .join('\n');
 
     const webhookUrl = import.meta.env.CONTACT_WEBHOOK_URL as string | undefined;
     if (!webhookUrl) {
