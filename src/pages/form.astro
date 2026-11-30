@@ -624,7 +624,8 @@ import Ga4 from '../components/Ga4.astro';
                 <h2 class="step-title" data-es="Información de Contacto" data-en="Contact Information">Información de Contacto</h2>
                 <p class="step-description" data-es="Por favor proporciona tus datos de contacto para que podamos comunicarnos contigo." data-en="Please provide your contact details so we can get in touch with you.">Por favor proporciona tus datos de contacto para que podamos comunicarnos contigo.</p>
                 
-                <form id="contactForm" action="/send-email.php" method="POST" data-send-email-url="https://www.brokerlenders.com/send-email.php">
+                <form id="contactForm" action="/api/form-submit" method="POST" data-send-email-url="/api/form-submit">
+                    <input type="text" id="website" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
                     <div class="form-group">
                         <label class="form-label" for="fullName" data-es="Nombre Completo *" data-en="Full Name *">Nombre Completo *</label>
                         <input type="text" id="fullName" name="name" class="form-input" required>
@@ -753,7 +754,7 @@ import Ga4 from '../components/Ga4.astro';
             phone: ''
         };
         let currentLanguage = 'es'; // Default to Spanish
-        let sendEmailUrl = '/send-email.php';
+        let sendEmailUrl = '/api/form-submit';
 
         // Initialize when DOM is loaded
         document.addEventListener('DOMContentLoaded', function() {
@@ -800,7 +801,7 @@ import Ga4 from '../components/Ga4.astro';
                     method: 'POST',
                     headers: { 'Content-Type': 'application/json' },
                     cache: 'no-store',
-                    body: JSON.stringify({ name, phone, updatesConsent: updates, language: currentLanguage })
+                    body: JSON.stringify({ name, phone, updatesConsent: updates, language: currentLanguage, website: document.getElementById('website').value, landing_page: location.href })
                 });
 
                 const responseText = await response.text();
@@ -825,7 +826,7 @@ import Ga4 from '../components/Ga4.astro';
                         showStep(2);
                     }, 1200);
                 } else {
-                    // El envío no está configurado (send-email.php no existe en Vercel).
+                    // El envío falló (webhook sin configurar o caído).
                     // El detalle técnico va a la consola; a la persona se le da otra vía
                     // para no perder el lead: WhatsApp con sus datos ya escritos, o llamar.
                     console.error('Form delivery failed:', response.status, responseText.slice(0, 200));
