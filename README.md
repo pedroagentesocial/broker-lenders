@@ -133,6 +133,7 @@ no aparece en el header a propósito.
 | `delayed-financing-after-cash-purchase` | 2026-11-30 |
 | `va-streamline-refinance-irrrl` | 2026-12-01 |
 | `buying-a-home-without-a-credit-score` | 2026-12-01 |
+| `buying-a-home-with-an-adu` | 2026-12-02 |
 
 Todas las fechas usan `T13:00:00Z` (7am hora de Utah). Para mover un artículo basta con
 cambiar `publishDate` en el archivo `en/` — no hace falta redeploy si ya está en producción.
