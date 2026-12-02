@@ -2,6 +2,7 @@
 import Layout from '../../layouts/Layout.astro';
 import BlogLegal from '../../components/blog/BlogLegal.astro';
 import BlogPager from '../../components/BlogPager.astro';
+import BlogFilters from '../../components/BlogFilters.astro';
 import '../../styles/blog.css';
 import { resolveLang, withLang } from '../../lib/lang';
 import { getPublishedPosts, formatDate } from '../../lib/blog';
@@ -16,6 +17,16 @@ const t = ui(lang);
 
 const posts = await getPublishedPosts(lang);
 const [featured, ...rest] = posts;
+
+/* Categorías para los filtros (las más usadas primero) y texto de búsqueda
+   normalizado (minúsculas, sin acentos) de cada tarjeta. */
+const catCounts = new Map<string, number>();
+posts.forEach((p) => catCounts.set(p.entry.data.category, (catCounts.get(p.entry.data.category) ?? 0) + 1));
+const categories = [...catCounts].map(([name, count]) => ({ name, count })).sort((a, b) => b.count - a.count);
+const norm = (s: string) =>
+  s.toLowerCase().normalize('NFD').replace(/\p{M}/gu, '').replace(/\s+/g, ' ').trim();
+const searchText = (p: (typeof posts)[number]) =>
+  norm([p.entry.data.title, p.entry.data.description, p.entry.data.category, p.entry.data.keywords ?? ''].join(' '));
 
 const SITE_URL = 'https://www.brokerlenders.com';
 
@@ -83,6 +94,14 @@ const breadcrumbJsonLd = {
     </div>
   </section>
 
+  {posts.length > 0 && (
+    <section class="pb-4">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <BlogFilters locale={lang === 'es' ? 'es' : 'en'} categories={categories} total={posts.length} />
+      </div>
+    </section>
+  )}
+
   {posts.length === 0 && (
     <section class="pb-20">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -96,7 +115,7 @@ const breadcrumbJsonLd = {
   <div data-blog-grid>
   <!-- Artículo destacado -->
   {featured && (
-    <section class="pb-12" data-blog-card>
+    <section class="pb-12" data-blog-card data-category={featured.entry.data.category} data-search={searchText(featured)}>
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <a
           href={withLang(`/blog/${featured.slug}/`, lang)}
@@ -134,6 +153,8 @@ const breadcrumbJsonLd = {
           {rest.map((post) => (
             <a
               data-blog-card
+              data-category={post.entry.data.category}
+              data-search={searchText(post)}
               href={withLang(`/blog/${post.slug}/`, lang)}
               class="group flex flex-col rounded-3xl border border-gray-200 p-7 transition-colors hover:border-gray-900"
             >
