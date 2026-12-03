@@ -135,6 +135,7 @@ no aparece en el header a propósito.
 | `buying-a-home-without-a-credit-score` | 2026-12-01 |
 | `collections-and-charge-offs` | 2026-12-02 |
 | `buying-a-home-with-an-adu` | 2026-12-02 |
+| `buying-a-flipped-house` | 2026-12-03 |
 
 Todas las fechas usan `T13:00:00Z` (7am hora de Utah). Para mover un artículo basta con
 cambiar `publishDate` en el archivo `en/` — no hace falta redeploy si ya está en producción.
