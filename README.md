@@ -138,6 +138,7 @@ no aparece en el header a propósito.
 | `buying-a-flipped-house` | 2026-12-03 |
 | `section-8-homeownership-vouchers` | 2026-12-03 |
 | `mortgage-reserves` | 2026-12-04 |
+| `appraisal-waivers` | 2026-12-04 |
 
 Todas las fechas usan `T13:00:00Z` (7am hora de Utah). Para mover un artículo basta con
 cambiar `publishDate` en el archivo `en/` — no hace falta redeploy si ya está en producción.
