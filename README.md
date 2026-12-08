@@ -141,6 +141,7 @@ no aparece en el header a propósito.
 | `appraisal-waivers` | 2026-12-04 |
 | `mortgage-recasting` | 2026-12-07 |
 | `buying-from-a-family-member` | 2026-12-07 |
+| `escrow-shortage-and-surplus` | 2026-12-08 |
 
 Todas las fechas usan `T13:00:00Z` (7am hora de Utah). Para mover un artículo basta con
 cambiar `publishDate` en el archivo `en/` — no hace falta redeploy si ya está en producción.
