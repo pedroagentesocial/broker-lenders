@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-04",
   "maxPoints": 90,
   "source": {
     "name": "ICE Mortgage Technology (Optimal Blue) — OBMMI",
@@ -9,67 +9,6 @@
     "note": "Promedio nacional. No es una cotizacion: tu tasa depende de importe, LTV, plazo y perfil crediticio."
   },
   "points": [
-    {
-      "date": "2026-07-24",
-      "states": {
-        "utah": {
-          "30-year-fixed": 6.647,
-          "15-year-fixed": 5.958,
-          "30-year-fha": 6.488,
-          "30-year-va": 6.285,
-          "30-year-usda": 6.479,
-          "30-year-jumbo": 6.74
-        },
-        "idaho": {
-          "30-year-fixed": 6.647,
-          "15-year-fixed": 5.958,
-          "30-year-fha": 6.488,
-          "30-year-va": 6.285,
-          "30-year-usda": 6.479,
-          "30-year-jumbo": 6.74
-        },
-        "nevada": {
-          "30-year-fixed": 6.647,
-          "15-year-fixed": 5.958,
-          "30-year-fha": 6.488,
-          "30-year-va": 6.285,
-          "30-year-usda": 6.479,
-          "30-year-jumbo": 6.74
-        },
-        "california": {
-          "30-year-fixed": 6.647,
-          "15-year-fixed": 5.958,
-          "30-year-fha": 6.488,
-          "30-year-va": 6.285,
-          "30-year-usda": 6.479,
-          "30-year-jumbo": 6.74
-        },
-        "texas": {
-          "30-year-fixed": 6.647,
-          "15-year-fixed": 5.958,
-          "30-year-fha": 6.488,
-          "30-year-va": 6.285,
-          "30-year-usda": 6.479,
-          "30-year-jumbo": 6.74
-        },
-        "florida": {
-          "30-year-fixed": 6.647,
-          "15-year-fixed": 5.958,
-          "30-year-fha": 6.488,
-          "30-year-va": 6.285,
-          "30-year-usda": 6.479,
-          "30-year-jumbo": 6.74
-        },
-        "colorado": {
-          "30-year-fixed": 6.647,
-          "15-year-fixed": 5.958,
-          "30-year-fha": 6.488,
-          "30-year-va": 6.285,
-          "30-year-usda": 6.479,
-          "30-year-jumbo": 6.74
-        }
-      }
-    },
     {
       "date": "2026-07-27",
       "states": {
@@ -5496,6 +5435,67 @@
           "30-year-va": 6.892,
           "30-year-usda": 6.959,
           "30-year-jumbo": 7.414
+        }
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "states": {
+        "utah": {
+          "30-year-fixed": 7.2,
+          "15-year-fixed": 6.437,
+          "30-year-fha": 7.014,
+          "30-year-va": 6.982,
+          "30-year-usda": 7.028,
+          "30-year-jumbo": 7.257
+        },
+        "idaho": {
+          "30-year-fixed": 7.2,
+          "15-year-fixed": 6.437,
+          "30-year-fha": 7.014,
+          "30-year-va": 6.982,
+          "30-year-usda": 7.028,
+          "30-year-jumbo": 7.257
+        },
+        "nevada": {
+          "30-year-fixed": 7.2,
+          "15-year-fixed": 6.437,
+          "30-year-fha": 7.014,
+          "30-year-va": 6.982,
+          "30-year-usda": 7.028,
+          "30-year-jumbo": 7.257
+        },
+        "california": {
+          "30-year-fixed": 7.2,
+          "15-year-fixed": 6.437,
+          "30-year-fha": 7.014,
+          "30-year-va": 6.982,
+          "30-year-usda": 7.028,
+          "30-year-jumbo": 7.257
+        },
+        "texas": {
+          "30-year-fixed": 7.2,
+          "15-year-fixed": 6.437,
+          "30-year-fha": 7.014,
+          "30-year-va": 6.982,
+          "30-year-usda": 7.028,
+          "30-year-jumbo": 7.257
+        },
+        "florida": {
+          "30-year-fixed": 7.2,
+          "15-year-fixed": 6.437,
+          "30-year-fha": 7.014,
+          "30-year-va": 6.982,
+          "30-year-usda": 7.028,
+          "30-year-jumbo": 7.257
+        },
+        "colorado": {
+          "30-year-fixed": 7.2,
+          "15-year-fixed": 6.437,
+          "30-year-fha": 7.014,
+          "30-year-va": 6.982,
+          "30-year-usda": 7.028,
+          "30-year-jumbo": 7.257
         }
       }
     }
