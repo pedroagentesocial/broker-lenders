@@ -144,6 +144,7 @@ no aparece en el header a propósito.
 | `escrow-shortage-and-surplus` | 2026-12-08 |
 | `closing-disclosure-three-day-rule` | 2026-12-08 |
 | `homeready-vs-home-possible` | 2026-12-14 |
+| `hud-homes-and-good-neighbor-next-door` | 2026-12-14 |
 
 Todas las fechas usan `T13:00:00Z` (7am hora de Utah). Para mover un artículo basta con
 cambiar `publishDate` en el archivo `en/` — no hace falta redeploy si ya está en producción.
