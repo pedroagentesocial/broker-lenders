@@ -149,6 +149,7 @@ no aparece en el header a propósito.
 | `section-184-native-american-home-loans` | 2026-12-15 |
 | `fha-203h-disaster-victims` | 2026-12-16 |
 | `power-of-attorney-at-closing` | 2026-12-16 |
+| `mortgage-credit-certificate` | 2026-12-15 |
 
 Todas las fechas usan `T13:00:00Z` (7am hora de Utah). Para mover un artículo basta con
 cambiar `publishDate` en el archivo `en/` — no hace falta redeploy si ya está en producción.
