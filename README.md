@@ -150,6 +150,7 @@ no aparece en el header a propósito.
 | `fha-203h-disaster-victims` | 2026-12-16 |
 | `power-of-attorney-at-closing` | 2026-12-16 |
 | `qualified-mortgage-and-ability-to-repay` | 2026-12-15 |
+| `mortgage-credit-certificate` | 2026-12-15 |
 
 Todas las fechas usan `T13:00:00Z` (7am hora de Utah). Para mover un artículo basta con
 cambiar `publishDate` en el archivo `en/` — no hace falta redeploy si ya está en producción.
