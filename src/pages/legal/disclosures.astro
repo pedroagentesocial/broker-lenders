@@ -2,9 +2,12 @@
 import Layout from '../../layouts/Layout.astro';
 import enDict from '../../translations/disclosures/en.json';
 import esDict from '../../translations/disclosures/es.json';
-export const prerender = true;
-const lang = 'en';
-const dict = enDict;
+import { langDePagina } from '../../lib/lang';
+// Se arma en el servidor en el idioma de `?lang=`, para que Google reciba el
+// español ya escrito. Los scripts de la página siguen cambiando idioma sin recargar.
+export const prerender = false;
+const lang = langDePagina(Astro);
+const dict = lang === 'es' ? esDict : enDict;
 const enB64 = Buffer.from(JSON.stringify(enDict)).toString('base64');
 const esB64 = Buffer.from(JSON.stringify(esDict)).toString('base64');
 ---
@@ -12,7 +15,9 @@ const esB64 = Buffer.from(JSON.stringify(esDict)).toString('base64');
 <Layout
   title={dict.title}
   lang={lang}
-  description="Broker Lenders legal disclosures: NMLS licensing, lender partner information, equal housing opportunity statement and regulatory disclosures."
+  description={lang === 'es'
+    ? 'Divulgaciones legales de Broker Lenders: licencias NMLS, información de los prestamistas con los que trabajamos, declaración de igualdad de oportunidades de vivienda y divulgaciones regulatorias.'
+    : 'Broker Lenders legal disclosures: NMLS licensing, lender partner information, equal housing opportunity statement and regulatory disclosures.'}
   hreflangPath="/legal/disclosures"
 >
   <div class="min-h-screen bg-white">

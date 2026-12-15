@@ -6,11 +6,13 @@ import TestimonialsSection from '../components/TestimonialsSection.astro';
 import en from "../translations/calculators/en.json";
 import es from "../translations/calculators/es.json";
 
-export const prerender = true;
+import { langDePagina } from '../lib/lang';
+// Se arma en el servidor en el idioma de `?lang=`, para que Google reciba el
+// español ya escrito. Los scripts de la página siguen cambiando idioma sin recargar.
+export const prerender = false;
 
-// Build estático: i18n en cliente; render en inglés
-const lang = 'en';
-const dict = en;
+const lang = langDePagina(Astro);
+const dict = lang === 'es' ? es : en;
 const withLang = (path: string) => path;
 // Encode both translations for client-side switching without reload
 const toB64 = (obj: unknown) => Buffer.from(JSON.stringify(obj), 'utf-8').toString('base64');
@@ -19,9 +21,13 @@ const esB64 = toB64(es);
 ---
 
 <Layout
-	title="Mortgage Calculators - Broker Lenders"
+	title={lang === 'es'
+	  ? 'Calculadoras hipotecarias - Broker Lenders'
+	  : 'Mortgage Calculators - Broker Lenders'}
 	lang={lang}
-	description="Free mortgage calculators: estimate your monthly payment, refinance savings, payoff schedule, and whether to rent or buy. Plan your home loan with Broker Lenders."
+	description={lang === 'es'
+	  ? 'Calculadoras hipotecarias gratis: calcula tu pago mensual, el ahorro al refinanciar, tu calendario para liquidar y si te conviene rentar o comprar. Planea tu préstamo con Broker Lenders.'
+	  : 'Free mortgage calculators: estimate your monthly payment, refinance savings, payoff schedule, and whether to rent or buy. Plan your home loan with Broker Lenders.'}
 	keywords="mortgage calculator, refinance calculator, mortgage payoff calculator, rent vs buy calculator, home loan calculator"
 	hreflangPath="/calculators"
 >
@@ -244,7 +250,7 @@ const esB64 = toB64(es);
 	</div>
 
 	<!-- Contact Section -->
-	<Contact />
+	<Contact lang={lang} />
 
 	<!-- Testimonials Section -->
 	<TestimonialsSection />

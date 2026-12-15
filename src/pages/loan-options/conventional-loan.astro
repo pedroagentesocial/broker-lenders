@@ -10,10 +10,12 @@ import ImgAdvisor1 from '../../assets/stock/advisor-1.webp';
 import ImgAdvisor2 from '../../assets/stock/advisor-2.webp';
 import ImgFamilyHome from '../../assets/stock/family-home.webp';
 
-export const prerender = true;
-// Build estático: idioma inicial en cliente; render en inglés
-const lang = 'en';
-const dict = enDict;
+import { langDePagina } from '../../lib/lang';
+// Se arma en el servidor en el idioma de `?lang=`, para que Google reciba el
+// español ya escrito. Los scripts de la página siguen cambiando idioma sin recargar.
+export const prerender = false;
+const lang = langDePagina(Astro);
+const dict = lang === 'es' ? esDict : enDict;
 const enB64 = Buffer.from(JSON.stringify(enDict)).toString('base64');
 const esB64 = Buffer.from(JSON.stringify(esDict)).toString('base64');
 ---
@@ -133,7 +135,9 @@ const esB64 = Buffer.from(JSON.stringify(esDict)).toString('base64');
 <Layout
   title={dict.title}
   lang={lang}
-  description="Conventional loans starting at 3% down with flexible terms for primary, second and investment homes. Compare conventional mortgage options with Broker Lenders."
+  description={lang === 'es'
+    ? 'Préstamos convencionales desde 3% de enganche, con plazos flexibles para casa principal, segunda casa o inversión. Compara opciones de hipoteca convencional con Broker Lenders.'
+    : 'Conventional loans starting at 3% down with flexible terms for primary, second and investment homes. Compare conventional mortgage options with Broker Lenders.'}
   keywords="conventional loan, conventional mortgage, 3 percent down, conforming loan, conventional rates"
   hreflangPath="/loan-options/conventional-loan"
 >
@@ -336,7 +340,7 @@ const esB64 = Buffer.from(JSON.stringify(esDict)).toString('base64');
   <FAQSectionConventional />
 
   <!-- Contact Section -->
-  <Contact />
+  <Contact lang={lang} />
 
   <!-- Final CTA -->
   <section class="py-16 bg-white">

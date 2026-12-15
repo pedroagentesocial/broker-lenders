@@ -8,9 +8,12 @@ import esDict from '../../translations/rent-buy-calculator/es.json';
 const enB64 = Buffer.from(JSON.stringify(enDict)).toString('base64');
 const esB64 = Buffer.from(JSON.stringify(esDict)).toString('base64');
 
-export const prerender = true;
-const lang = 'en';
-const dict = enDict;
+import { langDePagina } from '../../lib/lang';
+// Se arma en el servidor en el idioma de `?lang=`, para que Google reciba el
+// español ya escrito. Los scripts de la página siguen cambiando idioma sin recargar.
+export const prerender = false;
+const lang = langDePagina(Astro);
+const dict = lang === 'es' ? esDict : enDict;
 ---
 
 <div id="i18n-rb" data-en={enB64} data-es={esB64} style="display:none"></div>
@@ -97,7 +100,9 @@ const dict = enDict;
 <Layout
 	title={dict.page_title}
 	lang={lang}
-	description="Rent vs Buy calculator: find the break-even point and decide whether buying a home or continuing to rent makes more financial sense for you."
+	description={lang === 'es'
+	  ? 'Calculadora de rentar o comprar: encuentra el punto de equilibrio y decide si te conviene más comprar casa o seguir rentando.'
+	  : 'Rent vs Buy calculator: find the break-even point and decide whether buying a home or continuing to rent makes more financial sense for you.'}
 	keywords="rent vs buy calculator, rent or buy a home, breakeven home purchase, renting vs owning"
 	hreflangPath="/calculators/rent-buy-calculator"
 >

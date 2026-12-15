@@ -8,10 +8,12 @@ import esDict from '../../translations/refinance-calculator/es.json';
 const enB64 = Buffer.from(JSON.stringify(enDict)).toString('base64');
 const esB64 = Buffer.from(JSON.stringify(esDict)).toString('base64');
 
-export const prerender = true;
-// Build estático: i18n en cliente; render en inglés
-const lang = 'en';
-const dict = enDict;
+import { langDePagina } from '../../lib/lang';
+// Se arma en el servidor en el idioma de `?lang=`, para que Google reciba el
+// español ya escrito. Los scripts de la página siguen cambiando idioma sin recargar.
+export const prerender = false;
+const lang = langDePagina(Astro);
+const dict = lang === 'es' ? esDict : enDict;
 ---
 <!-- i18n payload for Refinance Calculator -->
 <div id="i18n-rc" data-en={enB64} data-es={esB64} style="display:none"></div>
@@ -123,7 +125,9 @@ const dict = enDict;
 <Layout
 	title={dict.page_title}
 	lang={lang}
-	description="Refinance calculator: compare your current loan against a new rate, see monthly savings and breakeven point. Free tool by Broker Lenders."
+	description={lang === 'es'
+	  ? 'Calculadora de refinanciamiento: compara tu préstamo actual con una tasa nueva y ve cuánto ahorras al mes y en cuánto tiempo recuperas los costos. Herramienta gratis de Broker Lenders.'
+	  : 'Refinance calculator: compare your current loan against a new rate, see monthly savings and breakeven point. Free tool by Broker Lenders.'}
 	keywords="refinance calculator, refinance savings calculator, break even refinance, refinance vs keep loan"
 	hreflangPath="/calculators/refinance-calculator"
 >

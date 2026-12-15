@@ -4,7 +4,11 @@ import Contact from '../components/Contact.astro';
 import WaysHelp from '../components/WaysHelp.astro';
 import ImportantLegal from '../components/ImportantLegal.astro';
 
-export const prerender = true;
+import { langDePagina } from '../lib/lang';
+// Se arma en el servidor en el idioma de `?lang=`, para que Google reciba el
+// español ya escrito. Los scripts de la página siguen cambiando idioma sin recargar.
+export const prerender = false;
+const lang = langDePagina(Astro);
 
 // Sin fallback a una clave escrita en el código: el par de claves que estaba
 // aquí quedó publicado en el historial de este repo, que es público, y hay que
@@ -15,8 +19,13 @@ const recaptchaSiteKey = import.meta.env.PUBLIC_GOOGLE_RECAPTCHA_SITE_KEY ?? '';
 
 
 <Layout
-  title="Contact Us - Broker Lenders | Talk to a Licensed Mortgage Broker"
-  description="Get in touch with Broker Lenders. Call (385) 308-0273 or send a message to speak with a licensed mortgage broker about your home loan options. NMLS #318973."
+  lang={lang}
+  title={lang === 'es'
+    ? 'Contáctanos - Broker Lenders | Habla con un broker con licencia'
+    : 'Contact Us - Broker Lenders | Talk to a Licensed Mortgage Broker'}
+  description={lang === 'es'
+    ? 'Comunícate con Broker Lenders. Llama al (385) 308-0273 o envía un mensaje para hablar con un broker hipotecario con licencia sobre tus opciones de préstamo. NMLS #318973.'
+    : 'Get in touch with Broker Lenders. Call (385) 308-0273 or send a message to speak with a licensed mortgage broker about your home loan options. NMLS #318973.'}
   keywords="contact mortgage broker, home loan consultation, broker lenders contact, mortgage broker Utah"
   hreflangPath="/contactus"
 >
@@ -253,7 +262,7 @@ const recaptchaSiteKey = import.meta.env.PUBLIC_GOOGLE_RECAPTCHA_SITE_KEY ?? '';
   </section>
 
   <!-- Contact Component -->
-  <Contact />
+  <Contact lang={lang} />
   
   <!-- Ways Help Component -->
   <WaysHelp />

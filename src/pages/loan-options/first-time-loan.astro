@@ -9,10 +9,13 @@ import esDict from '../../translations/loan-options/first-time-loan/es.json';
 import ImgAdvisor1 from '../../assets/stock/advisor-1.webp';
 import ImgFamilyKeys from '../../assets/stock/family-keys.webp';
 import ImgFamilyLiving from '../../assets/stock/family-living.webp';
-export const prerender = true;
+import { langDePagina } from '../../lib/lang';
+// Se arma en el servidor en el idioma de `?lang=`, para que Google reciba el
+// español ya escrito. Los scripts de la página siguen cambiando idioma sin recargar.
+export const prerender = false;
 // Prerender estático: idioma se resuelve en cliente
-const lang = 'en';
-const dict = enDict;
+const lang = langDePagina(Astro);
+const dict = lang === 'es' ? esDict : enDict;
 const enB64 = Buffer.from(JSON.stringify(enDict)).toString('base64');
 const esB64 = Buffer.from(JSON.stringify(esDict)).toString('base64');
 ---
@@ -124,7 +127,9 @@ const esB64 = Buffer.from(JSON.stringify(esDict)).toString('base64');
 <Layout
   title={dict.title}
   lang={lang}
-  description="First-time homebuyer loans with low down payments, grant programs and educational support. Get your first home with Broker Lenders. NMLS #318973."
+  description={lang === 'es'
+    ? 'Préstamos para comprar tu primera casa con enganche bajo, programas de ayuda y orientación. Consigue tu primera casa con Broker Lenders. NMLS #318973.'
+    : 'First-time homebuyer loans with low down payments, grant programs and educational support. Get your first home with Broker Lenders. NMLS #318973.'}
   keywords="first time home buyer loan, first time buyer programs, down payment assistance, first home mortgage"
   hreflangPath="/loan-options/first-time-loan"
 >
@@ -278,7 +283,7 @@ const esB64 = Buffer.from(JSON.stringify(esDict)).toString('base64');
   <FAQSectionFirstTime />
 
   <!-- Contact Section -->
-  <Contact />
+  <Contact lang={lang} />
 
   <!-- Final CTA -->
   <section class="py-16 bg-white">

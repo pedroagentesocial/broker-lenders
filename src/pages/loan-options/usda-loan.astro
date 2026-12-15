@@ -8,10 +8,13 @@ import enDict from '../../translations/loan-options/usda-loan/en.json';
 import esDict from '../../translations/loan-options/usda-loan/es.json';
 import ImgAdvisor1 from '../../assets/stock/advisor-1.webp';
 import ImgRuralFarmhouse from '../../assets/stock/rural-farmhouse.webp';
-export const prerender = true;
+import { langDePagina } from '../../lib/lang';
+// Se arma en el servidor en el idioma de `?lang=`, para que Google reciba el
+// español ya escrito. Los scripts de la página siguen cambiando idioma sin recargar.
+export const prerender = false;
 // Prerender estático: i18n se resuelve en cliente
-const lang = 'en';
-const dict = enDict;
+const lang = langDePagina(Astro);
+const dict = lang === 'es' ? esDict : enDict;
 const enB64 = Buffer.from(JSON.stringify(enDict)).toString('base64');
 const esB64 = Buffer.from(JSON.stringify(esDict)).toString('base64');
 ---
@@ -123,7 +126,9 @@ const esB64 = Buffer.from(JSON.stringify(esDict)).toString('base64');
 <Layout
   title={dict.title}
   lang={lang}
-  description="USDA rural development loans with 0% down for eligible rural and suburban homebuyers. Low rates, no PMI. See USDA loan eligibility with Broker Lenders."
+  description={lang === 'es'
+    ? 'Préstamos USDA de desarrollo rural con 0% de enganche para compradores elegibles en zonas rurales y suburbanas. Tasas bajas y sin PMI. Revisa si calificas con Broker Lenders.'
+    : 'USDA rural development loans with 0% down for eligible rural and suburban homebuyers. Low rates, no PMI. See USDA loan eligibility with Broker Lenders.'}
   keywords="USDA loan, USDA rural loan, 0 down USDA, rural development mortgage"
   hreflangPath="/loan-options/usda-loan"
 >
@@ -275,7 +280,7 @@ const esB64 = Buffer.from(JSON.stringify(esDict)).toString('base64');
   <FAQSectionUSDA />
 
   <!-- Contact Section (replaces Don't wonder...) -->
-  <Contact />
+  <Contact lang={lang} />
 
   <!-- Final CTA -->
   <section class="py-16 bg-white">

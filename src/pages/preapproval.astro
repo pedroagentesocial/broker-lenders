@@ -8,10 +8,13 @@ import ImportantLegal from '../components/ImportantLegal.astro';
 import enDict from '../translations/preapproval/en.json';
 import esDict from '../translations/preapproval/es.json';
 
-export const prerender = true;
+import { langDePagina } from '../lib/lang';
+// Se arma en el servidor en el idioma de `?lang=`, para que Google reciba el
+// español ya escrito. Los scripts de la página siguen cambiando idioma sin recargar.
+export const prerender = false;
 // Build estático: i18n en cliente; render inicial en inglés (mismo patrón que /loan-options/*).
-const lang = 'en';
-const dict = enDict;
+const lang = langDePagina(Astro);
+const dict = lang === 'es' ? esDict : enDict;
 const enB64 = Buffer.from(JSON.stringify(enDict)).toString('base64');
 const esB64 = Buffer.from(JSON.stringify(esDict)).toString('base64');
 const SITE_URL = 'https://www.brokerlenders.com';
@@ -160,7 +163,9 @@ const breadcrumbJsonLd = {
 <Layout
   title={dict.title}
   lang={lang}
-  description="Mortgage pre-approval with Pedro Lira (NMLS #318973): start with a free pre-qualification that does not affect your credit. What to bring and what a solid letter shows."
+  description={lang === 'es'
+    ? 'Pre-aprobación hipotecaria con Pedro Lira (NMLS #318973): empieza con una pre-calificación gratis que no afecta tu crédito. Qué llevar y qué muestra una buena carta.'
+    : 'Mortgage pre-approval with Pedro Lira (NMLS #318973): start with a free pre-qualification that does not affect your credit. What to bring and what a solid letter shows.'}
   keywords="mortgage preapproval, preapproval letter, mortgage pre-approval Utah, prequalification vs preapproval, Broker Lenders"
   hreflangPath="/preapproval"
 >

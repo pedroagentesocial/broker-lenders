@@ -9,8 +9,8 @@ import esDict from "../translations/next-move/es.json";
 export interface Props { lang?: string }
 // Build estático: render inicial en inglés y client i18n
 const { lang: propLang } = Astro.props as Props;
-const lang = 'en';
-const dict = enDict;
+const lang = propLang === 'es' ? 'es' : 'en';
+const dict = lang === 'es' ? esDict : enDict;
 // Embed dictionaries for client i18n
 const enB64 = Buffer.from(JSON.stringify(enDict)).toString('base64');
 const esB64 = Buffer.from(JSON.stringify(esDict)).toString('base64');

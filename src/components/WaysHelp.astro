@@ -8,7 +8,6 @@ import esDict from "../translations/ways-help/es.json";
 const langParam = (Astro.url.searchParams.get('lang') || 'en').toLowerCase();
 const lang = ['en', 'es'].includes(langParam) ? langParam : 'en';
 const dict = lang === 'es' ? esDict : enDict;
-console.log('[i18n][ways-help][SSR] resolve', { href: Astro.url.href, lang });
 
 // Prepare base64 dictionaries for client i18n without runtime imports
 const toB64 = (obj: unknown) => Buffer.from(JSON.stringify(obj), 'utf-8').toString('base64');
