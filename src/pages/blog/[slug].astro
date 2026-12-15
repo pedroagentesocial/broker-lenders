@@ -31,7 +31,11 @@ const Content = post ? (await render(post.entry)).Content : null;
 const related = post ? await getRelated(post.slug, lang, 3) : [];
 
 const SITE_URL = 'https://www.brokerlenders.com';
-const postUrl = post ? `${SITE_URL}/blog/${post.slug}/` : `${SITE_URL}/blog/`;
+// getPost sirve el inglés si falta la traducción: entonces no hay página en
+// español propia y el canonical tiene que seguir apuntando al inglés.
+const enUrl = post ? `${SITE_URL}/blog/${post.slug}/` : `${SITE_URL}/blog/`;
+const esPropio = lang === 'es' && !!post?.entry.id.startsWith('es/');
+const postUrl = esPropio ? `${enUrl}?lang=es` : enUrl;
 
 const articleJsonLd =
   post && data
@@ -70,7 +74,7 @@ const breadcrumbJsonLd =
         '@type': 'BreadcrumbList',
         itemListElement: [
           { '@type': 'ListItem', position: 1, name: t.breadcrumbHome, item: `${SITE_URL}/` },
-          { '@type': 'ListItem', position: 2, name: t.breadcrumbBlog, item: `${SITE_URL}/blog/` },
+          { '@type': 'ListItem', position: 2, name: t.breadcrumbBlog, item: `${SITE_URL}${withLang('/blog/', lang)}` },
           { '@type': 'ListItem', position: 3, name: data.title, item: postUrl },
         ],
       }
@@ -87,6 +91,7 @@ const metaTitle = tituloCorto.length <= 48 ? `${tituloCorto} | Broker Lenders` :
   lang={lang}
   keywords={data?.keywords}
   hreflangPath={post ? `/blog/${post.slug}` : undefined}
+  canonical={lang === 'es' && post && !esPropio ? enUrl : undefined}
   noindex={!post}
 >
   {articleJsonLd && (

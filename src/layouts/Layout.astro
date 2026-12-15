@@ -32,9 +32,14 @@ const {
 const SITE_URL = 'https://www.brokerlenders.com';
 const origin = Astro.site?.origin || SITE_URL;
 
-// Build canonical without tracking/lang params to avoid duplicate-content
+// Build canonical without tracking params to avoid duplicate-content.
+// La versión en español es una página propia (el blog la arma en el servidor),
+// así que su canonical es ella misma con `?lang=es`. Si apuntara al inglés,
+// Google la tomaría por copia y mostraría el inglés a quien busca en español.
+// Solo aplica a páginas que declaran hreflang; las estáticas siempre van en inglés.
 const cleanPath = Astro.url.pathname.replace(/\/+$/, '') || '/';
-const currentUrl = canonical || `${origin}${cleanPath === '/' ? '/' : cleanPath + '/'}`;
+const baseUrl = `${origin}${cleanPath === '/' ? '/' : cleanPath + '/'}`;
+const currentUrl = canonical || (lang === 'es' && hreflangPath ? `${baseUrl}?lang=es` : baseUrl);
 // hreflang tiene que apuntar a la URL canónica, que lleva barra final.
 const hreflangHref = hreflangPath
   ? `${origin}${hreflangPath === '/' ? '/' : hreflangPath.replace(/\/+$/, '') + '/'}`
