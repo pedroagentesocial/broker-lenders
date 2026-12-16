@@ -7,11 +7,87 @@ import ImgAdvisor1 from '../assets/stock/advisor-1.webp';
 import ImgFamilyKeys from '../assets/stock/family-keys.webp';
 import ImgTeamOffice from '../assets/stock/team-office.webp';
 
-import { langDePagina } from '../lib/lang';
+import { langDePagina, withLang } from '../lib/lang';
 // Se arma en el servidor en el idioma de `?lang=`, para que Google reciba el
 // español ya escrito. Los scripts de la página siguen cambiando idioma sin recargar.
 export const prerender = false;
 const lang = langDePagina(Astro);
+
+const TEXTOS = {
+  en: {
+    home: 'Home',
+    crumb: 'About Us',
+    h1: 'About Broker Lenders',
+    heroP: "We're dedicated to making homeownership accessible and affordable for everyone. With years of experience in the mortgage industry, we've helped thousands of families achieve their dream of owning a home.",
+    call: 'Call (385) 308-0273',
+    start: 'Get started',
+    imgTeam: 'Broker Lenders Team',
+    imgFamily: 'Happy family with new home',
+    mission: 'Our Mission',
+    missionP: "At Broker Lenders, our mission is simple: to make the dream of homeownership a reality for everyone. We believe that everyone deserves a place to call home, and we're committed to providing the guidance, support, and financing solutions needed to make that happen.",
+    m1: 'Accessible Financing',
+    m1p: 'We work with multiple lenders to find the best rates and terms for your unique situation.',
+    m2: 'Personalized Service',
+    m2p: 'Every client gets personalized attention and guidance throughout the entire process.',
+    m3: 'Expert Guidance',
+    m3p: 'Our experienced team provides expert advice and clear explanations every step of the way.',
+    values: 'Our Core Values',
+    valuesP: 'These principles guide everything we do and how we serve our clients every day.',
+    v1: 'Integrity',
+    v1p: "We believe in honest, transparent communication and always act in our clients' best interests.",
+    v2: 'Excellence',
+    v2p: 'We strive for excellence in everything we do, from customer service to finding the best loan solutions.',
+    v3: 'Community',
+    v3p: "We're committed to building strong communities by helping families achieve homeownership.",
+    why: 'Why Homeowners Choose Broker Lenders',
+    whyP: "With thousands of successful closings and countless satisfied clients, we've built a reputation for excellence in mortgage lending. Our commitment to personalized service and competitive rates sets us apart.",
+    w1: 'Experienced Team',
+    w1p: 'Our licensed professionals have decades of combined experience in mortgage lending.',
+    w2: 'Multiple Lender Options',
+    w2p: 'We work with numerous lenders to find the best rates and terms for your situation.',
+    w3: 'Fast, Efficient Process',
+    w3p: 'Our streamlined process helps you close on your home quickly and efficiently.',
+    imgAdvisor: 'Mortgage professional helping couple',
+    cta: 'Ready to work with a team that puts you first?',
+  },
+  es: {
+    home: 'Inicio',
+    crumb: 'Sobre nosotros',
+    h1: 'Sobre Broker Lenders',
+    heroP: 'Nos dedicamos a que tener casa propia sea accesible y costeable para todos. Con años de experiencia en la industria hipotecaria, hemos ayudado a miles de familias a cumplir el sueño de tener su casa.',
+    call: 'Llama al (385) 308-0273',
+    start: 'Empezar',
+    imgTeam: 'Equipo de Broker Lenders',
+    imgFamily: 'Familia feliz con su casa nueva',
+    mission: 'Nuestra misión',
+    missionP: 'En Broker Lenders nuestra misión es sencilla: hacer realidad el sueño de tener casa propia para todos. Creemos que todos merecen un lugar al que llamar hogar, y nos comprometemos a dar la orientación, el apoyo y las opciones de financiamiento para lograrlo.',
+    m1: 'Financiamiento accesible',
+    m1p: 'Trabajamos con varios prestamistas para encontrar las mejores tasas y condiciones para tu situación.',
+    m2: 'Atención personalizada',
+    m2p: 'Cada cliente recibe atención y orientación personalizada durante todo el proceso.',
+    m3: 'Asesoría experta',
+    m3p: 'Nuestro equipo con experiencia te da asesoría experta y explicaciones claras en cada paso.',
+    values: 'Nuestros valores',
+    valuesP: 'Estos principios guían todo lo que hacemos y cómo atendemos a nuestros clientes cada día.',
+    v1: 'Integridad',
+    v1p: 'Creemos en una comunicación honesta y transparente, y siempre actuamos en el mejor interés de nuestros clientes.',
+    v2: 'Excelencia',
+    v2p: 'Buscamos la excelencia en todo lo que hacemos, desde la atención al cliente hasta encontrar las mejores opciones de préstamo.',
+    v3: 'Comunidad',
+    v3p: 'Nos comprometemos a construir comunidades fuertes ayudando a las familias a tener casa propia.',
+    why: 'Por qué los propietarios eligen Broker Lenders',
+    whyP: 'Con miles de cierres exitosos e incontables clientes satisfechos, nos hemos ganado una reputación de excelencia en préstamos hipotecarios. Nuestro compromiso con la atención personalizada y las tasas competitivas nos distingue.',
+    w1: 'Equipo con experiencia',
+    w1p: 'Nuestros profesionales con licencia suman décadas de experiencia en préstamos hipotecarios.',
+    w2: 'Opciones con varios prestamistas',
+    w2p: 'Trabajamos con muchos prestamistas para encontrar las mejores tasas y condiciones para tu situación.',
+    w3: 'Proceso rápido y eficiente',
+    w3p: 'Nuestro proceso simplificado te ayuda a cerrar la compra de tu casa de forma rápida y eficiente.',
+    imgAdvisor: 'Asesor hipotecario ayudando a una pareja',
+    cta: '¿Listo para trabajar con un equipo que te pone primero?',
+  },
+};
+const t = TEXTOS[lang];
 ---
 
 
@@ -30,9 +106,9 @@ const lang = langDePagina(Astro);
   <div class="bg-white py-4">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <nav class="text-sm">
-        <a href="/" class="text-gray-700 hover:text-gray-900">Home</a>
+        <a href={withLang('/', lang)} class="text-gray-700 hover:text-gray-900">{t.home}</a>
         <span class="mx-2 text-gray-500">/</span>
-        <span class="text-gray-700">About Us</span>
+        <span class="text-gray-700">{t.crumb}</span>
       </nav>
     </div>
   </div>
@@ -45,20 +121,20 @@ const lang = langDePagina(Astro);
         <div class="flex flex-col justify-center">
           <div class="space-y-6">
             <h1 class="text-4xl lg:text-5xl font-bold text-gray-900">
-              About Broker Lenders
+              {t.h1}
             </h1>
             <p class="text-lg text-gray-600">
-              We're dedicated to making homeownership accessible and affordable for everyone. With years of experience in the mortgage industry, we've helped thousands of families achieve their dream of owning a home.
+              {t.heroP}
             </p>
             <div class="flex items-center gap-4">
               <a href="tel:+13853080273" class="bg-black text-white px-8 py-3 rounded-[48px] font-semibold hover:bg-red-600 hover:text-white transition-colors inline-flex items-center justify-center">
                 <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
                 </svg>
-                Call (385) 308-0273
+                {t.call}
               </a>
               <a href="https://pedrolira.my1003app.com/318973/register" target="_blank" rel="noopener noreferrer" class="bg-white text-black border border-black px-6 py-3 rounded-[48px] font-semibold transition-colors inline-flex items-center justify-center hover:bg-black hover:text-white">
-                Get started
+                {t.start}
               </a>
             </div>
           </div>
@@ -68,7 +144,7 @@ const lang = langDePagina(Astro);
         <div>
           <img 
             src={ImgTeamOffice.src} 
-            alt="Broker Lenders Team" 
+            alt={t.imgTeam} 
             class="w-full h-96 object-cover rounded-2xl"
           />
         </div>
@@ -84,16 +160,16 @@ const lang = langDePagina(Astro);
         <div class="h-full">
           <img 
             src={ImgFamilyKeys.src} 
-            alt="Happy family with new home" 
+            alt={t.imgFamily} 
             class="w-full h-full object-cover rounded-2xl"
           />
         </div>
         
         <!-- Right: Content -->
         <div class="flex flex-col justify-center h-full">
-          <h2 class="text-3xl font-bold text-gray-900 mb-6">Our Mission</h2>
+          <h2 class="text-3xl font-bold text-gray-900 mb-6">{t.mission}</h2>
           <p class="text-gray-600 mb-8">
-            At Broker Lenders, our mission is simple: to make the dream of homeownership a reality for everyone. We believe that everyone deserves a place to call home, and we're committed to providing the guidance, support, and financing solutions needed to make that happen.
+            {t.missionP}
           </p>
           <div class="space-y-6">
             <div class="flex items-start space-x-4">
@@ -103,8 +179,8 @@ const lang = langDePagina(Astro);
                 </svg>
               </div>
               <div>
-                <h3 class="font-semibold text-gray-900">Accessible Financing</h3>
-                <p class="text-gray-600">We work with multiple lenders to find the best rates and terms for your unique situation.</p>
+                <h3 class="font-semibold text-gray-900">{t.m1}</h3>
+                <p class="text-gray-600">{t.m1p}</p>
               </div>
             </div>
             
@@ -115,8 +191,8 @@ const lang = langDePagina(Astro);
                 </svg>
               </div>
               <div>
-                <h3 class="font-semibold text-gray-900">Personalized Service</h3>
-                <p class="text-gray-600">Every client gets personalized attention and guidance throughout the entire process.</p>
+                <h3 class="font-semibold text-gray-900">{t.m2}</h3>
+                <p class="text-gray-600">{t.m2p}</p>
               </div>
             </div>
             
@@ -127,8 +203,8 @@ const lang = langDePagina(Astro);
                 </svg>
               </div>
               <div>
-                <h3 class="font-semibold text-gray-900">Expert Guidance</h3>
-                <p class="text-gray-600">Our experienced team provides expert advice and clear explanations every step of the way.</p>
+                <h3 class="font-semibold text-gray-900">{t.m3}</h3>
+                <p class="text-gray-600">{t.m3p}</p>
               </div>
             </div>
           </div>
@@ -141,9 +217,9 @@ const lang = langDePagina(Astro);
   <section class="py-16 bg-white">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="text-center mb-12">
-        <h2 class="text-3xl font-bold text-gray-900 mb-4">Our Core Values</h2>
+        <h2 class="text-3xl font-bold text-gray-900 mb-4">{t.values}</h2>
         <p class="text-lg text-gray-600 max-w-3xl mx-auto">
-          These principles guide everything we do and how we serve our clients every day.
+          {t.valuesP}
         </p>
       </div>
       
@@ -154,8 +230,8 @@ const lang = langDePagina(Astro);
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
             </svg>
           </div>
-          <h3 class="text-xl font-semibold text-gray-900 mb-3">Integrity</h3>
-          <p class="text-gray-600">We believe in honest, transparent communication and always act in our clients' best interests.</p>
+          <h3 class="text-xl font-semibold text-gray-900 mb-3">{t.v1}</h3>
+          <p class="text-gray-600">{t.v1p}</p>
         </div>
         
         <div class="bg-gray-50 p-8 rounded-2xl text-center">
@@ -164,8 +240,8 @@ const lang = langDePagina(Astro);
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
             </svg>
           </div>
-          <h3 class="text-xl font-semibold text-gray-900 mb-3">Excellence</h3>
-          <p class="text-gray-600">We strive for excellence in everything we do, from customer service to finding the best loan solutions.</p>
+          <h3 class="text-xl font-semibold text-gray-900 mb-3">{t.v2}</h3>
+          <p class="text-gray-600">{t.v2p}</p>
         </div>
         
         <div class="bg-gray-50 p-8 rounded-2xl text-center">
@@ -174,8 +250,8 @@ const lang = langDePagina(Astro);
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
             </svg>
           </div>
-          <h3 class="text-xl font-semibold text-gray-900 mb-3">Community</h3>
-          <p class="text-gray-600">We're committed to building strong communities by helping families achieve homeownership.</p>
+          <h3 class="text-xl font-semibold text-gray-900 mb-3">{t.v3}</h3>
+          <p class="text-gray-600">{t.v3p}</p>
         </div>
       </div>
     </div>
@@ -187,9 +263,9 @@ const lang = langDePagina(Astro);
       <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-stretch">
         <!-- Left: Content -->
         <div class="flex flex-col justify-center">
-          <h2 class="text-3xl font-bold text-gray-900 mb-6">Why Homeowners Choose Broker Lenders</h2>
+          <h2 class="text-3xl font-bold text-gray-900 mb-6">{t.why}</h2>
           <p class="text-gray-600 mb-8">
-            With thousands of successful closings and countless satisfied clients, we've built a reputation for excellence in mortgage lending. Our commitment to personalized service and competitive rates sets us apart.
+            {t.whyP}
           </p>
           <div class="space-y-6">
             <div class="flex items-start space-x-4">
@@ -199,8 +275,8 @@ const lang = langDePagina(Astro);
                 </svg>
               </div>
               <div>
-                <h3 class="font-semibold text-gray-900">Experienced Team</h3>
-                <p class="text-gray-600">Our licensed professionals have decades of combined experience in mortgage lending.</p>
+                <h3 class="font-semibold text-gray-900">{t.w1}</h3>
+                <p class="text-gray-600">{t.w1p}</p>
               </div>
             </div>
             
@@ -211,8 +287,8 @@ const lang = langDePagina(Astro);
                 </svg>
               </div>
               <div>
-                <h3 class="font-semibold text-gray-900">Multiple Lender Options</h3>
-                <p class="text-gray-600">We work with numerous lenders to find the best rates and terms for your situation.</p>
+                <h3 class="font-semibold text-gray-900">{t.w2}</h3>
+                <p class="text-gray-600">{t.w2p}</p>
               </div>
             </div>
             
@@ -223,8 +299,8 @@ const lang = langDePagina(Astro);
                 </svg>
               </div>
               <div>
-                <h3 class="font-semibold text-gray-900">Fast, Efficient Process</h3>
-                <p class="text-gray-600">Our streamlined process helps you close on your home quickly and efficiently.</p>
+                <h3 class="font-semibold text-gray-900">{t.w3}</h3>
+                <p class="text-gray-600">{t.w3p}</p>
               </div>
             </div>
           </div>
@@ -234,7 +310,7 @@ const lang = langDePagina(Astro);
         <div class="h-full">
           <img 
             src={ImgAdvisor1.src} 
-            alt="Mortgage professional helping couple" 
+            alt={t.imgAdvisor} 
             class="w-full h-full object-cover rounded-2xl"
           />
         </div>
@@ -252,17 +328,17 @@ const lang = langDePagina(Astro);
   <section class="py-16 bg-white">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
       <h2 class="text-3xl font-bold text-gray-900 mb-8">
-        Ready to work with a team that puts you first?
+        {t.cta}
       </h2>
       <div class="flex items-center justify-center gap-4">
         <a href="https://pedrolira.my1003app.com/318973/register" target="_blank" rel="noopener noreferrer" class="bg-black text-white px-8 py-3 rounded-[48px] font-semibold hover:bg-red-600 hover:text-white transition-colors inline-flex items-center justify-center">
-          Get started
+          {t.start}
         </a>
         <a href="tel:+13853080273" class="bg-white text-black border border-black px-6 py-3 rounded-[48px] font-semibold transition-colors inline-flex items-center justify-center hover:bg-black hover:text-white">
           <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
           </svg>
-          Call (385) 308-0273
+          {t.call}
         </a>
       </div>
     </div>

@@ -3,11 +3,69 @@ import Layout from '../layouts/Layout.astro';
 import Contact from '../components/Contact.astro';
 import ImportantLegal from '../components/ImportantLegal.astro';
 
-import { langDePagina } from '../lib/lang';
+import { langDePagina, withLang } from '../lib/lang';
 // Se arma en el servidor en el idioma de `?lang=`, para que Google reciba el
 // español ya escrito. Los scripts de la página siguen cambiando idioma sin recargar.
 export const prerender = false;
 const lang = langDePagina(Astro);
+
+const TEXTOS = {
+  en: {
+    home: 'Home',
+    crumb: 'FAQs',
+    h1: 'Frequently Asked Questions',
+    heroP: 'Find answers to the most common questions about mortgages, the home buying process, and working with Broker Lenders.',
+    call: 'Call (385) 308-0273',
+    start: 'Get started',
+    g: 'General Mortgage Questions',
+    gp: 'Understanding the basics of home financing',
+    p: 'The Home Buying Process',
+    pp: 'Understanding what to expect during your mortgage journey',
+    r2: 'Rates & Terms',
+    rp: 'Understanding mortgage rates, terms, and costs',
+    still: 'Still have questions?',
+    stillP: 'Our team of mortgage experts is here to help. Contact us today for personalized answers to your specific situation.',
+    b1: 'Personalized guidance for your situation',
+    b2: 'Expert advice from licensed professionals',
+    b3: 'Multiple loan options to fit your needs',
+    ci: 'Contact Information',
+    phone: 'Phone',
+    email: 'Email',
+    hours: 'Hours',
+    h1d: 'Monday - Friday: 8:00 AM - 6:00 PM',
+    h2d: 'Saturday: 9:00 AM - 4:00 PM',
+    today: 'Get started today',
+    ready: 'Ready to start your home buying journey?',
+  },
+  es: {
+    home: 'Inicio',
+    crumb: 'Preguntas frecuentes',
+    h1: 'Preguntas frecuentes',
+    heroP: 'Encuentra respuestas a las preguntas más comunes sobre hipotecas, el proceso de compra de casa y cómo trabajar con Broker Lenders.',
+    call: 'Llama al (385) 308-0273',
+    start: 'Empezar',
+    g: 'Preguntas generales sobre hipotecas',
+    gp: 'Lo básico del financiamiento de vivienda',
+    p: 'El proceso de compra de casa',
+    pp: 'Qué esperar durante el proceso de tu hipoteca',
+    r2: 'Tasas y plazos',
+    rp: 'Cómo funcionan las tasas, los plazos y los costos',
+    still: '¿Todavía tienes dudas?',
+    stillP: 'Nuestro equipo de expertos en hipotecas está para ayudarte. Contáctanos hoy y recibe respuestas personalizadas para tu situación.',
+    b1: 'Orientación personalizada para tu situación',
+    b2: 'Asesoría experta de profesionales con licencia',
+    b3: 'Varias opciones de préstamo según lo que necesitas',
+    ci: 'Información de contacto',
+    phone: 'Teléfono',
+    email: 'Correo',
+    hours: 'Horario',
+    h1d: 'Lunes a viernes: 8:00 AM - 6:00 PM',
+    h2d: 'Sábado: 9:00 AM - 4:00 PM',
+    today: 'Empieza hoy',
+    ready: '¿Listo para empezar a comprar tu casa?',
+  },
+};
+const t = TEXTOS[lang];
 
 export interface FAQItem {
   question: string;
@@ -15,7 +73,7 @@ export interface FAQItem {
 }
 
 
-const generalFAQs: FAQItem[] = [
+const generalFAQsEn: FAQItem[] = [
   { question: "What is a mortgage?", answer: "A mortgage is a loan used to purchase or maintain a home, land, or other types of real estate. The borrower agrees to pay the lender over time, typically in a series of regular payments that are divided into principal and interest." },
   { question: "How do I qualify for a mortgage?", answer: "To qualify for a mortgage, lenders typically look at your credit score, income, employment history, debt-to-income ratio, and down payment amount. Each lender has different requirements, but generally, you'll need a credit score of 620 or higher and stable income." },
   { question: "What's the difference between pre-qualification and pre-approval?", answer: "Pre-qualification is an informal estimate of how much you might be able to borrow based on basic financial information. Pre-approval is a more formal process where the lender verifies your financial information and commits to lending you a specific amount." },
@@ -23,7 +81,7 @@ const generalFAQs: FAQItem[] = [
   { question: "What are closing costs?", answer: "Closing costs are fees and expenses you pay when finalizing your mortgage. They typically include loan origination fees, appraisal fees, title insurance, attorney fees, and prepaid items like property taxes and insurance. Closing costs usually range from 2-5% of the loan amount." }
 ];
 
-const processFAQs: FAQItem[] = [
+const processFAQsEn: FAQItem[] = [
   { question: "How long does the mortgage process take?", answer: "The mortgage process typically takes 30-45 days from application to closing, but this can vary depending on factors like the type of loan, your financial situation, and current market conditions. Some loans may close faster, while others may take longer." },
   { question: "What documents do I need to apply for a mortgage?", answer: "You'll typically need recent pay stubs, W-2 forms or tax returns, bank statements, employment verification, identification, and information about your debts and assets. If you're self-employed, you may need additional documentation like profit and loss statements." },
   { question: "What happens during the appraisal?", answer: "A licensed appraiser will evaluate the property to determine its market value. They'll examine the home's condition, size, features, and compare it to similar recently sold properties in the area. The appraisal helps ensure the loan amount is appropriate for the property's value." },
@@ -31,13 +89,39 @@ const processFAQs: FAQItem[] = [
   { question: "Can I back out after making an offer?", answer: "Yes, you can typically back out during the inspection period or if your financing falls through. Your purchase agreement should outline specific contingencies that allow you to cancel the contract without penalty. Always review these terms carefully with your real estate agent." }
 ];
 
-const ratesFAQs: FAQItem[] = [
+const ratesFAQsEn: FAQItem[] = [
   { question: "How are mortgage rates determined?", answer: "Mortgage rates are influenced by several factors including the overall economy, inflation, Federal Reserve policies, your credit score, loan amount, down payment, loan type, and loan term. Lenders also consider your debt-to-income ratio and employment history." },
   { question: "Should I choose a fixed-rate or adjustable-rate mortgage?", answer: "Fixed-rate mortgages offer predictable payments for the life of the loan, making budgeting easier. Adjustable-rate mortgages (ARMs) typically start with lower rates that can change over time. Choose fixed if you plan to stay long-term; consider ARM if you plan to move or refinance within a few years." },
   { question: "When should I lock my interest rate?", answer: "Rate locks are typically recommended once you've found a property and are under contract. Most lenders offer rate locks for 30-60 days. Locking protects you from rate increases during your home buying process, but you won't benefit if rates decrease unless you have a float-down option." },
   { question: "What is APR?", answer: "APR (Annual Percentage Rate) represents the total cost of borrowing, including the interest rate plus fees and other costs associated with the loan. It provides a more complete picture of the loan's cost and allows you to compare different loan offers more accurately." },
   { question: "Can I negotiate my mortgage rate?", answer: "Yes, you can often negotiate your rate by comparing offers from multiple lenders, improving your credit score, increasing your down payment, or buying discount points. Working with a mortgage broker can also help you access better rates from multiple lenders." }
 ];
+
+// Las mismas preguntas en español (traducción fiel de las de arriba).
+const generalFAQsEs: FAQItem[] = [
+  { question: '¿Qué es una hipoteca?', answer: 'Una hipoteca es un préstamo que se usa para comprar o mantener una casa, un terreno u otro tipo de bien raíz. Quien pide el préstamo se compromete a pagarle al prestamista con el tiempo, normalmente con pagos regulares que se dividen en capital e interés.' },
+  { question: '¿Cómo califico para una hipoteca?', answer: 'Para calificar, los prestamistas suelen revisar tu puntaje de crédito, tus ingresos, tu historial de empleo, tu relación deuda-ingreso y cuánto vas a dar de enganche. Cada prestamista tiene sus propios requisitos, pero en general necesitas un puntaje de crédito de 620 o más e ingresos estables.' },
+  { question: '¿Cuál es la diferencia entre pre-calificación y pre-aprobación?', answer: 'La pre-calificación es un cálculo informal de cuánto podrías pedir prestado con base en información financiera básica. La pre-aprobación es un proceso más formal en el que el prestamista verifica tu información financiera y se compromete a prestarte una cantidad específica.' },
+  { question: '¿Cuánto necesito de enganche?', answer: 'Depende del tipo de préstamo. Los préstamos convencionales suelen pedir de 3% a 20%, los FHA piden 3.5%, los VA pueden pedir 0% para veteranos elegibles y los USDA también ofrecen 0% para propiedades rurales elegibles.' },
+  { question: '¿Qué son los costos de cierre?', answer: 'Los costos de cierre son los cargos y gastos que pagas al cerrar tu hipoteca. Normalmente incluyen la comisión de originación del préstamo, el avalúo, el seguro de título, honorarios de abogado y pagos por adelantado como impuestos a la propiedad y seguro. Suelen ir del 2% al 5% del monto del préstamo.' },
+];
+const processFAQsEs: FAQItem[] = [
+  { question: '¿Cuánto tarda el proceso de la hipoteca?', answer: 'El proceso suele tardar de 30 a 45 días desde la solicitud hasta el cierre, pero puede variar según el tipo de préstamo, tu situación financiera y las condiciones del mercado. Algunos préstamos cierran más rápido y otros tardan más.' },
+  { question: '¿Qué documentos necesito para solicitar una hipoteca?', answer: 'Por lo general necesitas tus talones de pago recientes, formas W-2 o declaraciones de impuestos, estados de cuenta del banco, verificación de empleo, identificación e información sobre tus deudas y bienes. Si trabajas por tu cuenta, quizá necesites documentos adicionales, como estados de pérdidas y ganancias.' },
+  { question: '¿Qué pasa durante el avalúo?', answer: 'Un valuador con licencia revisa la propiedad para determinar su valor de mercado. Examina el estado de la casa, su tamaño y características, y la compara con propiedades parecidas que se vendieron hace poco en la zona. El avalúo ayuda a asegurar que el monto del préstamo sea adecuado para la propiedad.' },
+  { question: '¿Qué es el underwriting (suscripción)?', answer: 'Es el proceso en el que el prestamista revisa tu información financiera y los datos de la propiedad para decidir si calificas para el préstamo. El suscriptor evalúa tu historial de crédito, la estabilidad de tus ingresos y el valor de la propiedad para tomar la decisión final.' },
+  { question: '¿Puedo echarme para atrás después de hacer una oferta?', answer: 'Sí, normalmente puedes hacerlo durante el periodo de inspección o si no se concreta tu financiamiento. Tu contrato de compra debe indicar las contingencias que te permiten cancelar sin penalidad. Revisa siempre estos términos con cuidado junto con tu agente de bienes raíces.' },
+];
+const ratesFAQsEs: FAQItem[] = [
+  { question: '¿Cómo se determinan las tasas hipotecarias?', answer: 'Las tasas dependen de varios factores, como la economía en general, la inflación, las políticas de la Reserva Federal, tu puntaje de crédito, el monto del préstamo, el enganche, el tipo de préstamo y el plazo. Los prestamistas también toman en cuenta tu relación deuda-ingreso y tu historial de empleo.' },
+  { question: '¿Me conviene una tasa fija o una ajustable?', answer: 'Las hipotecas de tasa fija tienen pagos predecibles durante toda la vida del préstamo, lo que facilita tu presupuesto. Las de tasa ajustable (ARM) suelen empezar con tasas más bajas que pueden cambiar con el tiempo. Elige tasa fija si piensas quedarte mucho tiempo; considera una ARM si planeas mudarte o refinanciar en unos años.' },
+  { question: '¿Cuándo debo fijar mi tasa de interés?', answer: 'Por lo general se recomienda fijar la tasa cuando ya encontraste una propiedad y tienes contrato. La mayoría de los prestamistas ofrecen fijarla por 30 a 60 días. Fijarla te protege de aumentos durante el proceso de compra, pero no te beneficias si las tasas bajan, a menos que tengas una opción de float-down.' },
+  { question: '¿Qué es el APR?', answer: 'El APR (tasa de porcentaje anual) representa el costo total del préstamo: la tasa de interés más los cargos y otros costos asociados. Da una idea más completa de lo que cuesta el préstamo y te permite comparar ofertas con más precisión.' },
+  { question: '¿Puedo negociar la tasa de mi hipoteca?', answer: 'Sí, muchas veces puedes negociarla comparando ofertas de varios prestamistas, mejorando tu puntaje de crédito, dando más enganche o comprando puntos de descuento. Trabajar con un broker hipotecario también te puede dar acceso a mejores tasas de varios prestamistas.' },
+];
+const generalFAQs = lang === 'es' ? generalFAQsEs : generalFAQsEn;
+const processFAQs = lang === 'es' ? processFAQsEs : processFAQsEn;
+const ratesFAQs = lang === 'es' ? ratesFAQsEs : ratesFAQsEn;
 
 // FAQ JSON-LD for rich snippets in Google SERPs
 const allFaqs = [...generalFAQs, ...processFAQs, ...ratesFAQs];
@@ -68,9 +152,9 @@ const faqJsonLd = {
   <div class="bg-white py-4">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <nav class="text-sm">
-        <a href="/" class="text-gray-700 hover:text-gray-900">Home</a>
+        <a href={withLang('/', lang)} class="text-gray-700 hover:text-gray-900">{t.home}</a>
         <span class="mx-2 text-gray-500">/</span>
-        <span class="text-gray-700">FAQs</span>
+        <span class="text-gray-700">{t.crumb}</span>
       </nav>
     </div>
   </div>
@@ -79,20 +163,20 @@ const faqJsonLd = {
   <section class="py-16 bg-white">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
       <h1 class="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
-        Frequently Asked Questions
+        {t.h1}
       </h1>
       <p class="text-lg text-gray-600 mb-8 max-w-3xl mx-auto">
-        Find answers to the most common questions about mortgages, the home buying process, and working with Broker Lenders.
+        {t.heroP}
       </p>
       <div class="flex items-center justify-center gap-4">
         <a href="tel:+13853080273" class="bg-black text-white px-8 py-3 rounded-[48px] font-semibold hover:bg-red-600 hover:text-white transition-colors inline-flex items-center justify-center">
           <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
           </svg>
-          Call (385) 308-0273
+          {t.call}
         </a>
         <a href="https://pedrolira.my1003app.com/318973/register" target="_blank" rel="noopener noreferrer" class="bg-white text-black border border-black px-6 py-3 rounded-[48px] font-semibold transition-colors inline-flex items-center justify-center hover:bg-black hover:text-white">
-          Get started
+          {t.start}
         </a>
       </div>
     </div>
@@ -102,8 +186,8 @@ const faqJsonLd = {
   <section class="py-16 bg-gray-50">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="text-center mb-12">
-        <h2 class="text-3xl font-bold text-gray-900 mb-4">General Mortgage Questions</h2>
-        <p class="text-lg text-gray-600">Understanding the basics of home financing</p>
+        <h2 class="text-3xl font-bold text-gray-900 mb-4">{t.g}</h2>
+        <p class="text-lg text-gray-600">{t.gp}</p>
       </div>
       
       <div class="max-w-4xl mx-auto">
@@ -128,8 +212,8 @@ const faqJsonLd = {
   <section class="py-16 bg-white">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="text-center mb-12">
-        <h2 class="text-3xl font-bold text-gray-900 mb-4">The Home Buying Process</h2>
-        <p class="text-lg text-gray-600">Understanding what to expect during your mortgage journey</p>
+        <h2 class="text-3xl font-bold text-gray-900 mb-4">{t.p}</h2>
+        <p class="text-lg text-gray-600">{t.pp}</p>
       </div>
       
       <div class="max-w-4xl mx-auto">
@@ -154,8 +238,8 @@ const faqJsonLd = {
   <section class="py-16 bg-gray-50">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="text-center mb-12">
-        <h2 class="text-3xl font-bold text-gray-900 mb-4">Rates & Terms</h2>
-        <p class="text-lg text-gray-600">Understanding mortgage rates, terms, and costs</p>
+        <h2 class="text-3xl font-bold text-gray-900 mb-4">{t.r2}</h2>
+        <p class="text-lg text-gray-600">{t.rp}</p>
       </div>
       
       <div class="max-w-4xl mx-auto">
@@ -182,10 +266,10 @@ const faqJsonLd = {
       <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
         <div>
           <h2 class="text-3xl font-bold text-gray-900 mb-4">
-            Still have questions?
+            {t.still}
           </h2>
           <p class="text-lg text-gray-600 mb-8">
-            Our team of mortgage experts is here to help. Contact us today for personalized answers to your specific situation.
+            {t.stillP}
           </p>
           <div class="space-y-4">
             <div class="flex items-center space-x-3">
@@ -194,7 +278,7 @@ const faqJsonLd = {
                   <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" />
                 </svg>
               </div>
-              <span class="text-gray-700">Personalized guidance for your situation</span>
+              <span class="text-gray-700">{t.b1}</span>
             </div>
             <div class="flex items-center space-x-3">
               <div class="w-6 h-6 bg-green-500 rounded-full flex items-center justify-center">
@@ -202,7 +286,7 @@ const faqJsonLd = {
                   <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" />
                 </svg>
               </div>
-              <span class="text-gray-700">Expert advice from licensed professionals</span>
+              <span class="text-gray-700">{t.b2}</span>
             </div>
             <div class="flex items-center space-x-3">
               <div class="w-6 h-6 bg-green-500 rounded-full flex items-center justify-center">
@@ -210,29 +294,29 @@ const faqJsonLd = {
                   <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" />
                 </svg>
               </div>
-              <span class="text-gray-700">Multiple loan options to fit your needs</span>
+              <span class="text-gray-700">{t.b3}</span>
             </div>
           </div>
         </div>
         <div class="bg-gray-100 p-8 rounded-2xl">
-          <h3 class="text-xl font-semibold text-gray-900 mb-4">Contact Information</h3>
+          <h3 class="text-xl font-semibold text-gray-900 mb-4">{t.ci}</h3>
           <div class="space-y-4">
             <div>
-              <h4 class="font-semibold text-gray-900">Phone</h4>
+              <h4 class="font-semibold text-gray-900">{t.phone}</h4>
               <a href="tel:+13853080273" class="text-gray-600 hover:text-gray-900">(385) 308-0273</a>
             </div>
             <div>
-              <h4 class="font-semibold text-gray-900">Email</h4>
+              <h4 class="font-semibold text-gray-900">{t.email}</h4>
               <a href="mailto:support@agentesocial.com" class="text-gray-600 hover:text-gray-900">support@agentesocial.com</a>
             </div>
             <div>
-              <h4 class="font-semibold text-gray-900">Hours</h4>
-              <p class="text-gray-600">Monday - Friday: 8:00 AM - 6:00 PM</p>
-              <p class="text-gray-600">Saturday: 9:00 AM - 4:00 PM</p>
+              <h4 class="font-semibold text-gray-900">{t.hours}</h4>
+              <p class="text-gray-600">{t.h1d}</p>
+              <p class="text-gray-600">{t.h2d}</p>
             </div>
           </div>
           <a href="https://pedrolira.my1003app.com/318973/register" target="_blank" rel="noopener noreferrer" class="w-full bg-black text-white py-3 px-6 rounded-[48px] font-semibold hover:bg-red-600 hover:text-white transition-colors inline-flex items-center justify-center mt-6">
-            Get started today
+            {t.today}
           </a>
         </div>
       </div>
@@ -246,17 +330,17 @@ const faqJsonLd = {
   <section class="py-16 bg-white">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
       <h2 class="text-3xl font-bold text-gray-900 mb-8">
-        Ready to start your home buying journey?
+        {t.ready}
       </h2>
       <div class="flex items-center justify-center gap-4">
         <a href="https://pedrolira.my1003app.com/318973/register" target="_blank" rel="noopener noreferrer" class="bg-black text-white px-8 py-3 rounded-[48px] font-semibold hover:bg-red-600 hover:text-white transition-colors inline-flex items-center justify-center">
-          Get started
+          {t.start}
         </a>
         <a href="tel:+13853080273" class="bg-white text-black border border-black px-6 py-3 rounded-[48px] font-semibold transition-colors inline-flex items-center justify-center hover:bg-black hover:text-white">
           <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
           </svg>
-          Call (385) 308-0273
+          {t.call}
         </a>
       </div>
     </div>
