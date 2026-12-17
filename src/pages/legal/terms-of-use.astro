@@ -11,6 +11,20 @@ const lang = langDePagina(Astro);
 const dict = lang === 'es' ? esDict : enDict;
 const enB64 = Buffer.from(JSON.stringify(enDict)).toString('base64');
 const esB64 = Buffer.from(JSON.stringify(esDict)).toString('base64');
+// Texto del diccionario del idioma de la página para cada `data-i18n`, para que el
+// HTML del servidor ya venga en ese idioma (el script de abajo sigue cambiándolo
+// sin recargar). Si falta la clave, usa el inglés.
+const buscar = (obj: any, clave: string) => clave.split('.').reduce((o: any, k) => (o && k in o ? o[k] : undefined), obj);
+const t = (clave: string): string => {
+  const v = buscar(dict, clave);
+  return typeof v === 'string' ? v : String(buscar(enDict, clave) ?? '');
+};
+// "Acceso: Solicitar ..." -> ["Acceso:", "Solicitar ..."] para los puntos con negritas.
+const tPartes = (clave: string): [string, string] => {
+  const v = t(clave);
+  const i = v.indexOf(':');
+  return i < 0 ? ['', v] : [v.slice(0, i + 1), v.slice(i + 1).trim()];
+};
 ---
 
 <Layout
@@ -30,15 +44,15 @@ const esB64 = Buffer.from(JSON.stringify(esDict)).toString('base64');
         <nav class="flex" aria-label="Breadcrumb">
           <ol class="flex items-center space-x-2">
             <li>
-              <a href="/" class="text-gray-500 hover:text-gray-700 transition-colors" data-i18n="breadcrumb.home">Home</a>
+              <a href="/" class="text-gray-500 hover:text-gray-700 transition-colors" data-i18n="breadcrumb.home">{t('breadcrumb.home')}</a>
             </li>
             <li class="flex items-center">
               <span class="text-gray-400 mx-2">/</span>
-              <a href="/legal/terms-of-use" class="text-gray-500 hover:text-gray-700 transition-colors" data-i18n="breadcrumb.legal">Legal</a>
+              <a href="/legal/terms-of-use" class="text-gray-500 hover:text-gray-700 transition-colors" data-i18n="breadcrumb.legal">{t('breadcrumb.legal')}</a>
             </li>
             <li class="flex items-center">
               <span class="text-gray-400 mx-2">/</span>
-              <span class="text-gray-900 font-medium" data-i18n="breadcrumb.terms_of_use">Terms of Use</span>
+              <span class="text-gray-900 font-medium" data-i18n="breadcrumb.terms_of_use">{t('breadcrumb.terms_of_use')}</span>
             </li>
           </ol>
         </nav>
@@ -54,22 +68,16 @@ const esB64 = Buffer.from(JSON.stringify(esDict)).toString('base64');
             
             <!-- Page Title and Last Update -->
             <div class="border-b border-gray-200 pb-6 mb-8">
-              <h1 class="text-3xl font-bold text-gray-900 mb-2" data-i18n="page.title">Broker Lenders Terms of Use</h1>
-              <p class="text-sm text-gray-600" data-i18n="page.lastUpdate">Last Update: 31/10/2025</p>
+              <h1 class="text-3xl font-bold text-gray-900 mb-2" data-i18n="page.title">{t('page.title')}</h1>
+              <p class="text-sm text-gray-600" data-i18n="page.lastUpdate">{t('page.lastUpdate')}</p>
             </div>
             
             <section id="acceptance">
-              <h2 class="text-2xl font-bold text-gray-900 mb-4" data-i18n="sections.acceptance.title">1. Acceptance of Terms</h2>
+              <h2 class="text-2xl font-bold text-gray-900 mb-4" data-i18n="sections.acceptance.title">{t('sections.acceptance.title')}</h2>
               <div class="prose prose-gray max-w-none">
-                <p class="text-gray-700 leading-relaxed mb-4" data-i18n="sections.acceptance.p1">
-                  Welcome to Broker Lenders. These Terms of Use ("Terms") govern your use of our website and services. By accessing or using our website, you agree to be bound by these Terms and our Privacy Policy.
-                </p>
-                <p class="text-gray-700 leading-relaxed mb-4" data-i18n="sections.acceptance.p2">
-                  Broker Lenders is operated by Pedro Lira (NMLS #318973) and Xpert Home Lending (NMLS #2179191). We are licensed mortgage professionals committed to providing exceptional service while maintaining compliance with all applicable laws and regulations.
-                </p>
-                <p class="text-gray-700 leading-relaxed" data-i18n="sections.acceptance.p3">
-                  If you do not agree to these Terms, please do not use our website or services.
-                </p>
+                <p class="text-gray-700 leading-relaxed mb-4" data-i18n="sections.acceptance.p1">{t('sections.acceptance.p1')}</p>
+                <p class="text-gray-700 leading-relaxed mb-4" data-i18n="sections.acceptance.p2">{t('sections.acceptance.p2')}</p>
+                <p class="text-gray-700 leading-relaxed" data-i18n="sections.acceptance.p3">{t('sections.acceptance.p3')}</p>
               </div>
             </section>
 
@@ -77,17 +85,11 @@ const esB64 = Buffer.from(JSON.stringify(esDict)).toString('base64');
             <hr class="border-t border-gray-200 my-8">
 
             <section id="use-of-website">
-              <h2 class="text-2xl font-bold text-gray-900 mb-4" data-i18n="sections.use.title">2. Use of Website</h2>
+              <h2 class="text-2xl font-bold text-gray-900 mb-4" data-i18n="sections.use.title">{t('sections.use.title')}</h2>
               <div class="prose prose-gray max-w-none">
-                <p class="text-gray-700 leading-relaxed mb-4" data-i18n="sections.use.p1">
-                  You may use our website for lawful purposes only. You agree to use the website in accordance with all applicable laws, regulations, and these Terms.
-                </p>
-                <p class="text-gray-700 leading-relaxed mb-4" data-i18n="sections.use.p2">
-                  Our website provides information about mortgage lending services, rates, and loan programs. The information provided is for general informational purposes and does not constitute a commitment to lend or guarantee of loan approval.
-                </p>
-                <p class="text-gray-700 leading-relaxed" data-i18n="sections.use.p3">
-                  You are responsible for ensuring that your use of the website complies with all applicable laws in your jurisdiction.
-                </p>
+                <p class="text-gray-700 leading-relaxed mb-4" data-i18n="sections.use.p1">{t('sections.use.p1')}</p>
+                <p class="text-gray-700 leading-relaxed mb-4" data-i18n="sections.use.p2">{t('sections.use.p2')}</p>
+                <p class="text-gray-700 leading-relaxed" data-i18n="sections.use.p3">{t('sections.use.p3')}</p>
               </div>
             </section>
 
@@ -95,17 +97,11 @@ const esB64 = Buffer.from(JSON.stringify(esDict)).toString('base64');
             <hr class="border-t border-gray-200 my-8">
 
             <section id="user-accounts">
-              <h2 class="text-2xl font-bold text-gray-900 mb-4" data-i18n="sections.accounts.title">3. User Accounts</h2>
+              <h2 class="text-2xl font-bold text-gray-900 mb-4" data-i18n="sections.accounts.title">{t('sections.accounts.title')}</h2>
               <div class="prose prose-gray max-w-none">
-                <p class="text-gray-700 leading-relaxed mb-4" data-i18n="sections.accounts.p1">
-                  When creating an account with us, you must provide accurate, complete, and current information. You are responsible for maintaining the confidentiality of your account credentials and for all activities that occur under your account.
-                </p>
-                <p class="text-gray-700 leading-relaxed mb-4" data-i18n="sections.accounts.p2">
-                  You agree to notify us immediately of any unauthorized use of your account or any other breach of security.
-                </p>
-                <p class="text-gray-700 leading-relaxed" data-i18n="sections.accounts.p3">
-                  We reserve the right to suspend or terminate accounts that violate these Terms or engage in fraudulent or illegal activities.
-                </p>
+                <p class="text-gray-700 leading-relaxed mb-4" data-i18n="sections.accounts.p1">{t('sections.accounts.p1')}</p>
+                <p class="text-gray-700 leading-relaxed mb-4" data-i18n="sections.accounts.p2">{t('sections.accounts.p2')}</p>
+                <p class="text-gray-700 leading-relaxed" data-i18n="sections.accounts.p3">{t('sections.accounts.p3')}</p>
               </div>
             </section>
 
@@ -113,22 +109,20 @@ const esB64 = Buffer.from(JSON.stringify(esDict)).toString('base64');
             <hr class="border-t border-gray-200 my-8">
 
             <section id="prohibited-uses">
-              <h2 class="text-2xl font-bold text-gray-900 mb-4" data-i18n="sections.prohibited.title">4. Prohibited Uses</h2>
+              <h2 class="text-2xl font-bold text-gray-900 mb-4" data-i18n="sections.prohibited.title">{t('sections.prohibited.title')}</h2>
               <div class="prose prose-gray max-w-none">
-                <p class="text-gray-700 leading-relaxed mb-4" data-i18n="sections.prohibited.intro">You may not use our website:</p>
+                <p class="text-gray-700 leading-relaxed mb-4" data-i18n="sections.prohibited.intro">{t('sections.prohibited.intro')}</p>
                 <ul class="list-disc pl-6 text-gray-700 space-y-2 mb-4">
-                  <li data-i18n="sections.prohibited.items.i1">For any unlawful purpose or to solicit others to perform unlawful acts</li>
-                  <li data-i18n="sections.prohibited.items.i2">To violate any international, federal, provincial, or state regulations, rules, laws, or local ordinances</li>
-                  <li data-i18n="sections.prohibited.items.i3">To infringe upon or violate our intellectual property rights or the intellectual property rights of others</li>
-                  <li data-i18n="sections.prohibited.items.i4">To harass, abuse, insult, harm, defame, slander, disparage, intimidate, or discriminate</li>
-                  <li data-i18n="sections.prohibited.items.i5">To submit false or misleading information</li>
-                  <li data-i18n="sections.prohibited.items.i6">To upload or transmit viruses or any other type of malicious code</li>
-                  <li data-i18n="sections.prohibited.items.i7">To spam, phish, pharm, pretext, spider, crawl, or scrape</li>
-                  <li data-i18n="sections.prohibited.items.i8">For any obscene or immoral purpose</li>
+                  <li data-i18n="sections.prohibited.items.i1">{t('sections.prohibited.items.i1')}</li>
+                  <li data-i18n="sections.prohibited.items.i2">{t('sections.prohibited.items.i2')}</li>
+                  <li data-i18n="sections.prohibited.items.i3">{t('sections.prohibited.items.i3')}</li>
+                  <li data-i18n="sections.prohibited.items.i4">{t('sections.prohibited.items.i4')}</li>
+                  <li data-i18n="sections.prohibited.items.i5">{t('sections.prohibited.items.i5')}</li>
+                  <li data-i18n="sections.prohibited.items.i6">{t('sections.prohibited.items.i6')}</li>
+                  <li data-i18n="sections.prohibited.items.i7">{t('sections.prohibited.items.i7')}</li>
+                  <li data-i18n="sections.prohibited.items.i8">{t('sections.prohibited.items.i8')}</li>
                 </ul>
-                <p class="text-gray-700 leading-relaxed" data-i18n="sections.prohibited.pEnd">
-                  We reserve the right to terminate your use of the website for violating any of the prohibited uses.
-                </p>
+                <p class="text-gray-700 leading-relaxed" data-i18n="sections.prohibited.pEnd">{t('sections.prohibited.pEnd')}</p>
               </div>
             </section>
 
@@ -136,17 +130,11 @@ const esB64 = Buffer.from(JSON.stringify(esDict)).toString('base64');
             <hr class="border-t border-gray-200 my-8">
 
             <section id="intellectual-property">
-              <h2 class="text-2xl font-bold text-gray-900 mb-4" data-i18n="sections.ip.title">5. Intellectual Property</h2>
+              <h2 class="text-2xl font-bold text-gray-900 mb-4" data-i18n="sections.ip.title">{t('sections.ip.title')}</h2>
               <div class="prose prose-gray max-w-none">
-                <p class="text-gray-700 leading-relaxed mb-4" data-i18n="sections.ip.p1">
-                  The website and its original content, features, and functionality are and will remain the exclusive property of Broker Lenders and its licensors. The website is protected by copyright, trademark, and other laws.
-                </p>
-                <p class="text-gray-700 leading-relaxed mb-4" data-i18n="sections.ip.p2">
-                  Our trademarks and trade dress may not be used in connection with any product or service without our prior written consent.
-                </p>
-                <p class="text-gray-700 leading-relaxed" data-i18n="sections.ip.p3">
-                  You may not reproduce, distribute, modify, create derivative works of, publicly display, publicly perform, republish, download, store, or transmit any of the material on our website without our prior written consent.
-                </p>
+                <p class="text-gray-700 leading-relaxed mb-4" data-i18n="sections.ip.p1">{t('sections.ip.p1')}</p>
+                <p class="text-gray-700 leading-relaxed mb-4" data-i18n="sections.ip.p2">{t('sections.ip.p2')}</p>
+                <p class="text-gray-700 leading-relaxed" data-i18n="sections.ip.p3">{t('sections.ip.p3')}</p>
               </div>
             </section>
 
@@ -154,17 +142,11 @@ const esB64 = Buffer.from(JSON.stringify(esDict)).toString('base64');
             <hr class="border-t border-gray-200 my-8">
 
             <section id="privacy">
-              <h2 class="text-2xl font-bold text-gray-900 mb-4" data-i18n="sections.privacy.title">6. Privacy</h2>
+              <h2 class="text-2xl font-bold text-gray-900 mb-4" data-i18n="sections.privacy.title">{t('sections.privacy.title')}</h2>
               <div class="prose prose-gray max-w-none">
-                <p class="text-gray-700 leading-relaxed mb-4" data-i18n="sections.privacy.p1">
-                  Your privacy is important to us. Please review our Privacy Policy, which also governs your use of the website, to understand our practices.
-                </p>
-                <p class="text-gray-700 leading-relaxed mb-4" data-i18n="sections.privacy.p2">
-                  By using our website, you consent to the collection and use of information as outlined in our Privacy Policy.
-                </p>
-                <p class="text-gray-700 leading-relaxed" data-i18n="sections.privacy.p3">
-                  We implement appropriate security measures to protect your personal information against unauthorized access, alteration, disclosure, or destruction.
-                </p>
+                <p class="text-gray-700 leading-relaxed mb-4" data-i18n="sections.privacy.p1">{t('sections.privacy.p1')}</p>
+                <p class="text-gray-700 leading-relaxed mb-4" data-i18n="sections.privacy.p2">{t('sections.privacy.p2')}</p>
+                <p class="text-gray-700 leading-relaxed" data-i18n="sections.privacy.p3">{t('sections.privacy.p3')}</p>
               </div>
             </section>
 
@@ -172,17 +154,11 @@ const esB64 = Buffer.from(JSON.stringify(esDict)).toString('base64');
             <hr class="border-t border-gray-200 my-8">
 
             <section id="disclaimers">
-              <h2 class="text-2xl font-bold text-gray-900 mb-4" data-i18n="sections.disclaimers.title">7. Disclaimers</h2>
+              <h2 class="text-2xl font-bold text-gray-900 mb-4" data-i18n="sections.disclaimers.title">{t('sections.disclaimers.title')}</h2>
               <div class="prose prose-gray max-w-none">
-                <p class="text-gray-700 leading-relaxed mb-4" data-i18n="sections.disclaimers.p1">
-                  The information on this website is provided on an "as is" basis. To the fullest extent permitted by law, Broker Lenders excludes all representations, warranties, conditions, and terms.
-                </p>
-                <p class="text-gray-700 leading-relaxed mb-4" data-i18n="sections.disclaimers.p2">
-                  We do not warrant that the website will be constantly available, or available at all, or that the information on the website is complete, true, accurate, or non-misleading.
-                </p>
-                <p class="text-gray-700 leading-relaxed" data-i18n="sections.disclaimers.p3">
-                  Interest rates, loan terms, and program availability are subject to change without notice. All loan applications are subject to credit approval and property appraisal.
-                </p>
+                <p class="text-gray-700 leading-relaxed mb-4" data-i18n="sections.disclaimers.p1">{t('sections.disclaimers.p1')}</p>
+                <p class="text-gray-700 leading-relaxed mb-4" data-i18n="sections.disclaimers.p2">{t('sections.disclaimers.p2')}</p>
+                <p class="text-gray-700 leading-relaxed" data-i18n="sections.disclaimers.p3">{t('sections.disclaimers.p3')}</p>
               </div>
             </section>
 
@@ -190,17 +166,11 @@ const esB64 = Buffer.from(JSON.stringify(esDict)).toString('base64');
             <hr class="border-t border-gray-200 my-8">
 
             <section id="limitation-liability">
-              <h2 class="text-2xl font-bold text-gray-900 mb-4" data-i18n="sections.liability.title">8. Limitation of Liability</h2>
+              <h2 class="text-2xl font-bold text-gray-900 mb-4" data-i18n="sections.liability.title">{t('sections.liability.title')}</h2>
               <div class="prose prose-gray max-w-none">
-                <p class="text-gray-700 leading-relaxed mb-4" data-i18n="sections.liability.p1">
-                  In no event shall Broker Lenders, Pedro Lira, or Xpert Home Lending be liable for any indirect, incidental, special, consequential, or punitive damages, including without limitation, loss of profits, data, use, goodwill, or other intangible losses.
-                </p>
-                <p class="text-gray-700 leading-relaxed mb-4" data-i18n="sections.liability.p2">
-                  Our total liability to you for all damages, losses, and causes of action shall not exceed the amount paid by you, if any, for accessing this website.
-                </p>
-                <p class="text-gray-700 leading-relaxed" data-i18n="sections.liability.p3">
-                  Some jurisdictions do not allow the exclusion of certain warranties or the limitation of liability for consequential or incidental damages, so the above limitations may not apply to you.
-                </p>
+                <p class="text-gray-700 leading-relaxed mb-4" data-i18n="sections.liability.p1">{t('sections.liability.p1')}</p>
+                <p class="text-gray-700 leading-relaxed mb-4" data-i18n="sections.liability.p2">{t('sections.liability.p2')}</p>
+                <p class="text-gray-700 leading-relaxed" data-i18n="sections.liability.p3">{t('sections.liability.p3')}</p>
               </div>
             </section>
 
@@ -208,14 +178,10 @@ const esB64 = Buffer.from(JSON.stringify(esDict)).toString('base64');
             <hr class="border-t border-gray-200 my-8">
 
             <section id="indemnification">
-              <h2 class="text-2xl font-bold text-gray-900 mb-4" data-i18n="sections.indemnification.title">9. Indemnification</h2>
+              <h2 class="text-2xl font-bold text-gray-900 mb-4" data-i18n="sections.indemnification.title">{t('sections.indemnification.title')}</h2>
               <div class="prose prose-gray max-w-none">
-                <p class="text-gray-700 leading-relaxed mb-4" data-i18n="sections.indemnification.p1">
-                  You agree to defend, indemnify, and hold harmless Broker Lenders, Pedro Lira, Xpert Home Lending, and their respective officers, directors, employees, and agents from and against any and all claims, damages, obligations, losses, liabilities, costs, or debt, and expenses (including but not limited to attorney's fees).
-                </p>
-                <p class="text-gray-700 leading-relaxed" data-i18n="sections.indemnification.p2">
-                  This indemnification applies to claims arising from your use of and access to the website, your violation of these Terms, or your violation of any third-party right, including without limitation any copyright, property, or privacy right.
-                </p>
+                <p class="text-gray-700 leading-relaxed mb-4" data-i18n="sections.indemnification.p1">{t('sections.indemnification.p1')}</p>
+                <p class="text-gray-700 leading-relaxed" data-i18n="sections.indemnification.p2">{t('sections.indemnification.p2')}</p>
               </div>
             </section>
 
@@ -223,17 +189,11 @@ const esB64 = Buffer.from(JSON.stringify(esDict)).toString('base64');
             <hr class="border-t border-gray-200 my-8">
 
             <section id="termination">
-              <h2 class="text-2xl font-bold text-gray-900 mb-4" data-i18n="sections.termination.title">10. Termination</h2>
+              <h2 class="text-2xl font-bold text-gray-900 mb-4" data-i18n="sections.termination.title">{t('sections.termination.title')}</h2>
               <div class="prose prose-gray max-w-none">
-                <p class="text-gray-700 leading-relaxed mb-4" data-i18n="sections.termination.p1">
-                  We may terminate or suspend your account and bar access to the website immediately, without prior notice or liability, under our sole discretion, for any reason whatsoever and without limitation, including but not limited to a breach of the Terms.
-                </p>
-                <p class="text-gray-700 leading-relaxed mb-4" data-i18n="sections.termination.p2">
-                  If you wish to terminate your account, you may simply discontinue using the website.
-                </p>
-                <p class="text-gray-700 leading-relaxed" data-i18n="sections.termination.p3">
-                  All provisions of the Terms which by their nature should survive termination shall survive termination, including, without limitation, ownership provisions, warranty disclaimers, indemnity, and limitations of liability.
-                </p>
+                <p class="text-gray-700 leading-relaxed mb-4" data-i18n="sections.termination.p1">{t('sections.termination.p1')}</p>
+                <p class="text-gray-700 leading-relaxed mb-4" data-i18n="sections.termination.p2">{t('sections.termination.p2')}</p>
+                <p class="text-gray-700 leading-relaxed" data-i18n="sections.termination.p3">{t('sections.termination.p3')}</p>
               </div>
             </section>
 
@@ -241,32 +201,20 @@ const esB64 = Buffer.from(JSON.stringify(esDict)).toString('base64');
             <hr class="border-t border-gray-200 my-8">
 
             <section id="governing-law">
-              <h2 class="text-2xl font-bold text-gray-900 mb-4" data-i18n="sections.law.title">11. Governing Law</h2>
+              <h2 class="text-2xl font-bold text-gray-900 mb-4" data-i18n="sections.law.title">{t('sections.law.title')}</h2>
               <div class="prose prose-gray max-w-none">
-                <p class="text-gray-700 leading-relaxed mb-4" data-i18n="sections.law.p1">
-                  These Terms shall be interpreted and governed by the laws of the State of California, without regard to its conflict of law provisions.
-                </p>
-                <p class="text-gray-700 leading-relaxed mb-4" data-i18n="sections.law.p2">
-                  Our failure to enforce any right or provision of these Terms will not be considered a waiver of those rights.
-                </p>
-                <p class="text-gray-700 leading-relaxed" data-i18n="sections.law.p3">
-                  If any provision of these Terms is held to be invalid or unenforceable by a court, the remaining provisions of these Terms will remain in effect.
-                </p>
+                <p class="text-gray-700 leading-relaxed mb-4" data-i18n="sections.law.p1">{t('sections.law.p1')}</p>
+                <p class="text-gray-700 leading-relaxed mb-4" data-i18n="sections.law.p2">{t('sections.law.p2')}</p>
+                <p class="text-gray-700 leading-relaxed" data-i18n="sections.law.p3">{t('sections.law.p3')}</p>
               </div>
             </section>
 
             <section id="licensing">
-              <h2 class="text-2xl font-bold text-gray-900 mb-4" data-i18n="sections.licensing.title">12. Licensing and Regulatory Notices</h2>
+              <h2 class="text-2xl font-bold text-gray-900 mb-4" data-i18n="sections.licensing.title">{t('sections.licensing.title')}</h2>
               <div class="prose prose-gray max-w-none">
-                <p class="text-gray-700 leading-relaxed mb-4" data-i18n="sections.licensing.p1">
-                  Pedro Lira NMLS #318973 | Xpert Home Lending NMLS #2179191. You can verify our licenses at NMLS Consumer Access (nmlsconsumeraccess.org). We operate only in the states where we hold an active license; the list appears on our Disclosures and Licenses page.
-                </p>
-                <p class="text-gray-700 leading-relaxed mb-4" data-i18n="sections.licensing.p2">
-                  Equal Housing Opportunity. We comply with the Fair Housing Act and the Equal Credit Opportunity Act. We do not discriminate on the basis of race, color, religion, national origin, sex, disability, familial status, age, marital status, sexual orientation, gender identity, or because income comes from a public assistance program.
-                </p>
-                <p class="text-gray-700 leading-relaxed" data-i18n="sections.licensing.p3">
-                  Notice for Texas residents: complaints regarding mortgage companies should be sent to the Texas Department of Savings and Mortgage Lending, 2601 North Lamar, Suite 201, Austin, Texas 78705. The complaint form and procedure, including access to the recovery fund, are published at sml.texas.gov.
-                </p>
+                <p class="text-gray-700 leading-relaxed mb-4" data-i18n="sections.licensing.p1">{t('sections.licensing.p1')}</p>
+                <p class="text-gray-700 leading-relaxed mb-4" data-i18n="sections.licensing.p2">{t('sections.licensing.p2')}</p>
+                <p class="text-gray-700 leading-relaxed" data-i18n="sections.licensing.p3">{t('sections.licensing.p3')}</p>
               </div>
             </section>
 
@@ -274,16 +222,14 @@ const esB64 = Buffer.from(JSON.stringify(esDict)).toString('base64');
             <hr class="border-t border-gray-200 my-8">
 
             <section id="no-advice">
-              <h2 class="text-2xl font-bold text-gray-900 mb-4" data-i18n="sections.noAdvice.title">13. Our Tools Are Estimates, Not an Offer of Credit</h2>
+              <h2 class="text-2xl font-bold text-gray-900 mb-4" data-i18n="sections.noAdvice.title">{t('sections.noAdvice.title')}</h2>
               <div class="prose prose-gray max-w-none">
-                <p class="text-gray-700 leading-relaxed mb-4" data-i18n="sections.noAdvice.p1">
-                  The calculators, rates, comparison tools and prequalification results on the Site are estimates provided for informational and educational purposes. They depend on the data you enter and on general assumptions about taxes, insurance and market conditions.
-                </p>
+                <p class="text-gray-700 leading-relaxed mb-4" data-i18n="sections.noAdvice.p1">{t('sections.noAdvice.p1')}</p>
                 <ul class="list-disc pl-6 text-gray-700 space-y-2">
-                  <li data-i18n="sections.noAdvice.items.i1">They are not an offer of credit, a commitment to lend, or an approval.</li>
-                  <li data-i18n="sections.noAdvice.items.i2">They are not a Loan Estimate under TILA-RESPA. Only the Loan Estimate a lender issues after a complete application reflects actual terms.</li>
-                  <li data-i18n="sections.noAdvice.items.i3">Rates shown are for reference, change without notice, and depend on your profile, the program and the rate lock.</li>
-                  <li data-i18n="sections.noAdvice.items.i4">Nothing on the Site is legal, tax, accounting or investment advice. Consult a professional licensed in your state.</li>
+                  <li data-i18n="sections.noAdvice.items.i1">{t('sections.noAdvice.items.i1')}</li>
+                  <li data-i18n="sections.noAdvice.items.i2">{t('sections.noAdvice.items.i2')}</li>
+                  <li data-i18n="sections.noAdvice.items.i3">{t('sections.noAdvice.items.i3')}</li>
+                  <li data-i18n="sections.noAdvice.items.i4">{t('sections.noAdvice.items.i4')}</li>
                 </ul>
               </div>
             </section>
@@ -292,11 +238,9 @@ const esB64 = Buffer.from(JSON.stringify(esDict)).toString('base64');
             <hr class="border-t border-gray-200 my-8">
 
             <section id="electronic-communications">
-              <h2 class="text-2xl font-bold text-gray-900 mb-4" data-i18n="sections.electronicCommunications.title">14. Electronic Communications (E-SIGN)</h2>
+              <h2 class="text-2xl font-bold text-gray-900 mb-4" data-i18n="sections.electronicCommunications.title">{t('sections.electronicCommunications.title')}</h2>
               <div class="prose prose-gray max-w-none">
-                <p class="text-gray-700 leading-relaxed" data-i18n="sections.electronicCommunications.p1">
-                  By using the Site, you consent to receive notices, agreements, disclosures and other communications relating to the Services electronically, as provided by the E-SIGN Act. Those electronic communications satisfy any legal requirement that they be in writing. To receive them you need an internet-connected device, an up-to-date browser and a valid email account. You may withdraw this consent or request a paper copy by writing to support@agentesocial.com.
-                </p>
+                <p class="text-gray-700 leading-relaxed" data-i18n="sections.electronicCommunications.p1">{t('sections.electronicCommunications.p1')}</p>
               </div>
             </section>
 
@@ -304,20 +248,16 @@ const esB64 = Buffer.from(JSON.stringify(esDict)).toString('base64');
             <hr class="border-t border-gray-200 my-8">
 
             <section id="arbitration">
-              <h2 class="text-2xl font-bold text-gray-900 mb-4" data-i18n="sections.arbitration.title">15. Binding Arbitration and Class Action Waiver</h2>
+              <h2 class="text-2xl font-bold text-gray-900 mb-4" data-i18n="sections.arbitration.title">{t('sections.arbitration.title')}</h2>
               <div class="prose prose-gray max-w-none">
-                <p class="text-gray-700 leading-relaxed mb-4" data-i18n="sections.arbitration.p1">
-                  READ THIS SECTION CAREFULLY: IT AFFECTS YOUR RIGHTS. Any dispute arising out of these Terms or your use of the Site will be resolved by individual, binding arbitration administered by the American Arbitration Association under its Consumer Arbitration Rules, and not in court, except as set out below. The Federal Arbitration Act governs the interpretation of this section.
-                </p>
+                <p class="text-gray-700 leading-relaxed mb-4" data-i18n="sections.arbitration.p1">{t('sections.arbitration.p1')}</p>
                 <ul class="list-disc pl-6 text-gray-700 space-y-2 mb-4">
-                  <li data-i18n="sections.arbitration.items.i1">You and we waive the right to a jury trial.</li>
-                  <li data-i18n="sections.arbitration.items.i2">Claims are brought on an individual basis. Neither party may act as a plaintiff or class member in a class or representative action, or consolidate the claims of several people.</li>
-                  <li data-i18n="sections.arbitration.items.i3">Claims that may be brought in small claims court, and actions seeking injunctive relief to protect intellectual property, are excluded from arbitration.</li>
-                  <li data-i18n="sections.arbitration.items.i4">Before starting an arbitration, the claiming party will send written notice describing the dispute and allow 30 days to resolve it in good faith.</li>
+                  <li data-i18n="sections.arbitration.items.i1">{t('sections.arbitration.items.i1')}</li>
+                  <li data-i18n="sections.arbitration.items.i2">{t('sections.arbitration.items.i2')}</li>
+                  <li data-i18n="sections.arbitration.items.i3">{t('sections.arbitration.items.i3')}</li>
+                  <li data-i18n="sections.arbitration.items.i4">{t('sections.arbitration.items.i4')}</li>
                 </ul>
-                <p class="text-gray-700 leading-relaxed" data-i18n="sections.arbitration.pEnd">
-                  Right to opt out: you may reject this arbitration clause by sending written notice to support@agentesocial.com within 30 days of your first use of the Site, stating your name, address and your decision to opt out. Opting out does not affect any other part of these Terms. If the class action waiver is found unenforceable, this entire arbitration section is void.
-                </p>
+                <p class="text-gray-700 leading-relaxed" data-i18n="sections.arbitration.pEnd">{t('sections.arbitration.pEnd')}</p>
               </div>
             </section>
 
@@ -325,11 +265,9 @@ const esB64 = Buffer.from(JSON.stringify(esDict)).toString('base64');
             <hr class="border-t border-gray-200 my-8">
 
             <section id="time-to-claim">
-              <h2 class="text-2xl font-bold text-gray-900 mb-4" data-i18n="sections.timeToClaim.title">16. Time Limit for Claims</h2>
+              <h2 class="text-2xl font-bold text-gray-900 mb-4" data-i18n="sections.timeToClaim.title">{t('sections.timeToClaim.title')}</h2>
               <div class="prose prose-gray max-w-none">
-                <p class="text-gray-700 leading-relaxed" data-i18n="sections.timeToClaim.p1">
-                  Any claim arising out of your use of the Site or these Terms must be brought within ONE (1) YEAR of the event giving rise to it, to the extent applicable law allows the parties to agree on that period. After that time the claim is permanently barred.
-                </p>
+                <p class="text-gray-700 leading-relaxed" data-i18n="sections.timeToClaim.p1">{t('sections.timeToClaim.p1')}</p>
               </div>
             </section>
 
@@ -337,15 +275,15 @@ const esB64 = Buffer.from(JSON.stringify(esDict)).toString('base64');
             <hr class="border-t border-gray-200 my-8">
 
             <section id="general-provisions">
-              <h2 class="text-2xl font-bold text-gray-900 mb-4" data-i18n="sections.generalProvisions.title">17. General Provisions</h2>
+              <h2 class="text-2xl font-bold text-gray-900 mb-4" data-i18n="sections.generalProvisions.title">{t('sections.generalProvisions.title')}</h2>
               <div class="prose prose-gray max-w-none">
                 <ul class="list-disc pl-6 text-gray-700 space-y-2">
-                  <li data-i18n="sections.generalProvisions.items.i1">Severability: if a provision is held invalid, the rest remains in full force.</li>
-                  <li data-i18n="sections.generalProvisions.items.i2">No waiver: our failure to enforce a provision is not a waiver of it.</li>
-                  <li data-i18n="sections.generalProvisions.items.i3">Assignment: you may not assign these Terms without our written consent; we may assign them as part of a reorganization or sale of the business.</li>
-                  <li data-i18n="sections.generalProvisions.items.i4">Entire agreement: these Terms and the Privacy Policy are the complete agreement between you and us regarding the Site.</li>
-                  <li data-i18n="sections.generalProvisions.items.i5">Force majeure: we are not liable for failures caused by events beyond our reasonable control.</li>
-                  <li data-i18n="sections.generalProvisions.items.i6">Venue: except as provided in the arbitration section, the state and federal courts of Salt Lake County, Utah have exclusive jurisdiction.</li>
+                  <li data-i18n="sections.generalProvisions.items.i1">{t('sections.generalProvisions.items.i1')}</li>
+                  <li data-i18n="sections.generalProvisions.items.i2">{t('sections.generalProvisions.items.i2')}</li>
+                  <li data-i18n="sections.generalProvisions.items.i3">{t('sections.generalProvisions.items.i3')}</li>
+                  <li data-i18n="sections.generalProvisions.items.i4">{t('sections.generalProvisions.items.i4')}</li>
+                  <li data-i18n="sections.generalProvisions.items.i5">{t('sections.generalProvisions.items.i5')}</li>
+                  <li data-i18n="sections.generalProvisions.items.i6">{t('sections.generalProvisions.items.i6')}</li>
                 </ul>
               </div>
             </section>
@@ -357,17 +295,11 @@ const esB64 = Buffer.from(JSON.stringify(esDict)).toString('base64');
             <hr class="border-t border-gray-200 my-8">
 
             <section id="changes">
-              <h2 class="text-2xl font-bold text-gray-900 mb-4" data-i18n="sections.changes.title">18. Changes to Terms</h2>
+              <h2 class="text-2xl font-bold text-gray-900 mb-4" data-i18n="sections.changes.title">{t('sections.changes.title')}</h2>
               <div class="prose prose-gray max-w-none">
-                <p class="text-gray-700 leading-relaxed mb-4" data-i18n="sections.changes.p1">
-                  We reserve the right, at our sole discretion, to modify or replace these Terms at any time. If a revision is material, we will provide at least 30 days notice prior to any new terms taking effect.
-                </p>
-                <p class="text-gray-700 leading-relaxed mb-4" data-i18n="sections.changes.p2">
-                  What constitutes a material change will be determined at our sole discretion. By continuing to access or use our website after any revisions become effective, you agree to be bound by the revised terms.
-                </p>
-                <p class="text-gray-700 leading-relaxed" data-i18n="sections.changes.p3">
-                  If you do not agree to the new terms, you are no longer authorized to use the website.
-                </p>
+                <p class="text-gray-700 leading-relaxed mb-4" data-i18n="sections.changes.p1">{t('sections.changes.p1')}</p>
+                <p class="text-gray-700 leading-relaxed mb-4" data-i18n="sections.changes.p2">{t('sections.changes.p2')}</p>
+                <p class="text-gray-700 leading-relaxed" data-i18n="sections.changes.p3">{t('sections.changes.p3')}</p>
               </div>
             </section>
 
@@ -376,16 +308,14 @@ const esB64 = Buffer.from(JSON.stringify(esDict)).toString('base64');
 
             <!-- Contact Information -->
             <div class="border-t border-gray-200 pt-8">
-              <h3 class="text-lg font-semibold text-gray-900 mb-4" data-i18n="contact.heading">Contact Information</h3>
+              <h3 class="text-lg font-semibold text-gray-900 mb-4" data-i18n="contact.heading">{t('contact.heading')}</h3>
               <div class="text-gray-700">
-                <p class="mb-2"><strong data-i18n="contact.company">Broker Lenders</strong></p>
-                <p class="mb-2" data-i18n="contact.plira">Pedro Lira, NMLS #318973</p>
-                <p class="mb-2" data-i18n="contact.xpert">Xpert Home Lending, NMLS #2179191</p>
-                <p class="mb-2"><span data-i18n="contact.phone_label">Phone:</span> <span data-i18n="contact.phone">(385) 308-0273</span></p>
-                <p class="mb-4"><span data-i18n="contact.email_label">Email:</span> <span data-i18n="contact.email">support@agentesocial.com</span></p>
-                <p class="text-sm text-gray-600" data-i18n="contact.copyright">
-                  © 2026 Broker Lenders. All rights reserved. Equal Housing Lender.
-                </p>
+                <p class="mb-2"><strong data-i18n="contact.company">{t('contact.company')}</strong></p>
+                <p class="mb-2" data-i18n="contact.plira">{t('contact.plira')}</p>
+                <p class="mb-2" data-i18n="contact.xpert">{t('contact.xpert')}</p>
+                <p class="mb-2"><span data-i18n="contact.phone_label">{t('contact.phone_label')}</span> <span data-i18n="contact.phone">{t('contact.phone')}</span></p>
+                <p class="mb-4"><span data-i18n="contact.email_label">{t('contact.email_label')}</span> <span data-i18n="contact.email">{t('contact.email')}</span></p>
+                <p class="text-sm text-gray-600" data-i18n="contact.copyright">{t('contact.copyright')}</p>
               </div>
             </div>
 
@@ -395,19 +325,19 @@ const esB64 = Buffer.from(JSON.stringify(esDict)).toString('base64');
         <!-- Right Sidebar - Legal Info -->
         <div class="lg:col-span-1 lg:order-2">
           <div class="bg-white p-6 sticky top-8">
-            <h3 class="text-xl font-semibold text-gray-900 mb-4" data-i18n="sidebar.legal_info">Legal Info</h3>
+            <h3 class="text-xl font-semibold text-gray-900 mb-4" data-i18n="sidebar.legal_info">{t('sidebar.legal_info')}</h3>
             <nav class="space-y-3">
               <div class="flex items-center">
                 <div class="w-2 h-2 bg-red-600 rounded-full mr-3"></div>
-                <span class="text-base font-semibold text-red-600" data-i18n="sidebar.terms_of_use">Terms Of Use</span>
+                <span class="text-base font-semibold text-red-600" data-i18n="sidebar.terms_of_use">{t('sidebar.terms_of_use')}</span>
               </div>
               <div class="flex items-center">
                 <div class="w-2 h-2 bg-gray-300 rounded-full mr-3"></div>
-                <a href="/legal/disclosures" class="text-base text-gray-600 hover:text-red-600 transition-colors" data-i18n="sidebar.disclosures">Disclosures And Licenses</a>
+                <a href="/legal/disclosures" class="text-base text-gray-600 hover:text-red-600 transition-colors" data-i18n="sidebar.disclosures">{t('sidebar.disclosures')}</a>
               </div>
               <div class="flex items-center">
                 <div class="w-2 h-2 bg-gray-300 rounded-full mr-3"></div>
-                <a href="/legal/privacy" class="text-base text-gray-600 hover:text-red-600 transition-colors" data-i18n="sidebar.privacy_policy">Privacy Policy</a>
+                <a href="/legal/privacy" class="text-base text-gray-600 hover:text-red-600 transition-colors" data-i18n="sidebar.privacy_policy">{t('sidebar.privacy_policy')}</a>
               </div>
             </nav>
           </div>

@@ -10,6 +10,20 @@ const lang = langDePagina(Astro);
 const dict = lang === 'es' ? esDict : enDict;
 const enB64 = Buffer.from(JSON.stringify(enDict)).toString('base64');
 const esB64 = Buffer.from(JSON.stringify(esDict)).toString('base64');
+// Texto del diccionario del idioma de la página para cada `data-i18n`, para que el
+// HTML del servidor ya venga en ese idioma (el script de abajo sigue cambiándolo
+// sin recargar). Si falta la clave, usa el inglés.
+const buscar = (obj: any, clave: string) => clave.split('.').reduce((o: any, k) => (o && k in o ? o[k] : undefined), obj);
+const t = (clave: string): string => {
+  const v = buscar(dict, clave);
+  return typeof v === 'string' ? v : String(buscar(enDict, clave) ?? '');
+};
+// "Acceso: Solicitar ..." -> ["Acceso:", "Solicitar ..."] para los puntos con negritas.
+const tPartes = (clave: string): [string, string] => {
+  const v = t(clave);
+  const i = v.indexOf(':');
+  return i < 0 ? ['', v] : [v.slice(0, i + 1), v.slice(i + 1).trim()];
+};
 ---
 
 <Layout
@@ -29,15 +43,15 @@ const esB64 = Buffer.from(JSON.stringify(esDict)).toString('base64');
         <nav class="flex" aria-label="Breadcrumb">
           <ol class="flex items-center space-x-2">
             <li>
-              <a href={`/?lang=${lang}`} class="text-gray-500 hover:text-gray-700 transition-colors" data-i18n="breadcrumb.home">Home</a>
+              <a href={`/?lang=${lang}`} class="text-gray-500 hover:text-gray-700 transition-colors" data-i18n="breadcrumb.home">{t('breadcrumb.home')}</a>
             </li>
             <li class="flex items-center">
               <span class="text-gray-400 mx-2">/</span>
-              <a href={`/legal/terms-of-use?lang=${lang}`} class="text-gray-500 hover:text-gray-700 transition-colors" data-i18n="breadcrumb.legal">Legal</a>
+              <a href={`/legal/terms-of-use?lang=${lang}`} class="text-gray-500 hover:text-gray-700 transition-colors" data-i18n="breadcrumb.legal">{t('breadcrumb.legal')}</a>
             </li>
             <li class="flex items-center">
               <span class="text-gray-400 mx-2">/</span>
-              <span class="text-gray-900 font-medium" data-i18n="breadcrumb.disclosures">Disclosures</span>
+              <span class="text-gray-900 font-medium" data-i18n="breadcrumb.disclosures">{t('breadcrumb.disclosures')}</span>
             </li>
           </ol>
         </nav>
@@ -56,22 +70,20 @@ const esB64 = Buffer.from(JSON.stringify(esDict)).toString('base64');
               </div>
             
             <section id="company-info">
-              <h2 class="text-2xl font-bold text-gray-900 mb-4" data-i18n="sections.company.title">1. Company Information</h2>
+              <h2 class="text-2xl font-bold text-gray-900 mb-4" data-i18n="sections.company.title">{t('sections.company.title')}</h2>
               <div class="prose prose-gray max-w-none">
                 <div class="bg-blue-50 border border-blue-200 rounded-lg p-6 mb-6">
-                  <h3 class="text-lg font-semibold text-blue-900 mb-3" data-i18n="sections.company.box_title">Broker Lenders</h3>
+                  <h3 class="text-lg font-semibold text-blue-900 mb-3" data-i18n="sections.company.box_title">{t('sections.company.box_title')}</h3>
                   <div class="text-blue-800 space-y-2">
-                    <p><strong data-i18n="sections.company.labels.lender">Licensed Mortgage Loan Originator:</strong> Pedro Lira</p>
-                    <p><strong data-i18n="sections.company.labels.nmls_id">NMLS ID:</strong> #318973</p>
-                    <p><strong data-i18n="sections.company.labels.company">Company:</strong> Xpert Home Lending</p>
-                    <p><strong data-i18n="sections.company.labels.company_nmls_id">Company NMLS ID:</strong> #2179191</p>
-                    <p><strong data-i18n="sections.company.labels.phone">Phone:</strong> (385) 308-0273</p>
-                    <p><strong data-i18n="sections.company.labels.email">Email:</strong> support@agentesocial.com</p>
+                    <p><strong data-i18n="sections.company.labels.lender">{t('sections.company.labels.lender')}</strong> Pedro Lira</p>
+                    <p><strong data-i18n="sections.company.labels.nmls_id">{t('sections.company.labels.nmls_id')}</strong> #318973</p>
+                    <p><strong data-i18n="sections.company.labels.company">{t('sections.company.labels.company')}</strong> Xpert Home Lending</p>
+                    <p><strong data-i18n="sections.company.labels.company_nmls_id">{t('sections.company.labels.company_nmls_id')}</strong> #2179191</p>
+                    <p><strong data-i18n="sections.company.labels.phone">{t('sections.company.labels.phone')}</strong> (385) 308-0273</p>
+                    <p><strong data-i18n="sections.company.labels.email">{t('sections.company.labels.email')}</strong> support@agentesocial.com</p>
                   </div>
                 </div>
-                <p class="text-gray-700 leading-relaxed" data-i18n="sections.company.p1">
-                  Broker Lenders operates under the supervision of licensed mortgage professionals who are committed to providing ethical and compliant mortgage lending services. All loan originators are licensed and registered through the Nationwide Multistate Licensing System (NMLS).
-                </p>
+                <p class="text-gray-700 leading-relaxed" data-i18n="sections.company.p1">{t('sections.company.p1')}</p>
               </div>
             </section>
 
@@ -79,24 +91,16 @@ const esB64 = Buffer.from(JSON.stringify(esDict)).toString('base64');
             <hr class="border-t border-gray-200 my-8">
 
             <section id="nmls-info">
-              <h2 class="text-2xl font-bold text-gray-900 mb-4" data-i18n="sections.nmls.title">2. NMLS Information</h2>
+              <h2 class="text-2xl font-bold text-gray-900 mb-4" data-i18n="sections.nmls.title">{t('sections.nmls.title')}</h2>
               <div class="prose prose-gray max-w-none">
-                <p class="text-gray-700 leading-relaxed mb-4" data-i18n="sections.nmls.p1">
-                  The Nationwide Multistate Licensing System (NMLS) is a system that allows uniform license applications, renewals, and amendments; uniform reporting; and improved tracking and monitoring of licensed companies and individuals.
-                </p>
+                <p class="text-gray-700 leading-relaxed mb-4" data-i18n="sections.nmls.p1">{t('sections.nmls.p1')}</p>
                 <div class="bg-gray-50 border border-gray-200 rounded-lg p-6 mb-4">
-                  <h3 class="text-lg font-semibold text-gray-900 mb-3" data-i18n="sections.nmls.box_title">NMLS Consumer Access</h3>
-                  <p class="text-gray-700 mb-3" data-i18n="sections.nmls.verify">
-                    You can verify our licensing information and view our licensing history at:
-                  </p>
-                  <p class="text-blue-600 font-medium" data-i18n="sections.nmls.link_text">www.nmlsconsumeraccess.org</p>
-                  <p class="text-sm text-gray-600 mt-2" data-i18n="sections.nmls.search_hint">
-                    Search using our NMLS IDs: Pedro Lira #318973 or Xpert Home Lending #2179191
-                  </p>
+                  <h3 class="text-lg font-semibold text-gray-900 mb-3" data-i18n="sections.nmls.box_title">{t('sections.nmls.box_title')}</h3>
+                  <p class="text-gray-700 mb-3" data-i18n="sections.nmls.verify">{t('sections.nmls.verify')}</p>
+                  <p class="text-blue-600 font-medium" data-i18n="sections.nmls.link_text">{t('sections.nmls.link_text')}</p>
+                  <p class="text-sm text-gray-600 mt-2" data-i18n="sections.nmls.search_hint">{t('sections.nmls.search_hint')}</p>
                 </div>
-                <p class="text-gray-700 leading-relaxed" data-i18n="sections.nmls.pEnd">
-                  NMLS provides a comprehensive database where consumers can research the background and licensing status of mortgage loan originators and companies.
-                </p>
+                <p class="text-gray-700 leading-relaxed" data-i18n="sections.nmls.pEnd">{t('sections.nmls.pEnd')}</p>
               </div>
             </section>
 
@@ -104,71 +108,51 @@ const esB64 = Buffer.from(JSON.stringify(esDict)).toString('base64');
             <hr class="border-t border-gray-200 my-8">
 
             <section id="licensing">
-              <h2 class="text-2xl font-bold text-gray-900 mb-4" data-i18n="sections.licensing.title">3. State Licensing Information</h2>
+              <h2 class="text-2xl font-bold text-gray-900 mb-4" data-i18n="sections.licensing.title">{t('sections.licensing.title')}</h2>
               <div class="prose prose-gray max-w-none">
-                <p class="text-gray-700 leading-relaxed mb-4" data-i18n="sections.licensing.intro">
-                  Broker Lenders is licensed to conduct mortgage lending business in multiple states. Our licensing status varies by state and may include:
-                </p>
+                <p class="text-gray-700 leading-relaxed mb-4" data-i18n="sections.licensing.intro">{t('sections.licensing.intro')}</p>
                 
-                <h3 class="text-lg font-semibold text-gray-900 mb-3" data-i18n="sections.licensing.states.california.title">California</h3>
+                <h3 class="text-lg font-semibold text-gray-900 mb-3" data-i18n="sections.licensing.states.california.title">{t('sections.licensing.states.california.title')}</h3>
                 <div class="bg-yellow-50 border border-yellow-200 rounded-lg p-4 mb-4">
-                  <p class="text-yellow-800" data-i18n="sections.licensing.states.california.p">
-                    Licensed by the Department of Financial Protection and Innovation under the California Residential Mortgage Lending Act. Licensed by the Department of Financial Protection and Innovation under the California Financing Law License.
-                  </p>
+                  <p class="text-yellow-800" data-i18n="sections.licensing.states.california.p">{t('sections.licensing.states.california.p')}</p>
                 </div>
 
-                <h3 class="text-lg font-semibold text-gray-900 mb-3" data-i18n="sections.licensing.states.utah.title">Utah</h3>
+                <h3 class="text-lg font-semibold text-gray-900 mb-3" data-i18n="sections.licensing.states.utah.title">{t('sections.licensing.states.utah.title')}</h3>
                 <div class="bg-blue-50 border border-blue-200 rounded-lg p-4 mb-4">
-                  <p class="text-blue-800" data-i18n="sections.licensing.states.utah.p">
-                    Licensed by the Utah Department of Financial Institutions. Utah Mortgage Lender License.
-                  </p>
+                  <p class="text-blue-800" data-i18n="sections.licensing.states.utah.p">{t('sections.licensing.states.utah.p')}</p>
                 </div>
 
-                <h3 class="text-lg font-semibold text-gray-900 mb-3" data-i18n="sections.licensing.states.idaho.title">Idaho</h3>
+                <h3 class="text-lg font-semibold text-gray-900 mb-3" data-i18n="sections.licensing.states.idaho.title">{t('sections.licensing.states.idaho.title')}</h3>
                 <div class="bg-green-50 border border-green-200 rounded-lg p-4 mb-4">
-                  <p class="text-green-800" data-i18n="sections.licensing.states.idaho.p">
-                    Licensed by the Idaho Department of Finance. Idaho Mortgage Broker/Lender License.
-                  </p>
+                  <p class="text-green-800" data-i18n="sections.licensing.states.idaho.p">{t('sections.licensing.states.idaho.p')}</p>
                 </div>
 
-                <h3 class="text-lg font-semibold text-gray-900 mb-3" data-i18n="sections.licensing.states.texas.title">Texas</h3>
+                <h3 class="text-lg font-semibold text-gray-900 mb-3" data-i18n="sections.licensing.states.texas.title">{t('sections.licensing.states.texas.title')}</h3>
                 <div class="bg-purple-50 border border-purple-200 rounded-lg p-4 mb-4">
-                  <p class="text-purple-800" data-i18n="sections.licensing.states.texas.p">
-                    Licensed by the Texas Department of Savings and Mortgage Lending. Texas Residential Mortgage Loan Originator License.
-                  </p>
+                  <p class="text-purple-800" data-i18n="sections.licensing.states.texas.p">{t('sections.licensing.states.texas.p')}</p>
                 </div>
 
-                <h3 class="text-lg font-semibold text-gray-900 mb-3" data-i18n="sections.licensing.states.nevada.title">Nevada</h3>
+                <h3 class="text-lg font-semibold text-gray-900 mb-3" data-i18n="sections.licensing.states.nevada.title">{t('sections.licensing.states.nevada.title')}</h3>
                 <div class="bg-orange-50 border border-orange-200 rounded-lg p-4 mb-4">
-                  <p class="text-orange-800" data-i18n="sections.licensing.states.nevada.p">
-                    Licensed by the Nevada Division of Mortgage Lending. Nevada Mortgage Broker License.
-                  </p>
+                  <p class="text-orange-800" data-i18n="sections.licensing.states.nevada.p">{t('sections.licensing.states.nevada.p')}</p>
                 </div>
 
-                <h3 class="text-lg font-semibold text-gray-900 mb-3" data-i18n="sections.licensing.states.florida.title">Florida</h3>
+                <h3 class="text-lg font-semibold text-gray-900 mb-3" data-i18n="sections.licensing.states.florida.title">{t('sections.licensing.states.florida.title')}</h3>
                 <div class="bg-teal-50 border border-teal-200 rounded-lg p-4 mb-4">
-                  <p class="text-teal-800" data-i18n="sections.licensing.states.florida.p">
-                    Licensed by the Florida Office of Financial Regulation. Florida Mortgage Lender License.
-                  </p>
+                  <p class="text-teal-800" data-i18n="sections.licensing.states.florida.p">{t('sections.licensing.states.florida.p')}</p>
                 </div>
 
-                <h3 class="text-lg font-semibold text-gray-900 mb-3" data-i18n="sections.licensing.states.colorado.title">Colorado</h3>
+                <h3 class="text-lg font-semibold text-gray-900 mb-3" data-i18n="sections.licensing.states.colorado.title">{t('sections.licensing.states.colorado.title')}</h3>
                 <div class="bg-indigo-50 border border-indigo-200 rounded-lg p-4 mb-4">
-                  <p class="text-indigo-800" data-i18n="sections.licensing.states.colorado.p">
-                    Licensed by the Colorado Division of Real Estate. Colorado Mortgage Loan Originator License.
-                  </p>
+                  <p class="text-indigo-800" data-i18n="sections.licensing.states.colorado.p">{t('sections.licensing.states.colorado.p')}</p>
                 </div>
 
-                <h3 class="text-lg font-semibold text-gray-900 mb-3" data-i18n="sections.licensing.additional_title">Additional States</h3>
-                <p class="text-gray-700 leading-relaxed mb-4" data-i18n="sections.licensing.additional_p">
-                  We may maintain licenses in additional states as required by law. Specific licensing information for each state can be verified through the NMLS Consumer Access website.
-                </p>
+                <h3 class="text-lg font-semibold text-gray-900 mb-3" data-i18n="sections.licensing.additional_title">{t('sections.licensing.additional_title')}</h3>
+                <p class="text-gray-700 leading-relaxed mb-4" data-i18n="sections.licensing.additional_p">{t('sections.licensing.additional_p')}</p>
                 
                 <div class="bg-red-50 border border-red-200 rounded-lg p-4">
-                  <p class="text-red-800 font-medium" data-i18n="sections.licensing.notice_title">Important Notice:</p>
-                  <p class="text-red-700 mt-2" data-i18n="sections.licensing.notice_p">
-                    We only conduct business in states where we are properly licensed. If you are located in a state where we are not licensed, we cannot provide mortgage lending services to you.
-                  </p>
+                  <p class="text-red-800 font-medium" data-i18n="sections.licensing.notice_title">{t('sections.licensing.notice_title')}</p>
+                  <p class="text-red-700 mt-2" data-i18n="sections.licensing.notice_p">{t('sections.licensing.notice_p')}</p>
                 </div>
               </div>
             </section>
@@ -177,7 +161,7 @@ const esB64 = Buffer.from(JSON.stringify(esDict)).toString('base64');
             <hr class="border-t border-gray-200 my-8">
 
             <section id="equal-housing">
-              <h2 class="text-2xl font-bold text-gray-900 mb-4" data-i18n="sections.equalHousing.title">4. Equal Housing Lender</h2>
+              <h2 class="text-2xl font-bold text-gray-900 mb-4" data-i18n="sections.equalHousing.title">{t('sections.equalHousing.title')}</h2>
               <div class="prose prose-gray max-w-none">
                 <div class="flex items-start space-x-4 mb-6">
                   <div class="flex-shrink-0">
@@ -188,30 +172,24 @@ const esB64 = Buffer.from(JSON.stringify(esDict)).toString('base64');
                     </div>
                   </div>
                   <div>
-                    <h3 class="text-lg font-semibold text-gray-900 mb-2" data-i18n="sections.equalHousing.box_title">Equal Housing Opportunity</h3>
-                    <p class="text-gray-700 leading-relaxed" data-i18n="sections.equalHousing.p1">
-                      Broker Lenders is committed to ensuring that all qualified applicants receive equal treatment and access to credit, regardless of race, color, religion, sex, handicap, familial status, or national origin.
-                    </p>
+                    <h3 class="text-lg font-semibold text-gray-900 mb-2" data-i18n="sections.equalHousing.box_title">{t('sections.equalHousing.box_title')}</h3>
+                    <p class="text-gray-700 leading-relaxed" data-i18n="sections.equalHousing.p1">{t('sections.equalHousing.p1')}</p>
                   </div>
                 </div>
                 
-                <p class="text-gray-700 leading-relaxed mb-4" data-i18n="sections.equalHousing.p2">
-                  We comply with the Fair Housing Act and all applicable fair lending laws. We do not discriminate in any aspect of a credit transaction on the basis of:
-                </p>
+                <p class="text-gray-700 leading-relaxed mb-4" data-i18n="sections.equalHousing.p2">{t('sections.equalHousing.p2')}</p>
                 <ul class="list-disc pl-6 text-gray-700 space-y-2 mb-4">
-                  <li data-i18n="sections.equalHousing.items.i1">Race or color</li>
-                  <li data-i18n="sections.equalHousing.items.i2">Religion</li>
-                  <li data-i18n="sections.equalHousing.items.i3">National origin</li>
-                  <li data-i18n="sections.equalHousing.items.i4">Sex or gender</li>
-                  <li data-i18n="sections.equalHousing.items.i5">Marital status</li>
-                  <li data-i18n="sections.equalHousing.items.i6">Age (provided the applicant has the capacity to contract)</li>
-                  <li data-i18n="sections.equalHousing.items.i7">Handicap or disability</li>
-                  <li data-i18n="sections.equalHousing.items.i8">Familial status</li>
-                  <li data-i18n="sections.equalHousing.items.i9">Receipt of income from public assistance programs</li>
+                  <li data-i18n="sections.equalHousing.items.i1">{t('sections.equalHousing.items.i1')}</li>
+                  <li data-i18n="sections.equalHousing.items.i2">{t('sections.equalHousing.items.i2')}</li>
+                  <li data-i18n="sections.equalHousing.items.i3">{t('sections.equalHousing.items.i3')}</li>
+                  <li data-i18n="sections.equalHousing.items.i4">{t('sections.equalHousing.items.i4')}</li>
+                  <li data-i18n="sections.equalHousing.items.i5">{t('sections.equalHousing.items.i5')}</li>
+                  <li data-i18n="sections.equalHousing.items.i6">{t('sections.equalHousing.items.i6')}</li>
+                  <li data-i18n="sections.equalHousing.items.i7">{t('sections.equalHousing.items.i7')}</li>
+                  <li data-i18n="sections.equalHousing.items.i8">{t('sections.equalHousing.items.i8')}</li>
+                  <li data-i18n="sections.equalHousing.items.i9">{t('sections.equalHousing.items.i9')}</li>
                 </ul>
-                <p class="text-gray-700 leading-relaxed" data-i18n="sections.equalHousing.pEnd">
-                  If you believe you have been discriminated against, you may file a complaint with the Consumer Financial Protection Bureau or the Department of Housing and Urban Development.
-                </p>
+                <p class="text-gray-700 leading-relaxed" data-i18n="sections.equalHousing.pEnd">{t('sections.equalHousing.pEnd')}</p>
               </div>
             </section>
 
@@ -219,38 +197,34 @@ const esB64 = Buffer.from(JSON.stringify(esDict)).toString('base64');
             <hr class="border-t border-gray-200 my-8">
 
             <section id="regulatory-compliance">
-              <h2 class="text-2xl font-bold text-gray-900 mb-4" data-i18n="sections.regulatory.title">5. Regulatory Compliance</h2>
+              <h2 class="text-2xl font-bold text-gray-900 mb-4" data-i18n="sections.regulatory.title">{t('sections.regulatory.title')}</h2>
               <div class="prose prose-gray max-w-none">
-                <p class="text-gray-700 leading-relaxed mb-4" data-i18n="sections.regulatory.p1">
-                  Broker Lenders operates in compliance with all applicable federal and state laws and regulations, including:
-                </p>
+                <p class="text-gray-700 leading-relaxed mb-4" data-i18n="sections.regulatory.p1">{t('sections.regulatory.p1')}</p>
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
                   <div class="bg-gray-50 p-4 rounded-lg">
-                    <h4 class="font-semibold text-gray-900 mb-2" data-i18n="sections.regulatory.federal_title">Federal Laws</h4>
+                    <h4 class="font-semibold text-gray-900 mb-2" data-i18n="sections.regulatory.federal_title">{t('sections.regulatory.federal_title')}</h4>
                     <ul class="text-sm text-gray-700 space-y-1">
-                      <li data-i18n="sections.regulatory.federal_items.i1">• Truth in Lending Act (TILA)</li>
-                      <li data-i18n="sections.regulatory.federal_items.i2">• Real Estate Settlement Procedures Act (RESPA)</li>
-                      <li data-i18n="sections.regulatory.federal_items.i3">• Fair Credit Reporting Act (FCRA)</li>
-                      <li data-i18n="sections.regulatory.federal_items.i4">• Equal Credit Opportunity Act (ECOA)</li>
-                      <li data-i18n="sections.regulatory.federal_items.i5">• Fair Housing Act</li>
-                      <li data-i18n="sections.regulatory.federal_items.i6">• Dodd-Frank Act</li>
-                      <li data-i18n="sections.regulatory.federal_items.i7">• SAFE Act</li>
+                      <li data-i18n="sections.regulatory.federal_items.i1">{t('sections.regulatory.federal_items.i1')}</li>
+                      <li data-i18n="sections.regulatory.federal_items.i2">{t('sections.regulatory.federal_items.i2')}</li>
+                      <li data-i18n="sections.regulatory.federal_items.i3">{t('sections.regulatory.federal_items.i3')}</li>
+                      <li data-i18n="sections.regulatory.federal_items.i4">{t('sections.regulatory.federal_items.i4')}</li>
+                      <li data-i18n="sections.regulatory.federal_items.i5">{t('sections.regulatory.federal_items.i5')}</li>
+                      <li data-i18n="sections.regulatory.federal_items.i6">{t('sections.regulatory.federal_items.i6')}</li>
+                      <li data-i18n="sections.regulatory.federal_items.i7">{t('sections.regulatory.federal_items.i7')}</li>
                     </ul>
                   </div>
                   <div class="bg-gray-50 p-4 rounded-lg">
-                    <h4 class="font-semibold text-gray-900 mb-2" data-i18n="sections.regulatory.agencies_title">Regulatory Agencies</h4>
+                    <h4 class="font-semibold text-gray-900 mb-2" data-i18n="sections.regulatory.agencies_title">{t('sections.regulatory.agencies_title')}</h4>
                     <ul class="text-sm text-gray-700 space-y-1">
-                      <li data-i18n="sections.regulatory.agencies_items.i1">• Consumer Financial Protection Bureau (CFPB)</li>
-                      <li data-i18n="sections.regulatory.agencies_items.i2">• Federal Trade Commission (FTC)</li>
-                      <li data-i18n="sections.regulatory.agencies_items.i3">• Department of Housing and Urban Development (HUD)</li>
-                      <li data-i18n="sections.regulatory.agencies_items.i4">• State Banking Departments</li>
-                      <li data-i18n="sections.regulatory.agencies_items.i5">• State Licensing Authorities</li>
+                      <li data-i18n="sections.regulatory.agencies_items.i1">{t('sections.regulatory.agencies_items.i1')}</li>
+                      <li data-i18n="sections.regulatory.agencies_items.i2">{t('sections.regulatory.agencies_items.i2')}</li>
+                      <li data-i18n="sections.regulatory.agencies_items.i3">{t('sections.regulatory.agencies_items.i3')}</li>
+                      <li data-i18n="sections.regulatory.agencies_items.i4">{t('sections.regulatory.agencies_items.i4')}</li>
+                      <li data-i18n="sections.regulatory.agencies_items.i5">{t('sections.regulatory.agencies_items.i5')}</li>
                     </ul>
                   </div>
                 </div>
-                <p class="text-gray-700 leading-relaxed" data-i18n="sections.regulatory.pEnd">
-                  We regularly review and update our policies and procedures to ensure ongoing compliance with all applicable laws and regulations.
-                </p>
+                <p class="text-gray-700 leading-relaxed" data-i18n="sections.regulatory.pEnd">{t('sections.regulatory.pEnd')}</p>
               </div>
             </section>
 
@@ -258,21 +232,17 @@ const esB64 = Buffer.from(JSON.stringify(esDict)).toString('base64');
             <hr class="border-t border-gray-200 my-8">
 
             <section id="fair-lending">
-              <h2 class="text-2xl font-bold text-gray-900 mb-4" data-i18n="sections.fairLending.title">6. Fair Lending Practices</h2>
+              <h2 class="text-2xl font-bold text-gray-900 mb-4" data-i18n="sections.fairLending.title">{t('sections.fairLending.title')}</h2>
               <div class="prose prose-gray max-w-none">
-                <p class="text-gray-700 leading-relaxed mb-4" data-i18n="sections.fairLending.p1">
-                  Broker Lenders is committed to fair lending practices and ensuring that all applicants are treated fairly and consistently. Our fair lending program includes:
-                </p>
+                <p class="text-gray-700 leading-relaxed mb-4" data-i18n="sections.fairLending.p1">{t('sections.fairLending.p1')}</p>
                 <ul class="list-disc pl-6 text-gray-700 space-y-2 mb-4">
-                  <li data-i18n="sections.fairLending.items.i1">Standardized underwriting criteria applied consistently to all applicants</li>
-                  <li data-i18n="sections.fairLending.items.i2">Regular training for all employees on fair lending laws and practices</li>
-                  <li data-i18n="sections.fairLending.items.i3">Monitoring and testing of lending practices for potential disparities</li>
-                  <li data-i18n="sections.fairLending.items.i4">Clear policies prohibiting discriminatory practices</li>
-                  <li data-i18n="sections.fairLending.items.i5">Regular compliance audits and reviews</li>
+                  <li data-i18n="sections.fairLending.items.i1">{t('sections.fairLending.items.i1')}</li>
+                  <li data-i18n="sections.fairLending.items.i2">{t('sections.fairLending.items.i2')}</li>
+                  <li data-i18n="sections.fairLending.items.i3">{t('sections.fairLending.items.i3')}</li>
+                  <li data-i18n="sections.fairLending.items.i4">{t('sections.fairLending.items.i4')}</li>
+                  <li data-i18n="sections.fairLending.items.i5">{t('sections.fairLending.items.i5')}</li>
                 </ul>
-                <p class="text-gray-700 leading-relaxed" data-i18n="sections.fairLending.pEnd">
-                  We evaluate loan applications based solely on creditworthiness and ability to repay, without regard to prohibited factors.
-                </p>
+                <p class="text-gray-700 leading-relaxed" data-i18n="sections.fairLending.pEnd">{t('sections.fairLending.pEnd')}</p>
               </div>
             </section>
 
@@ -280,25 +250,21 @@ const esB64 = Buffer.from(JSON.stringify(esDict)).toString('base64');
             <hr class="border-t border-gray-200 my-8">
 
             <section id="truth-in-lending">
-              <h2 class="text-2xl font-bold text-gray-900 mb-4" data-i18n="sections.tila.title">7. Truth in Lending Act (TILA)</h2>
+              <h2 class="text-2xl font-bold text-gray-900 mb-4" data-i18n="sections.tila.title">{t('sections.tila.title')}</h2>
               <div class="prose prose-gray max-w-none">
-                <p class="text-gray-700 leading-relaxed mb-4" data-i18n="sections.tila.p1">
-                  Under the Truth in Lending Act, we are required to provide you with certain disclosures about your loan, including:
-                </p>
+                <p class="text-gray-700 leading-relaxed mb-4" data-i18n="sections.tila.p1">{t('sections.tila.p1')}</p>
                 <div class="bg-blue-50 border border-blue-200 rounded-lg p-6 mb-4">
-                  <h3 class="text-lg font-semibold text-blue-900 mb-3" data-i18n="sections.tila.box_title">Required Disclosures</h3>
+                  <h3 class="text-lg font-semibold text-blue-900 mb-3" data-i18n="sections.tila.box_title">{t('sections.tila.box_title')}</h3>
                   <ul class="text-blue-800 space-y-2">
-                    <li data-i18n="sections.tila.items.i1">• Loan Estimate (LE) - provided within 3 business days of application</li>
-                    <li data-i18n="sections.tila.items.i2">• Closing Disclosure (CD) - provided at least 3 business days before closing</li>
-                    <li data-i18n="sections.tila.items.i3">• Annual Percentage Rate (APR)</li>
-                    <li data-i18n="sections.tila.items.i4">• Finance charges and total amount financed</li>
-                    <li data-i18n="sections.tila.items.i5">• Payment schedule and total of payments</li>
-                    <li data-i18n="sections.tila.items.i6">• Right of rescission (for refinances of primary residences)</li>
+                    <li data-i18n="sections.tila.items.i1">{t('sections.tila.items.i1')}</li>
+                    <li data-i18n="sections.tila.items.i2">{t('sections.tila.items.i2')}</li>
+                    <li data-i18n="sections.tila.items.i3">{t('sections.tila.items.i3')}</li>
+                    <li data-i18n="sections.tila.items.i4">{t('sections.tila.items.i4')}</li>
+                    <li data-i18n="sections.tila.items.i5">{t('sections.tila.items.i5')}</li>
+                    <li data-i18n="sections.tila.items.i6">{t('sections.tila.items.i6')}</li>
                   </ul>
                 </div>
-                <p class="text-gray-700 leading-relaxed" data-i18n="sections.tila.pEnd">
-                  These disclosures help you understand the true cost of your loan and compare offers from different lenders.
-                </p>
+                <p class="text-gray-700 leading-relaxed" data-i18n="sections.tila.pEnd">{t('sections.tila.pEnd')}</p>
               </div>
             </section>
 
@@ -306,21 +272,17 @@ const esB64 = Buffer.from(JSON.stringify(esDict)).toString('base64');
             <hr class="border-t border-gray-200 my-8">
 
             <section id="respa">
-              <h2 class="text-2xl font-bold text-gray-900 mb-4" data-i18n="sections.respa.title">8. Real Estate Settlement Procedures Act (RESPA)</h2>
+              <h2 class="text-2xl font-bold text-gray-900 mb-4" data-i18n="sections.respa.title">{t('sections.respa.title')}</h2>
               <div class="prose prose-gray max-w-none">
-                <p class="text-gray-700 leading-relaxed mb-4" data-i18n="sections.respa.p1">
-                  RESPA requires us to provide you with information about the real estate settlement process and protects you from certain abusive practices. Under RESPA:
-                </p>
+                <p class="text-gray-700 leading-relaxed mb-4" data-i18n="sections.respa.p1">{t('sections.respa.p1')}</p>
                 <ul class="list-disc pl-6 text-gray-700 space-y-2 mb-4">
-                  <li data-i18n="sections.respa.items.i1">We must provide you with a Loan Estimate within 3 business days of your application</li>
-                  <li data-i18n="sections.respa.items.i2">We must provide you with a Closing Disclosure at least 3 business days before closing</li>
-                  <li data-i18n="sections.respa.items.i3">We cannot require you to use specific service providers as a condition of your loan</li>
-                  <li data-i18n="sections.respa.items.i4">We cannot accept kickbacks or referral fees from service providers</li>
-                  <li data-i18n="sections.respa.items.i5">We must provide you with a servicing disclosure if we plan to sell or transfer your loan</li>
+                  <li data-i18n="sections.respa.items.i1">{t('sections.respa.items.i1')}</li>
+                  <li data-i18n="sections.respa.items.i2">{t('sections.respa.items.i2')}</li>
+                  <li data-i18n="sections.respa.items.i3">{t('sections.respa.items.i3')}</li>
+                  <li data-i18n="sections.respa.items.i4">{t('sections.respa.items.i4')}</li>
+                  <li data-i18n="sections.respa.items.i5">{t('sections.respa.items.i5')}</li>
                 </ul>
-                <p class="text-gray-700 leading-relaxed" data-i18n="sections.respa.pEnd">
-                  RESPA also gives you the right to request information about your loan servicing and to file complaints about servicing problems.
-                </p>
+                <p class="text-gray-700 leading-relaxed" data-i18n="sections.respa.pEnd">{t('sections.respa.pEnd')}</p>
               </div>
             </section>
 
@@ -328,31 +290,25 @@ const esB64 = Buffer.from(JSON.stringify(esDict)).toString('base64');
             <hr class="border-t border-gray-200 my-8">
 
             <section id="cfpb">
-              <h2 class="text-2xl font-bold text-gray-900 mb-4" data-i18n="sections.cfpb.title">9. Consumer Financial Protection Bureau (CFPB)</h2>
+              <h2 class="text-2xl font-bold text-gray-900 mb-4" data-i18n="sections.cfpb.title">{t('sections.cfpb.title')}</h2>
               <div class="prose prose-gray max-w-none">
-                <p class="text-gray-700 leading-relaxed mb-4" data-i18n="sections.cfpb.p1">
-                  The Consumer Financial Protection Bureau (CFPB) is a federal agency that regulates the offering and provision of consumer financial products and services.
-                </p>
+                <p class="text-gray-700 leading-relaxed mb-4" data-i18n="sections.cfpb.p1">{t('sections.cfpb.p1')}</p>
                 <div class="bg-green-50 border border-green-200 rounded-lg p-6 mb-4">
-                  <h3 class="text-lg font-semibold text-green-900 mb-3" data-i18n="sections.cfpb.box_title">CFPB Resources</h3>
+                  <h3 class="text-lg font-semibold text-green-900 mb-3" data-i18n="sections.cfpb.box_title">{t('sections.cfpb.box_title')}</h3>
                   <div class="text-green-800 space-y-2">
-                    <p><strong data-i18n="sections.cfpb.labels.website">Website:</strong> <span data-i18n="sections.cfpb.values.website">www.consumerfinance.gov</span></p>
-                    <p><strong data-i18n="sections.cfpb.labels.phone">Phone:</strong> <span data-i18n="sections.cfpb.values.phone">(855) 411-CFPB (2372)</span></p>
-                    <p><strong data-i18n="sections.cfpb.labels.tty">TTY/TDD:</strong> <span data-i18n="sections.cfpb.values.tty">(855) 729-CFPB (2372)</span></p>
+                    <p><strong data-i18n="sections.cfpb.labels.website">{t('sections.cfpb.labels.website')}</strong> <span data-i18n="sections.cfpb.values.website">{t('sections.cfpb.values.website')}</span></p>
+                    <p><strong data-i18n="sections.cfpb.labels.phone">{t('sections.cfpb.labels.phone')}</strong> <span data-i18n="sections.cfpb.values.phone">{t('sections.cfpb.values.phone')}</span></p>
+                    <p><strong data-i18n="sections.cfpb.labels.tty">{t('sections.cfpb.labels.tty')}</strong> <span data-i18n="sections.cfpb.values.tty">{t('sections.cfpb.values.tty')}</span></p>
                   </div>
                 </div>
-                <p class="text-gray-700 leading-relaxed mb-4" data-i18n="sections.cfpb.p2">
-                  You can file complaints with the CFPB about:
-                </p>
+                <p class="text-gray-700 leading-relaxed mb-4" data-i18n="sections.cfpb.p2">{t('sections.cfpb.p2')}</p>
                 <ul class="list-disc pl-6 text-gray-700 space-y-2 mb-4">
-                  <li data-i18n="sections.cfpb.items.i1">Mortgage lending practices</li>
-                  <li data-i18n="sections.cfpb.items.i2">Loan servicing issues</li>
-                  <li data-i18n="sections.cfpb.items.i3">Discrimination in lending</li>
-                  <li data-i18n="sections.cfpb.items.i4">Unfair, deceptive, or abusive practices</li>
+                  <li data-i18n="sections.cfpb.items.i1">{t('sections.cfpb.items.i1')}</li>
+                  <li data-i18n="sections.cfpb.items.i2">{t('sections.cfpb.items.i2')}</li>
+                  <li data-i18n="sections.cfpb.items.i3">{t('sections.cfpb.items.i3')}</li>
+                  <li data-i18n="sections.cfpb.items.i4">{t('sections.cfpb.items.i4')}</li>
                 </ul>
-                <p class="text-gray-700 leading-relaxed" data-i18n="sections.cfpb.pEnd">
-                  The CFPB also provides educational resources to help consumers make informed financial decisions.
-                </p>
+                <p class="text-gray-700 leading-relaxed" data-i18n="sections.cfpb.pEnd">{t('sections.cfpb.pEnd')}</p>
               </div>
             </section>
 
@@ -360,46 +316,36 @@ const esB64 = Buffer.from(JSON.stringify(esDict)).toString('base64');
             <hr class="border-t border-gray-200 my-8">
 
             <section id="important-notices">
-              <h2 class="text-2xl font-bold text-gray-900 mb-4" data-i18n="sections.notices.title">10. Important Notices</h2>
+              <h2 class="text-2xl font-bold text-gray-900 mb-4" data-i18n="sections.notices.title">{t('sections.notices.title')}</h2>
               <div class="prose prose-gray max-w-none">
                 <div class="space-y-6">
                   <div class="bg-yellow-50 border border-yellow-200 rounded-lg p-6">
-                    <h3 class="text-lg font-semibold text-yellow-900 mb-3" data-i18n="sections.notices.loanDisclaimer_title">Loan Commitment Disclaimer</h3>
-                    <p class="text-yellow-800" data-i18n="sections.notices.loanDisclaimer_p">
-                      This is not a commitment to lend. All loan applications are subject to credit approval, property appraisal, and verification of information. Rates, program terms, and conditions are subject to change without notice.
-                    </p>
+                    <h3 class="text-lg font-semibold text-yellow-900 mb-3" data-i18n="sections.notices.loanDisclaimer_title">{t('sections.notices.loanDisclaimer_title')}</h3>
+                    <p class="text-yellow-800" data-i18n="sections.notices.loanDisclaimer_p">{t('sections.notices.loanDisclaimer_p')}</p>
                   </div>
 
                   <div class="bg-red-50 border border-red-200 rounded-lg p-6">
-                    <h3 class="text-lg font-semibold text-red-900 mb-3" data-i18n="sections.notices.rateAvailability_title">Rate and Program Availability</h3>
-                    <p class="text-red-800" data-i18n="sections.notices.rateAvailability_p">
-                      Interest rates and loan programs shown are subject to change without notice. Not all products are available in all states or for all loan amounts. Other restrictions and limitations may apply.
-                    </p>
+                    <h3 class="text-lg font-semibold text-red-900 mb-3" data-i18n="sections.notices.rateAvailability_title">{t('sections.notices.rateAvailability_title')}</h3>
+                    <p class="text-red-800" data-i18n="sections.notices.rateAvailability_p">{t('sections.notices.rateAvailability_p')}</p>
                   </div>
 
                   <div class="bg-blue-50 border border-blue-200 rounded-lg p-6">
-                    <h3 class="text-lg font-semibold text-blue-900 mb-3" data-i18n="sections.notices.verification_title">Credit and Income Verification</h3>
-                    <p class="text-blue-800" data-i18n="sections.notices.verification_p">
-                      All information provided in loan applications is subject to verification. We may request additional documentation to verify income, assets, employment, and other information.
-                    </p>
+                    <h3 class="text-lg font-semibold text-blue-900 mb-3" data-i18n="sections.notices.verification_title">{t('sections.notices.verification_title')}</h3>
+                    <p class="text-blue-800" data-i18n="sections.notices.verification_p">{t('sections.notices.verification_p')}</p>
                   </div>
 
                   <div class="bg-purple-50 border border-purple-200 rounded-lg p-6">
-                    <h3 class="text-lg font-semibold text-purple-900 mb-3" data-i18n="sections.notices.property_title">Property Requirements</h3>
-                    <p class="text-purple-800" data-i18n="sections.notices.property_p">
-                      All loans are subject to property appraisal and may require additional property inspections. Property must meet lender and investor guidelines for the specific loan program.
-                    </p>
+                    <h3 class="text-lg font-semibold text-purple-900 mb-3" data-i18n="sections.notices.property_title">{t('sections.notices.property_title')}</h3>
+                    <p class="text-purple-800" data-i18n="sections.notices.property_p">{t('sections.notices.property_p')}</p>
                   </div>
                 </div>
 
                 <div class="mt-8 p-6 bg-gray-100 rounded-lg">
-                  <h3 class="text-lg font-semibold text-gray-900 mb-3" data-i18n="sections.notices.questions_title">Questions or Concerns?</h3>
-                  <p class="text-gray-700 mb-4" data-i18n="sections.notices.questions_p">
-                    If you have any questions about these disclosures or our lending practices, please contact us:
-                  </p>
+                  <h3 class="text-lg font-semibold text-gray-900 mb-3" data-i18n="sections.notices.questions_title">{t('sections.notices.questions_title')}</h3>
+                  <p class="text-gray-700 mb-4" data-i18n="sections.notices.questions_p">{t('sections.notices.questions_p')}</p>
                   <div class="text-gray-700">
-                    <p><strong data-i18n="sections.notices.questions_labels.phone">Phone:</strong> (385) 308-0273</p>
-                    <p><strong data-i18n="sections.notices.questions_labels.email">Email:</strong> support@agentesocial.com</p>
+                    <p><strong data-i18n="sections.notices.questions_labels.phone">{t('sections.notices.questions_labels.phone')}</strong> (385) 308-0273</p>
+                    <p><strong data-i18n="sections.notices.questions_labels.email">{t('sections.notices.questions_labels.email')}</strong> support@agentesocial.com</p>
                   </div>
                 </div>
               </div>
@@ -408,12 +354,8 @@ const esB64 = Buffer.from(JSON.stringify(esDict)).toString('base64');
             <!-- Footer -->
             <div class="border-t border-gray-200 pt-8">
               <div class="text-gray-700">
-                <p class="text-sm text-gray-600 mb-4" data-i18n="sections.notices.footer_effective">
-                  These disclosures are effective as of October 2026 and are subject to change as required by law.
-                </p>
-                <p class="text-sm text-gray-600" data-i18n="sections.notices.footer_copy">
-                  © 2026 Broker Lenders. All rights reserved. Pedro Lira NMLS #318973, Xpert Home Lending NMLS #2179191. Equal Housing Lender.
-                </p>
+                <p class="text-sm text-gray-600 mb-4" data-i18n="sections.notices.footer_effective">{t('sections.notices.footer_effective')}</p>
+                <p class="text-sm text-gray-600" data-i18n="sections.notices.footer_copy">{t('sections.notices.footer_copy')}</p>
               </div>
             </div>
 
@@ -423,19 +365,19 @@ const esB64 = Buffer.from(JSON.stringify(esDict)).toString('base64');
         <!-- Right Sidebar - Legal Info -->
         <div class="lg:col-span-1 lg:order-2">
           <div class="bg-white p-6 sticky top-8">
-            <h3 class="text-xl font-semibold text-gray-900 mb-4" data-i18n="sidebar.legal_info">Legal Info</h3>
+            <h3 class="text-xl font-semibold text-gray-900 mb-4" data-i18n="sidebar.legal_info">{t('sidebar.legal_info')}</h3>
             <nav class="space-y-3">
               <div class="flex items-center">
                 <div class="w-2 h-2 bg-gray-300 rounded-full mr-3"></div>
-                <a href={`/legal/terms-of-use?lang=${lang}`} class="text-base text-gray-600 hover:text-red-600 transition-colors" data-i18n="sidebar.terms_of_use">Terms Of Use</a>
+                <a href={`/legal/terms-of-use?lang=${lang}`} class="text-base text-gray-600 hover:text-red-600 transition-colors" data-i18n="sidebar.terms_of_use">{t('sidebar.terms_of_use')}</a>
               </div>
               <div class="flex items-center">
                 <div class="w-2 h-2 bg-red-600 rounded-full mr-3"></div>
-                <span class="text-base font-semibold text-red-600" data-i18n="sidebar.disclosures">Disclosures And Licenses</span>
+                <span class="text-base font-semibold text-red-600" data-i18n="sidebar.disclosures">{t('sidebar.disclosures')}</span>
               </div>
               <div class="flex items-center">
                 <div class="w-2 h-2 bg-gray-300 rounded-full mr-3"></div>
-                <a href={`/legal/privacy?lang=${lang}`} class="text-base text-gray-600 hover:text-red-600 transition-colors" data-i18n="sidebar.privacy_policy">Privacy Policy</a>
+                <a href={`/legal/privacy?lang=${lang}`} class="text-base text-gray-600 hover:text-red-600 transition-colors" data-i18n="sidebar.privacy_policy">{t('sidebar.privacy_policy')}</a>
               </div>
             </nav>
           </div>
