@@ -1,9 +1,19 @@
 ---
+import i18nEn from '../translations/online-section/en.json';
+import i18nEs from '../translations/online-section/es.json';
 import OnlineImg from '../assets/OnlineSection.webp';
 import en from '../translations/online-section/en.json';
 import es from '../translations/online-section/es.json';
 const enB64 = Buffer.from(JSON.stringify(en)).toString('base64');
 const esB64 = Buffer.from(JSON.stringify(es)).toString('base64');
+// Texto de cada `data-i18n` en el idioma de la página desde el servidor (antes iba
+// fijo en inglés y lo traducía el navegador; el script de abajo sigue igual).
+const i18nLang = Astro.url.searchParams.get('lang') === 'es' ? 'es' : 'en';
+const tI18n = (clave: string): string => {
+  const b = (o: any) => clave.split('.').reduce((x: any, k) => (x && k in x ? x[k] : undefined), o);
+  const v = b(i18nLang === 'es' ? i18nEs : i18nEn);
+  return typeof v === 'string' ? v : String(b(i18nEn) ?? '');
+};
 ---
 
 <section class="py-16 bg-white">
@@ -11,28 +21,28 @@ const esB64 = Buffer.from(JSON.stringify(es)).toString('base64');
     <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
       <!-- Left side - Content -->
       <div class="bg-black text-white p-8 lg:p-12 rounded-2xl">
-        <h2 class="text-3xl font-bold mb-6" data-i18n="online_title">Online and on your side</h2>
+        <h2 class="text-3xl font-bold mb-6" data-i18n="online_title">{tI18n('online_title')}</h2>
         
         <ul class="space-y-4 mb-8">
           <li class="flex items-start">
             <div class="w-2 h-2 bg-white rounded-full mt-2 mr-3 flex-shrink-0"></div>
-            <span data-i18n="real_people_expertise">Real people, real expertise - Connect with our licensed loan officers</span>
+            <span data-i18n="real_people_expertise">{tI18n('real_people_expertise')}</span>
           </li>
           <li class="flex items-start">
             <div class="w-2 h-2 bg-white rounded-full mt-2 mr-3 flex-shrink-0"></div>
-            <span data-i18n="fast_secure_process">Fast, secure online application process</span>
+            <span data-i18n="fast_secure_process">{tI18n('fast_secure_process')}</span>
           </li>
           <li class="flex items-start">
             <div class="w-2 h-2 bg-white rounded-full mt-2 mr-3 flex-shrink-0"></div>
-            <span data-i18n="online_tools_24_7">24/7 online tools to track your loan progress</span>
+            <span data-i18n="online_tools_24_7">{tI18n('online_tools_24_7')}</span>
           </li>
           <li class="flex items-start">
             <div class="w-2 h-2 bg-white rounded-full mt-2 mr-3 flex-shrink-0"></div>
-            <span data-i18n="expert_advice">Get expert advice when you need it most</span>
+            <span data-i18n="expert_advice">{tI18n('expert_advice')}</span>
           </li>
         </ul>
         
-        <a href="https://pedrolira.my1003app.com/318973/register" target="_blank" class="bg-white text-black px-6 py-3 rounded-[48px] font-semibold hover:bg-gray-100 transition-colors inline-block" data-i18n="get_started">Get started</a>
+        <a href="https://pedrolira.my1003app.com/318973/register" target="_blank" class="bg-white text-black px-6 py-3 rounded-[48px] font-semibold hover:bg-gray-100 transition-colors inline-block" data-i18n="get_started">{tI18n('get_started')}</a>
       </div>
       
       <!-- Right side - Image -->

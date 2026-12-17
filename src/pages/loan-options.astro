@@ -1,4 +1,6 @@
 ---
+import i18nEn from '../translations/loan-options/en.json';
+import i18nEs from '../translations/loan-options/es.json';
 import Layout from '../layouts/Layout.astro';
 import enLO from '../translations/loan-options/en.json';
 import esLO from '../translations/loan-options/es.json';
@@ -22,6 +24,14 @@ const enB64 = Buffer.from(JSON.stringify(enLO)).toString('base64');
 const esB64 = Buffer.from(JSON.stringify(esLO)).toString('base64');
 
 // Prerender estático, el cliente maneja idioma
+// Texto de cada `data-i18n` en el idioma de la página desde el servidor (antes iba
+// fijo en inglés y lo traducía el navegador; el script de abajo sigue igual).
+const i18nLang = Astro.url.searchParams.get('lang') === 'es' ? 'es' : 'en';
+const tI18n = (clave: string): string => {
+  const b = (o: any) => clave.split('.').reduce((x: any, k) => (x && k in x ? x[k] : undefined), o);
+  const v = b(i18nLang === 'es' ? i18nEs : i18nEn);
+  return typeof v === 'string' ? v : String(b(i18nEn) ?? '');
+};
 ---
 
 <Layout
@@ -74,17 +84,13 @@ const esB64 = Buffer.from(JSON.stringify(esLO)).toString('base64');
 				<div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-center">
 					<!-- Columna 1: Texto -->
 					<div class="lg:col-span-2">
-						<h2 class="text-3xl font-bold text-gray-900 mb-6" data-i18n="findBestFit.title">Find your best-fit loan</h2>
-						<p class="text-lg text-gray-600" data-i18n="findBestFit.description">
-							Get recommendations tailored to your budget, timeline, and goals—so you can move forward with confidence.
-						</p>
+						<h2 class="text-3xl font-bold text-gray-900 mb-6" data-i18n="findBestFit.title">{tI18n('findBestFit.title')}</h2>
+						<p class="text-lg text-gray-600" data-i18n="findBestFit.description">{tI18n('findBestFit.description')}</p>
 					</div>
 					
 					<!-- Columna 2: Botón -->
 					<div class="lg:col-span-1 flex justify-center lg:justify-end">
-						<a href="tel:+13853080273" class="bg-black text-white px-8 py-3 rounded-[48px] font-semibold hover:bg-red-600 hover:text-white transition-colors inline-flex items-center justify-center" data-i18n="findBestFit.button">
-							See my options
-						</a>
+						<a href="tel:+13853080273" class="bg-black text-white px-8 py-3 rounded-[48px] font-semibold hover:bg-red-600 hover:text-white transition-colors inline-flex items-center justify-center" data-i18n="findBestFit.button">{tI18n('findBestFit.button')}</a>
 					</div>
 				</div>
 			</div>
@@ -96,88 +102,70 @@ const esB64 = Buffer.from(JSON.stringify(esLO)).toString('base64');
 	<!-- Loan options from Rocket Mortgage® -->
 	<section class="py-16 bg-white">
 		<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-			<h2 class="text-3xl font-bold text-gray-900 mb-12 text-center" data-i18n="loanOptions.title">Broker Lenders® loan options, built around you</h2>
+			<h2 class="text-3xl font-bold text-gray-900 mb-12 text-center" data-i18n="loanOptions.title">{tI18n('loanOptions.title')}</h2>
 			
 			<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
 				<!-- FHA loans -->
 				<a href="/loan-options/fha-loan" class="block bg-gray-50 p-8 rounded-2xl border border-transparent hover:border-black transition-colors" data-loan-link="fha">
-					<h3 class="text-xl font-bold text-gray-900 mb-4" data-i18n="loanOptions.loans.fha.title">FHA loans</h3>
-					<p class="text-gray-600 mb-6" data-i18n="loanOptions.loans.fha.description">
-						Government-backed loans with lower down payment requirements and flexible credit guidelines.
-					</p>
-					<span class="text-black font-semibold underline hover:underline" data-i18n="loanOptions.learnMore">Learn more →</span>
+					<h3 class="text-xl font-bold text-gray-900 mb-4" data-i18n="loanOptions.loans.fha.title">{tI18n('loanOptions.loans.fha.title')}</h3>
+					<p class="text-gray-600 mb-6" data-i18n="loanOptions.loans.fha.description">{tI18n('loanOptions.loans.fha.description')}</p>
+					<span class="text-black font-semibold underline hover:underline" data-i18n="loanOptions.learnMore">{tI18n('loanOptions.learnMore')}</span>
 				</a>
 
 				<!-- VA loans -->
 				<a href="/loan-options/va-loan" class="block bg-gray-50 p-8 rounded-2xl border border-transparent hover:border-black transition-colors" data-loan-link="va">
-					<h3 class="text-xl font-bold text-gray-900 mb-4" data-i18n="loanOptions.loans.va.title">VA loans</h3>
-					<p class="text-gray-600 mb-6" data-i18n="loanOptions.loans.va.description">
-						Exclusive benefits for military members, veterans, and eligible spouses with no down payment required.
-					</p>
-					<span class="text-black font-semibold underline hover:underline" data-i18n="loanOptions.learnMore">Learn more →</span>
+					<h3 class="text-xl font-bold text-gray-900 mb-4" data-i18n="loanOptions.loans.va.title">{tI18n('loanOptions.loans.va.title')}</h3>
+					<p class="text-gray-600 mb-6" data-i18n="loanOptions.loans.va.description">{tI18n('loanOptions.loans.va.description')}</p>
+					<span class="text-black font-semibold underline hover:underline" data-i18n="loanOptions.learnMore">{tI18n('loanOptions.learnMore')}</span>
 				</a>
 
 				<!-- USDA loans -->
 				<a href="/loan-options/usda-loan" class="block bg-gray-50 p-8 rounded-2xl border border-transparent hover:border-black transition-colors" data-loan-link="usda">
-					<h3 class="text-xl font-bold text-gray-900 mb-4" data-i18n="loanOptions.loans.usda.title">USDA loans</h3>
-					<p class="text-gray-600 mb-6" data-i18n="loanOptions.loans.usda.description">
-						Rural development loans with no down payment for eligible properties in qualifying areas.
-					</p>
-					<span class="text-black font-semibold underline hover:underline" data-i18n="loanOptions.learnMore">Learn more →</span>
+					<h3 class="text-xl font-bold text-gray-900 mb-4" data-i18n="loanOptions.loans.usda.title">{tI18n('loanOptions.loans.usda.title')}</h3>
+					<p class="text-gray-600 mb-6" data-i18n="loanOptions.loans.usda.description">{tI18n('loanOptions.loans.usda.description')}</p>
+					<span class="text-black font-semibold underline hover:underline" data-i18n="loanOptions.learnMore">{tI18n('loanOptions.learnMore')}</span>
 				</a>
 
 				<!-- Conventional loans -->
 				<a href="/loan-options/conventional-loan" class="block bg-gray-50 p-8 rounded-2xl border border-transparent hover:border-black transition-colors" data-loan-link="conventional">
-					<h3 class="text-xl font-bold text-gray-900 mb-4" data-i18n="loanOptions.loans.conventional.title">Conventional loans</h3>
-					<p class="text-gray-600 mb-6" data-i18n="loanOptions.loans.conventional.description">
-						Traditional mortgages with competitive rates and flexible terms for qualified borrowers.
-					</p>
-					<span class="text-black font-semibold underline hover:underline" data-i18n="loanOptions.learnMore">Learn more →</span>
+					<h3 class="text-xl font-bold text-gray-900 mb-4" data-i18n="loanOptions.loans.conventional.title">{tI18n('loanOptions.loans.conventional.title')}</h3>
+					<p class="text-gray-600 mb-6" data-i18n="loanOptions.loans.conventional.description">{tI18n('loanOptions.loans.conventional.description')}</p>
+					<span class="text-black font-semibold underline hover:underline" data-i18n="loanOptions.learnMore">{tI18n('loanOptions.learnMore')}</span>
 				</a>
 
 				<!-- Jumbo loans -->
 				<a href="/loan-options/jumbo-loan" class="block bg-gray-50 p-8 rounded-2xl border border-transparent hover:border-black transition-colors" data-loan-link="jumbo">
-					<h3 class="text-xl font-bold text-gray-900 mb-4" data-i18n="loanOptions.loans.jumbo.title">Jumbo loans</h3>
-					<p class="text-gray-600 mb-6" data-i18n="loanOptions.loans.jumbo.description">
-						Financing for luxury homes and properties that exceed conventional loan limits.
-					</p>
-					<span class="text-black font-semibold underline hover:underline" data-i18n="loanOptions.learnMore">Learn more →</span>
+					<h3 class="text-xl font-bold text-gray-900 mb-4" data-i18n="loanOptions.loans.jumbo.title">{tI18n('loanOptions.loans.jumbo.title')}</h3>
+					<p class="text-gray-600 mb-6" data-i18n="loanOptions.loans.jumbo.description">{tI18n('loanOptions.loans.jumbo.description')}</p>
+					<span class="text-black font-semibold underline hover:underline" data-i18n="loanOptions.learnMore">{tI18n('loanOptions.learnMore')}</span>
 				</a>
 
 				<!-- First-time homebuyer loans -->
 				<a href="/loan-options/first-time-loan" class="block bg-gray-50 p-8 rounded-2xl border border-transparent hover:border-black transition-colors" data-loan-link="firstTime">
-					<h3 class="text-xl font-bold text-gray-900 mb-4" data-i18n="loanOptions.loans.firstTime.title">First-time homebuyer loans</h3>
-					<p class="text-gray-600 mb-6" data-i18n="loanOptions.loans.firstTime.description">
-						Special programs designed to help first-time buyers achieve homeownership with lower barriers.
-					</p>
-					<span class="text-black font-semibold underline hover:underline" data-i18n="loanOptions.learnMore">Learn more →</span>
+					<h3 class="text-xl font-bold text-gray-900 mb-4" data-i18n="loanOptions.loans.firstTime.title">{tI18n('loanOptions.loans.firstTime.title')}</h3>
+					<p class="text-gray-600 mb-6" data-i18n="loanOptions.loans.firstTime.description">{tI18n('loanOptions.loans.firstTime.description')}</p>
+					<span class="text-black font-semibold underline hover:underline" data-i18n="loanOptions.learnMore">{tI18n('loanOptions.learnMore')}</span>
 				</a>
 
 				<!-- Investment property loans -->
 				<a href="/loan-options/investment-loan" class="block bg-gray-50 p-8 rounded-2xl border border-transparent hover:border-black transition-colors" data-loan-link="investment">
-					<h3 class="text-xl font-bold text-gray-900 mb-4" data-i18n="loanOptions.loans.investment.title">Investment property loans</h3>
-					<p class="text-gray-600 mb-6" data-i18n="loanOptions.loans.investment.description">
-						Financing options for rental properties and real estate investments.
-					</p>
-					<span class="text-black font-semibold underline hover:underline" data-i18n="loanOptions.learnMore">Learn more →</span>
+					<h3 class="text-xl font-bold text-gray-900 mb-4" data-i18n="loanOptions.loans.investment.title">{tI18n('loanOptions.loans.investment.title')}</h3>
+					<p class="text-gray-600 mb-6" data-i18n="loanOptions.loans.investment.description">{tI18n('loanOptions.loans.investment.description')}</p>
+					<span class="text-black font-semibold underline hover:underline" data-i18n="loanOptions.learnMore">{tI18n('loanOptions.learnMore')}</span>
 				</a>
 
 				<!-- Construction loans -->
 				<a href="/loan-options/construction-loan" class="block bg-gray-50 p-8 rounded-2xl border border-transparent hover:border-black transition-colors" data-loan-link="construction">
-					<h3 class="text-xl font-bold text-gray-900 mb-4" data-i18n="loanOptions.loans.construction.title">Construction loans</h3>
-					<p class="text-gray-600 mb-6" data-i18n="loanOptions.loans.construction.description">
-						Short-term financing to build your dream home from the ground up.
-					</p>
-					<span class="text-black font-semibold underline hover:underline" data-i18n="loanOptions.learnMore">Learn more →</span>
+					<h3 class="text-xl font-bold text-gray-900 mb-4" data-i18n="loanOptions.loans.construction.title">{tI18n('loanOptions.loans.construction.title')}</h3>
+					<p class="text-gray-600 mb-6" data-i18n="loanOptions.loans.construction.description">{tI18n('loanOptions.loans.construction.description')}</p>
+					<span class="text-black font-semibold underline hover:underline" data-i18n="loanOptions.learnMore">{tI18n('loanOptions.learnMore')}</span>
 				</a>
 
 				<!-- Refinance loans -->
 				<a href="/loan-options/refinance-loan" class="block bg-gray-50 p-8 rounded-2xl border border-transparent hover:border-black transition-colors" data-loan-link="refinance">
-					<h3 class="text-xl font-bold text-gray-900 mb-4" data-i18n="loanOptions.loans.refinance.title">Refinance loans</h3>
-					<p class="text-gray-600 mb-6" data-i18n="loanOptions.loans.refinance.description">
-						Lower your rate, reduce your payment, or access your home's equity.
-					</p>
-					<span class="text-black font-semibold underline hover:underline" data-i18n="loanOptions.learnMore">Learn more →</span>
+					<h3 class="text-xl font-bold text-gray-900 mb-4" data-i18n="loanOptions.loans.refinance.title">{tI18n('loanOptions.loans.refinance.title')}</h3>
+					<p class="text-gray-600 mb-6" data-i18n="loanOptions.loans.refinance.description">{tI18n('loanOptions.loans.refinance.description')}</p>
+					<span class="text-black font-semibold underline hover:underline" data-i18n="loanOptions.learnMore">{tI18n('loanOptions.learnMore')}</span>
 				</a>
 			</div>
 		</div>
@@ -189,13 +177,9 @@ const esB64 = Buffer.from(JSON.stringify(esLO)).toString('base64');
 			<div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
 				<!-- Left side - Content in gray rectangle -->
 				<div class="bg-gray-100 p-8 lg:p-12 rounded-[48px]">
-					<h2 class="text-3xl font-bold text-gray-900 mb-6" data-i18n="readyToFind.title">Ready to find your perfect loan?</h2>
-					<p class="text-lg text-gray-600 mb-8" data-i18n="readyToFind.description">
-						Our mortgage experts are here to help you understand your options and find the right loan for your situation. Get personalized guidance every step of the way.
-					</p>
-					<a href="tel:+13853080273" class="bg-black text-white px-8 py-3 rounded-[48px] font-semibold hover:bg-red-600 hover:text-white transition-colors inline-flex items-center justify-center" data-i18n="readyToFind.button">
-						Talk with a expert
-					</a>
+					<h2 class="text-3xl font-bold text-gray-900 mb-6" data-i18n="readyToFind.title">{tI18n('readyToFind.title')}</h2>
+					<p class="text-lg text-gray-600 mb-8" data-i18n="readyToFind.description">{tI18n('readyToFind.description')}</p>
+					<a href="tel:+13853080273" class="bg-black text-white px-8 py-3 rounded-[48px] font-semibold hover:bg-red-600 hover:text-white transition-colors inline-flex items-center justify-center" data-i18n="readyToFind.button">{tI18n('readyToFind.button')}</a>
 				</div>
 				
 				<!-- Right side - Image -->
@@ -214,7 +198,7 @@ const esB64 = Buffer.from(JSON.stringify(esLO)).toString('base64');
 	<section class="py-16 bg-white">
 		<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 			<div class="text-center mb-12">
-				<h2 class="text-3xl font-bold text-gray-900 mb-4" data-i18n="expertGuidance.title">Expert guidance for your home loan journey</h2>
+				<h2 class="text-3xl font-bold text-gray-900 mb-4" data-i18n="expertGuidance.title">{tI18n('expertGuidance.title')}</h2>
 			</div>
 			
 			<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
@@ -223,10 +207,8 @@ const esB64 = Buffer.from(JSON.stringify(esLO)).toString('base64');
 					<div class="w-16 h-16 bg-black rounded-full flex items-center justify-center mx-auto mb-4">
 						<span class="text-white font-bold text-xl">1</span>
 					</div>
-					<h3 class="text-lg font-bold text-gray-900 mb-2" data-i18n="expertGuidance.step1.title">Apply online</h3>
-					<p class="text-gray-600" data-i18n="expertGuidance.step1.description">
-						Start your application online and get pre-approved in minutes.
-					</p>
+					<h3 class="text-lg font-bold text-gray-900 mb-2" data-i18n="expertGuidance.step1.title">{tI18n('expertGuidance.steps.step1.title')}</h3>
+					<p class="text-gray-600" data-i18n="expertGuidance.step1.description">{tI18n('expertGuidance.steps.step1.description')}</p>
 				</div>
 
 				<!-- Step 2 -->
@@ -234,10 +216,8 @@ const esB64 = Buffer.from(JSON.stringify(esLO)).toString('base64');
 					<div class="w-16 h-16 bg-black rounded-full flex items-center justify-center mx-auto mb-4">
 						<span class="text-white font-bold text-xl">2</span>
 					</div>
-					<h3 class="text-lg font-bold text-gray-900 mb-2" data-i18n="expertGuidance.step2.title">Know your next steps</h3>
-					<p class="text-gray-600" data-i18n="expertGuidance.step2.description">
-						Get a clear roadmap of what to expect throughout the process.
-					</p>
+					<h3 class="text-lg font-bold text-gray-900 mb-2" data-i18n="expertGuidance.step2.title">{tI18n('expertGuidance.steps.step2.title')}</h3>
+					<p class="text-gray-600" data-i18n="expertGuidance.step2.description">{tI18n('expertGuidance.steps.step2.description')}</p>
 				</div>
 
 				<!-- Step 3 -->
@@ -245,10 +225,8 @@ const esB64 = Buffer.from(JSON.stringify(esLO)).toString('base64');
 					<div class="w-16 h-16 bg-black rounded-full flex items-center justify-center mx-auto mb-4">
 						<span class="text-white font-bold text-xl">3</span>
 					</div>
-					<h3 class="text-lg font-bold text-gray-900 mb-2" data-i18n="expertGuidance.step3.title">Finalize your loan</h3>
-					<p class="text-gray-600" data-i18n="expertGuidance.step3.description">
-						Work with our team to finalize your loan and close on your home.
-					</p>
+					<h3 class="text-lg font-bold text-gray-900 mb-2" data-i18n="expertGuidance.step3.title">{tI18n('expertGuidance.steps.step3.title')}</h3>
+					<p class="text-gray-600" data-i18n="expertGuidance.step3.description">{tI18n('expertGuidance.steps.step3.description')}</p>
 				</div>
 
 				<!-- Step 4 -->
@@ -256,10 +234,8 @@ const esB64 = Buffer.from(JSON.stringify(esLO)).toString('base64');
 					<div class="w-16 h-16 bg-black rounded-full flex items-center justify-center mx-auto mb-4">
 						<span class="text-white font-bold text-xl">4</span>
 					</div>
-					<h3 class="text-lg font-bold text-gray-900 mb-2" data-i18n="expertGuidance.step4.title">Check if the goal</h3>
-					<p class="text-gray-600" data-i18n="expertGuidance.step4.description">
-						Celebrate your homeownership achievement and enjoy your new home.
-					</p>
+					<h3 class="text-lg font-bold text-gray-900 mb-2" data-i18n="expertGuidance.step4.title">{tI18n('expertGuidance.steps.step4.title')}</h3>
+					<p class="text-gray-600" data-i18n="expertGuidance.step4.description">{tI18n('expertGuidance.steps.step4.description')}</p>
 				</div>
 			</div>
 		</div>

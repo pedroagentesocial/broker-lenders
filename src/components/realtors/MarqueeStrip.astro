@@ -1,6 +1,8 @@
 ---
 import enPage from '../../translations/realtors/en.json';
-const dict = enPage as any;
+import i18nEsRealtors from '../../translations/realtors/es.json';
+// Diccionario del idioma de la página (antes siempre inglés).
+const dict = (Astro.url.searchParams.get('lang') === 'es' ? i18nEsRealtors : enPage) as any;
 const phrases: string[] = dict.marqueeStrip.phrases;
 const staticPhrases = phrases.slice(0, 5);
 ---

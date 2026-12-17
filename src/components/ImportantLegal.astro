@@ -1,4 +1,6 @@
 ---
+import i18nEn from '../translations/important-legal/en.json';
+import i18nEs from '../translations/important-legal/es.json';
 import en from '../translations/important-legal/en.json';
 import es from '../translations/important-legal/es.json';
 const enB64 = Buffer.from(JSON.stringify(en)).toString('base64');
@@ -10,6 +12,14 @@ const reviewedOn = new Intl.DateTimeFormat('en-US', {
   month: 'long',
   timeZone: 'UTC',
 }).format(new Date());
+// Texto de cada `data-i18n` en el idioma de la página desde el servidor (antes iba
+// fijo en inglés y lo traducía el navegador; el script de abajo sigue igual).
+const i18nLang = Astro.url.searchParams.get('lang') === 'es' ? 'es' : 'en';
+const tI18n = (clave: string): string => {
+  const b = (o: any) => clave.split('.').reduce((x: any, k) => (x && k in x ? x[k] : undefined), o);
+  const v = b(i18nLang === 'es' ? i18nEs : i18nEn);
+  return typeof v === 'string' ? v : String(b(i18nEn) ?? '');
+};
 ---
 
 <section class="py-8 bg-white">
@@ -30,7 +40,7 @@ const reviewedOn = new Intl.DateTimeFormat('en-US', {
         >
           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
         </svg>
-        <h3 class="text-lg font-semibold text-gray-900" data-i18n="important_legal_disclosures">Important legal disclosures</h3>
+        <h3 class="text-lg font-semibold text-gray-900" data-i18n="important_legal_disclosures">{tI18n('important_legal_disclosures')}</h3>
       </button>
       
       <div 
@@ -40,47 +50,35 @@ const reviewedOn = new Intl.DateTimeFormat('en-US', {
         inert
       >
         <div class="px-6 pb-6 pt-2 text-sm text-gray-600 space-y-4">
-          <p data-i18n="broker_lenders_trademark">
-            <strong>Broker Lenders</strong> is a registered trademark. Pedro Lira NMLS #318973 and Xpert Home Lending NMLS #2179191. Equal Housing Lender.
-          </p>
+          <p data-i18n="broker_lenders_trademark"><Fragment set:html={tI18n('broker_lenders_trademark')} /></p>
           
-          <p data-i18n="loan_programs_disclaimer">
-            All loan programs are subject to credit approval and property appraisal. Rates, program terms and conditions are subject to change without notice. Not all products are available in all states or for all amounts. Other restrictions and limitations apply.
-          </p>
+          <p data-i18n="loan_programs_disclaimer">{tI18n('loan_programs_disclaimer')}</p>
           
-          <p data-i18n="not_commitment_to_lend">
-            This is not a commitment to lend. All information provided is for informational purposes only and is not an advertisement for products or services in states where prohibited by law.
-          </p>
+          <p data-i18n="not_commitment_to_lend">{tI18n('not_commitment_to_lend')}</p>
           
-          <p data-i18n="licensing_info">
-            Licensed by the Department of Financial Protection and Innovation under the California Residential Mortgage Lending Act. Licensed by the Department of Financial Protection and Innovation under the California Financing Law License.
-          </p>
+          <p data-i18n="licensing_info">{tI18n('licensing_info')}</p>
           
-          <p data-i18n="interest_rates_disclaimer">
-            Interest rates and Annual Percentage Rates (APRs) are based on current market conditions and may change. The actual rate you receive may be higher or lower depending on your credit profile and other factors.
-          </p>
+          <p data-i18n="interest_rates_disclaimer">{tI18n('interest_rates_disclaimer')}</p>
 
           <p>
-            <span data-i18n="licensed_states">
-              Licensed in Utah, Idaho, Nevada, California, Texas, Florida and Colorado. Not all programs are available in every state. You can verify our licensing at NMLS Consumer Access.
-            </span>
+            <span data-i18n="licensed_states">{tI18n('licensed_states')}</span>
             <a
               href="https://www.nmlsconsumeraccess.org/"
               target="_blank"
               rel="noopener noreferrer"
               class="underline hover:text-gray-900"
               data-i18n="nmls_consumer_access"
-            >NMLS Consumer Access</a>
+            >{tI18n('nmls_consumer_access')}</a>
           </p>
           
           <p>
-            <strong data-i18n="privacy_policy">Privacy Policy:</strong> <span data-i18n="privacy_policy_text">We are committed to protecting your privacy. We do not sell, trade, or otherwise transfer your personal information to third parties without your consent, except as described in our Privacy Policy.</span>
+            <strong data-i18n="privacy_policy">{tI18n('privacy_policy')}</strong> <span data-i18n="privacy_policy_text">{tI18n('privacy_policy_text')}</span>
           </p>
           
           <div class="pt-2 border-t border-gray-100">
             <p class="text-xs text-gray-500">
-              &copy; {currentYear} <span data-i18n="copyright_notice">Broker Lenders. All rights reserved.</span>
-              <span data-i18n="last_reviewed">Disclosures last reviewed:</span> {reviewedOn}
+              &copy; {currentYear} <span data-i18n="copyright_notice">{tI18n('copyright_notice')}</span>
+              <span data-i18n="last_reviewed">{tI18n('last_reviewed')}</span> {reviewedOn}
             </p>
           </div>
         </div>

@@ -2,7 +2,9 @@
 import { Image } from 'astro:assets';
 import heroImg from '../../assets/realtors/hero-realtors.webp';
 import en from '../../translations/realtors/en.json';
-const dict = en;
+import i18nEsRealtors from '../../translations/realtors/es.json';
+// Diccionario del idioma de la página (antes siempre inglés).
+const dict = (Astro.url.searchParams.get('lang') === 'es' ? i18nEsRealtors : en) as any;
 ---
 
 <section class="realtors-hero-section relative bg-white overflow-hidden min-h-svh lg:min-h-[85vh]">

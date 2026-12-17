@@ -1,4 +1,6 @@
 ---
+import i18nEn from '../translations/footer/en.json';
+import i18nEs from '../translations/footer/es.json';
 import en from '../translations/footer/en.json';
 import es from '../translations/footer/es.json';
 const enB64 = Buffer.from(JSON.stringify(en)).toString('base64');
@@ -7,6 +9,14 @@ export interface Props { lang?: string }
 const { lang = 'en' } = Astro.props;
 // El año sale del build: el aviso de copyright ya se quedó congelado una vez.
 const currentYear = new Date().getFullYear();
+// Texto de cada `data-i18n` en el idioma de la página desde el servidor (antes iba
+// fijo en inglés y lo traducía el navegador; el script de abajo sigue igual).
+const i18nLang = Astro.url.searchParams.get('lang') === 'es' ? 'es' : 'en';
+const tI18n = (clave: string): string => {
+  const b = (o: any) => clave.split('.').reduce((x: any, k) => (x && k in x ? x[k] : undefined), o);
+  const v = b(i18nLang === 'es' ? i18nEs : i18nEn);
+  return typeof v === 'string' ? v : String(b(i18nEn) ?? '');
+};
 ---
 
 <footer id="footer" class="bg-black text-white" data-lang={lang}>
@@ -17,9 +27,7 @@ const currentYear = new Date().getFullYear();
         <div class="mb-4">
           <img src="/logo.png" alt="Broker Lenders" class="h-16 w-auto filter invert" decoding="async" loading="lazy" fetchpriority="low" onerror="this.onerror=null;this.src='/bl-logo-negro.png'">
         </div>
-        <p class="text-gray-400 text-sm mb-4" data-i18n="company_description">
-          Making homeownership accessible and affordable for everyone. Your trusted partner in home financing.
-        </p>
+        <p class="text-gray-400 text-sm mb-4" data-i18n="company_description">{tI18n('company_description')}</p>
         <div class="flex space-x-4">
           <a href="https://www.facebook.com/profile.php?id=61560605613928" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-white transition-colors" aria-label="Facebook">
             <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
@@ -47,36 +55,36 @@ const currentYear = new Date().getFullYear();
       
       <!-- Broker Lenders -->
       <div>
-        <h4 class="text-lg font-semibold mb-4" data-i18n="broker_lenders_title">Broker Lenders</h4>
+        <h4 class="text-lg font-semibold mb-4" data-i18n="broker_lenders_title">{tI18n('broker_lenders_title')}</h4>
         <ul class="space-y-2 text-sm">
-          <li><a href="/buy" class="text-gray-400 hover:text-white transition-colors" data-i18n="buy_home">Buy a home</a></li>
-          <li><a href="/preapproval/" class="text-gray-400 hover:text-white transition-colors" data-i18n="preapproval">Pre-approval</a></li>
-          <li><a href="/refinance" class="text-gray-400 hover:text-white transition-colors" data-i18n="refinance">Refinance</a></li>
-          <li><a href="/rates" class="text-gray-400 hover:text-white transition-colors" data-i18n="rates">Rates</a></li>
-          <li><a href="/calculators" class="text-gray-400 hover:text-white transition-colors" data-i18n="calculators">Calculators</a></li>
-          <li><a href="/loan-options" class="text-gray-400 hover:text-white transition-colors" data-i18n="loan_options">Loan Options</a></li>
-          <li><a href="/aboutus" class="text-gray-400 hover:text-white transition-colors" data-i18n="about_us">About us</a></li>
-          <li><a href="/faqs" class="text-gray-400 hover:text-white transition-colors" data-i18n="faqs">FAQs</a></li>
-          <li><a href="/blog/" class="text-gray-400 hover:text-white transition-colors" data-i18n="blog">Blog</a></li>
+          <li><a href="/buy" class="text-gray-400 hover:text-white transition-colors" data-i18n="buy_home">{tI18n('buy_home')}</a></li>
+          <li><a href="/preapproval/" class="text-gray-400 hover:text-white transition-colors" data-i18n="preapproval">{tI18n('preapproval')}</a></li>
+          <li><a href="/refinance" class="text-gray-400 hover:text-white transition-colors" data-i18n="refinance">{tI18n('refinance')}</a></li>
+          <li><a href="/rates" class="text-gray-400 hover:text-white transition-colors" data-i18n="rates">{tI18n('rates')}</a></li>
+          <li><a href="/calculators" class="text-gray-400 hover:text-white transition-colors" data-i18n="calculators">{tI18n('calculators')}</a></li>
+          <li><a href="/loan-options" class="text-gray-400 hover:text-white transition-colors" data-i18n="loan_options">{tI18n('loan_options')}</a></li>
+          <li><a href="/aboutus" class="text-gray-400 hover:text-white transition-colors" data-i18n="about_us">{tI18n('about_us')}</a></li>
+          <li><a href="/faqs" class="text-gray-400 hover:text-white transition-colors" data-i18n="faqs">{tI18n('faqs')}</a></li>
+          <li><a href="/blog/" class="text-gray-400 hover:text-white transition-colors" data-i18n="blog">{tI18n('blog')}</a></li>
         </ul>
       </div>
       
       <!-- Legal info -->
       <div>
-        <h4 class="text-lg font-semibold mb-4" data-i18n="legal_info">Legal info</h4>
+        <h4 class="text-lg font-semibold mb-4" data-i18n="legal_info">{tI18n('legal_info')}</h4>
         <ul class="space-y-2 text-sm">
-          <li><a href="/legal/terms-of-use" class="text-gray-400 hover:text-white transition-colors" data-i18n="terms_of_use">Terms of use</a></li>
-          <li><a href="/legal/disclosures" class="text-gray-400 hover:text-white transition-colors" data-i18n="disclosures_and_licenses">Disclosures and licenses</a></li>
-          <li><a href="/legal/privacy" class="text-gray-400 hover:text-white transition-colors" data-i18n="privacy_policy">Privacy policy</a></li>
+          <li><a href="/legal/terms-of-use" class="text-gray-400 hover:text-white transition-colors" data-i18n="terms_of_use">{tI18n('terms_of_use')}</a></li>
+          <li><a href="/legal/disclosures" class="text-gray-400 hover:text-white transition-colors" data-i18n="disclosures_and_licenses">{tI18n('disclosures_and_licenses')}</a></li>
+          <li><a href="/legal/privacy" class="text-gray-400 hover:text-white transition-colors" data-i18n="privacy_policy">{tI18n('privacy_policy')}</a></li>
         </ul>
       </div>
       
       <!-- Support -->
       <div>
-        <h4 class="text-lg font-semibold mb-4" data-i18n="support">Support</h4>
+        <h4 class="text-lg font-semibold mb-4" data-i18n="support">{tI18n('support')}</h4>
         <ul class="space-y-2 text-sm">
-          <li><a href="/contactus" class="text-gray-400 hover:text-white transition-colors" data-i18n="contact_us">Contact us</a></li>
-          <li><a href="/feedback" class="text-gray-400 hover:text-white transition-colors" data-i18n="give_feedback">Give us your feedback</a></li>
+          <li><a href="/contactus" class="text-gray-400 hover:text-white transition-colors" data-i18n="contact_us">{tI18n('contact_us')}</a></li>
+          <li><a href="/feedback" class="text-gray-400 hover:text-white transition-colors" data-i18n="give_feedback">{tI18n('give_feedback')}</a></li>
         </ul>
       </div>
     </div>
@@ -85,21 +93,18 @@ const currentYear = new Date().getFullYear();
     <div class="border-t border-gray-700 mt-8 pt-8">
       <div class="flex justify-center items-center">
         <div class="text-sm text-gray-400">
-          <p>&copy; {currentYear} <span data-i18n="copyright">Broker Lenders. All rights reserved.</span></p>
+          <p>&copy; {currentYear} <span data-i18n="copyright">{tI18n('copyright')}</span></p>
           <!-- Línea de entidad (manual SEO/IA 0.4): mismo texto en todas las marcas aprobadas. -->
           <p class="mt-2">
-            <span data-i18n="pedro_group_pre">Broker Lenders is part of the</span>
-            <a href="https://www.senordelascasas.com/about" class="text-gray-300 hover:text-white underline underline-offset-2" data-i18n="pedro_group_name">Pedro Lira, El Señor de las Casas</a><span data-i18n="pedro_group_post"> group of companies.</span>
+            <span data-i18n="pedro_group_pre">{tI18n('pedro_group_pre')}</span>
+            <a href="https://www.senordelascasas.com/about" class="text-gray-300 hover:text-white underline underline-offset-2" data-i18n="pedro_group_name">{tI18n('pedro_group_name')}</a><span data-i18n="pedro_group_post">{tI18n('pedro_group_post')}</span>
           </p>
         </div>
       </div>
       
       <!-- Legal Disclaimer -->
       <div class="mt-6 text-xs text-gray-400">
-        <p data-i18n="legal_disclaimer">
-          Broker Lenders is a registered trademark. Pedro Lira NMLS #318973 and Xpert Home Lending NMLS #2179191. Equal Housing Lender. 
-          Licensed by the Department of Financial Protection and Innovation under the California Residential Mortgage Lending Act.
-        </p>
+        <p data-i18n="legal_disclaimer">{tI18n('legal_disclaimer')}</p>
       </div>
     </div>
   </div>

@@ -1,15 +1,25 @@
 ---
+import i18nEn from '../translations/neighborhood-stats/en.json';
+import i18nEs from '../translations/neighborhood-stats/es.json';
 import en from '../translations/neighborhood-stats/en.json';
 import es from '../translations/neighborhood-stats/es.json';
 const enB64 = Buffer.from(JSON.stringify(en)).toString('base64');
 const esB64 = Buffer.from(JSON.stringify(es)).toString('base64');
+// Texto de cada `data-i18n` en el idioma de la página desde el servidor (antes iba
+// fijo en inglés y lo traducía el navegador; el script de abajo sigue igual).
+const i18nLang = Astro.url.searchParams.get('lang') === 'es' ? 'es' : 'en';
+const tI18n = (clave: string): string => {
+  const b = (o: any) => clave.split('.').reduce((x: any, k) => (x && k in x ? x[k] : undefined), o);
+  const v = b(i18nLang === 'es' ? i18nEs : i18nEn);
+  return typeof v === 'string' ? v : String(b(i18nEn) ?? '');
+};
 ---
 
 <section class="py-16 bg-white">
   <div class="w-full mx-auto px-4 sm:px-6 lg:px-8">
     <div class="text-center mb-12">
-      <h2 class="text-3xl font-bold text-gray-900 mb-4" data-i18n="neighborhood_title">We're part of your neighborhood</h2>
-      <p class="text-lg text-gray-600 max-w-2xl mx-auto" data-i18n="neighborhood_description">When more people find a place to call home, every community grows stronger.</p>
+      <h2 class="text-3xl font-bold text-gray-900 mb-4" data-i18n="neighborhood_title">{tI18n('neighborhood_title')}</h2>
+      <p class="text-lg text-gray-600 max-w-2xl mx-auto" data-i18n="neighborhood_description">{tI18n('neighborhood_description')}</p>
     </div>
     
     <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
@@ -18,7 +28,7 @@ const esB64 = Buffer.from(JSON.stringify(es)).toString('base64');
         <div class="text-5xl font-bold text-red-500 mb-2">
           <span class="speedometer-value" data-type="percent" data-target="96">0%</span>
         </div>
-        <p class="text-gray-600" data-i18n="customer_satisfaction">Customer satisfaction rating from verified reviews</p>
+        <p class="text-gray-600" data-i18n="customer_satisfaction">{tI18n('customer_satisfaction')}</p>
       </div>
       
       <!-- Stat 2 -->
@@ -26,7 +36,7 @@ const esB64 = Buffer.from(JSON.stringify(es)).toString('base64');
         <div class="text-5xl font-bold text-red-500 mb-2">
           <span class="speedometer-value" data-type="thousands" data-target="400000">+0k</span>
         </div>
-        <p class="text-gray-600" data-i18n="families_helped">Families helped achieve homeownership nationwide</p>
+        <p class="text-gray-600" data-i18n="families_helped">{tI18n('families_helped')}</p>
       </div>
       
       <!-- Stat 3 -->
@@ -34,7 +44,7 @@ const esB64 = Buffer.from(JSON.stringify(es)).toString('base64');
         <div class="text-5xl font-bold text-red-500 mb-2">
           <span class="speedometer-value" data-type="trillions" data-target="3.4">$0.0T</span>
         </div>
-        <p class="text-gray-600" data-i18n="loan_volume">Total loan volume originated since inception</p>
+        <p class="text-gray-600" data-i18n="loan_volume">{tI18n('loan_volume')}</p>
       </div>
     </div>
   </div>

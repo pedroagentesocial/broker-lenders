@@ -1,4 +1,6 @@
 ---
+import i18nEn from '../translations/carousel-rates/en.json';
+import i18nEs from '../translations/carousel-rates/es.json';
 // Carousel Rates component
 import {
   getRatesData,
@@ -74,6 +76,14 @@ const cards = PRODUCTS.map((product) => {
 }).filter((card) => card !== null);
 
 const hasHistory = history.length > 0;
+// Texto de cada `data-i18n` en el idioma de la página desde el servidor (antes iba
+// fijo en inglés y lo traducía el navegador; el script de abajo sigue igual).
+const i18nLang = Astro.url.searchParams.get('lang') === 'es' ? 'es' : 'en';
+const tI18n = (clave: string): string => {
+  const b = (o: any) => clave.split('.').reduce((x: any, k) => (x && k in x ? x[k] : undefined), o);
+  const v = b(i18nLang === 'es' ? i18nEs : i18nEn);
+  return typeof v === 'string' ? v : String(b(i18nEn) ?? '');
+};
 ---
 
 <section class="py-8 bg-white">
@@ -81,14 +91,12 @@ const hasHistory = history.length > 0;
     <!-- Header with title and button (padded and centered) -->
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex justify-between items-center mb-6">
-        <h2 class="text-2xl font-bold text-gray-900" data-i18n="stay_updated_title">Stay updated on today’s rates</h2>
+        <h2 class="text-2xl font-bold text-gray-900" data-i18n="stay_updated_title">{tI18n('stay_updated_title')}</h2>
         <a
           href="/rates"
           class="bg-gray-100 border border-gray-300 text-gray-700 px-4 py-2 rounded-full text-sm font-medium hover:bg-gray-200 transition-colors"
           data-i18n="see_all_rates"
-        >
-          See all rates
-        </a>
+        >{tI18n('see_all_rates')}</a>
       </div>
     </div>
 
@@ -99,7 +107,7 @@ const hasHistory = history.length > 0;
           <article class="rate-item">
             <!-- Producto + variación semanal -->
             <div class="flex items-start justify-between gap-2 mb-3">
-              <h3 class="rate-label" data-i18n={card.i18n}>{card.label}</h3>
+              <h3 class="rate-label" data-i18n={card.i18n}>{tI18n(card.i18n)}</h3>
               {card.change ? (
                 <span class={`rate-chip ${card.trend.chip}`}>
                   <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true">
@@ -110,7 +118,7 @@ const hasHistory = history.length > 0;
                   <span>{card.change.sign}{card.change.value}%</span>
                 </span>
               ) : (
-                <span class="rate-chip chip-flat" data-i18n="building_history">Building history</span>
+                <span class="rate-chip chip-flat" data-i18n="building_history">{tI18n('building_history')}</span>
               )}
             </div>
 
@@ -118,7 +126,7 @@ const hasHistory = history.length > 0;
             <div class="flex items-end justify-between gap-3 mb-3">
               <div class="min-w-0">
                 <div class="rate-value">{card.rate}</div>
-                <div class="rate-caption" data-i18n="vs_last_week">vs. last week</div>
+                <div class="rate-caption" data-i18n="vs_last_week">{tI18n('vs_last_week')}</div>
               </div>
 
               {card.linePath && card.lastPoint ? (
@@ -156,7 +164,7 @@ const hasHistory = history.length > 0;
                 </div>
                 <div class="flex justify-between mt-1">
                   <span class="rate-range-label">{card.stats.min.toFixed(3)}%</span>
-                  <span class="rate-range-label" data-i18n="last_30_days">Last 30 days</span>
+                  <span class="rate-range-label" data-i18n="last_30_days">{tI18n('last_30_days')}</span>
                   <span class="rate-range-label">{card.stats.max.toFixed(3)}%</span>
                 </div>
               </div>
@@ -164,7 +172,7 @@ const hasHistory = history.length > 0;
 
             <!-- Periodo de la tendencia -->
             <div class="rate-footer">
-              <span class="rate-meta-label" data-i18n="index_average">Index average</span>
+              <span class="rate-meta-label" data-i18n="index_average">{tI18n('index_average')}</span>
               <span class="rate-meta-label">{card.daysTracked} d</span>
             </div>
           </article>
@@ -175,14 +183,14 @@ const hasHistory = history.length > 0;
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-6">
       <div class="flex justify-between items-center text-xs gap-4">
         <p class="text-gray-500">
-          <span data-i18n="rates_current_as_of">Rates are current as of</span> <strong>{ratesData.asOf}</strong>.
-          <span data-i18n="source_label">Source:</span>
+          <span data-i18n="rates_current_as_of">{tI18n('rates_current_as_of')}</span> <strong>{ratesData.asOf}</strong>.
+          <span data-i18n="source_label">{tI18n('source_label')}</span>
           <a href={ratesData.source.url} target="_blank" rel="noopener noreferrer" class="underline hover:text-gray-700">{ratesData.source.name}</a>
           <span class="hidden sm:inline"> · {ratesData.source.via}</span>
           <br />
-          <span data-i18n="national_average_note">National average. Not a quote: your rate depends on loan amount, LTV, term and credit profile.</span>
+          <span data-i18n="national_average_note">{tI18n('national_average_note')}</span>
         </p>
-        <button id="openModal" class="text-gray-600 hover:text-gray-800 underline cursor-pointer whitespace-nowrap" data-i18n="view_legal_disclosures">View legal disclosures</button>
+        <button id="openModal" class="text-gray-600 hover:text-gray-800 underline cursor-pointer whitespace-nowrap" data-i18n="view_legal_disclosures">{tI18n('view_legal_disclosures')}</button>
       </div>
     </div>
   </div>
@@ -191,34 +199,28 @@ const hasHistory = history.length > 0;
   <div id="modal" class="fixed inset-0 bg-black bg-opacity-50 hidden items-center justify-center z-50">
     <div class="bg-white rounded-lg p-6 max-w-2xl mx-4 max-h-[80vh] overflow-y-auto">
       <div class="flex justify-between items-center mb-4">
-        <h3 class="text-lg font-semibold" data-i18n="legal_disclosures_title">Legal Disclosures</h3>
+        <h3 class="text-lg font-semibold" data-i18n="legal_disclosures_title">{tI18n('legal_disclosures_title')}</h3>
         <button id="closeModal" class="text-gray-500 hover:text-gray-700 text-2xl font-bold">&times;</button>
       </div>
       <div class="text-sm text-gray-700 space-y-4">
-        <p data-i18n="legal_disclosures_text">
-          The Broker Lenders purchase rates are for estimation purposes only. Every situation is different. Results do not reflect all loan programs and are subject to individual program loan limits. Qualification, rates and payments will vary based on timing and individual circumstances. Mortgage rates and pricing could change daily. Actual payments will vary based on your individual situation and current rates. Some products may not be available in all states. Some jumbo products may not be available to first time home buyers. Lending services may not be available in all areas. Some restrictions may apply. This is not a commitment to lend.
-        </p>
+        <p data-i18n="legal_disclosures_text">{tI18n('legal_disclosures_text')}</p>
 
         <div class="space-y-3">
           <p>
-            <strong data-i18n="30_year_fixed_example">30-year Fixed-Rate Loan:</strong> <span data-i18n="30_year_fixed_example_text">An interest rate of 6.375% (6.663% APR) is for the cost of 2.00 point(s) ($7,000.00) paid at closing. On a $350,000 mortgage, you would make monthly payments of $2,183.55. Monthly payment does not include taxes and insurance premiums. The actual payment amount will be greater. Payment assumes a loan-to-value (LTV) of 80.00%.</span>
+            <strong data-i18n="30_year_fixed_example">{tI18n('30_year_fixed_example')}</strong> <span data-i18n="30_year_fixed_example_text">{tI18n('30_year_fixed_example_text')}</span>
           </p>
 
           <p>
-            <strong data-i18n="30_year_va_example">30-year Fixed-Rate VA Loan:</strong> <span data-i18n="30_year_va_example_text">An interest rate of 5.99% (6.372% APR) is for a cost of 1.75 Point(s) ($6,125.00) paid at closing. On a $350,000 mortgage, you would make monthly payments of $2,096.18. Monthly payment does not include taxes and insurance premiums. The actual payment amount will be greater. Payment assumes a loan-to-value (LTV) of 80.00%.</span>
+            <strong data-i18n="30_year_va_example">{tI18n('30_year_va_example')}</strong> <span data-i18n="30_year_va_example_text">{tI18n('30_year_va_example_text')}</span>
           </p>
 
-          <p data-i18n="va_loans_note">
-            VA loans do not require PMI. The VA loan is a benefit of military service and only offered to veterans, surviving spouses and active duty military.
-          </p>
+          <p data-i18n="va_loans_note">{tI18n('va_loans_note')}</p>
 
           <p>
-            <strong data-i18n="30_year_jumbo_example">30-year Fixed-Rate Loan (Jumbo):</strong> <span data-i18n="30_year_jumbo_example_text">An interest rate of 5.625% (5.829% APR) is for the cost of 1.75 point(s) ($19,250.00) paid at closing. On a $1,100,000 mortgage, you would make monthly payments of $6,332.23. Monthly payment does not include taxes and insurance premiums. The actual payment amount will be greater. Payment assumes a loan-to-value (LTV) of 70.00%.</span>
+            <strong data-i18n="30_year_jumbo_example">{tI18n('30_year_jumbo_example')}</strong> <span data-i18n="30_year_jumbo_example_text">{tI18n('30_year_jumbo_example_text')}</span>
           </p>
 
-          <p class="text-xs text-gray-500" data-i18n="chart_disclosure">
-            The trend charts show the daily rates published on this site over the last 30 days. They are historical estimates for illustration only and are not a quote, an index, or a forecast.
-          </p>
+          <p class="text-xs text-gray-500" data-i18n="chart_disclosure">{tI18n('chart_disclosure')}</p>
         </div>
       </div>
     </div>

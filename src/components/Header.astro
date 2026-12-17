@@ -1,4 +1,6 @@
 ---
+import i18nEn from '../translations/header/en.json';
+import i18nEs from '../translations/header/es.json';
 import languageIcon from "../assets/icons/lenguage.png";
 import en from "../translations/header/en.json";
 import es from "../translations/header/es.json";
@@ -8,6 +10,14 @@ const esB64 = Buffer.from(JSON.stringify(es)).toString('base64');
 // Keep original dropdown behavior; no SSR highlight of active language
 export interface Props { lang?: string }
 const { lang = 'en' } = Astro.props;
+// Texto de cada `data-i18n` en el idioma de la página desde el servidor (antes iba
+// fijo en inglés y lo traducía el navegador; el script de abajo sigue igual).
+const i18nLang = Astro.url.searchParams.get('lang') === 'es' ? 'es' : 'en';
+const tI18n = (clave: string): string => {
+  const b = (o: any) => clave.split('.').reduce((x: any, k) => (x && k in x ? x[k] : undefined), o);
+  const v = b(i18nLang === 'es' ? i18nEs : i18nEn);
+  return typeof v === 'string' ? v : String(b(i18nEn) ?? '');
+};
 ---
 
 <header class="bg-white shadow-sm border-b border-gray-100 sticky top-0 z-50 transition-all duration-300" data-lang={lang}>
@@ -18,7 +28,7 @@ const { lang = 'en' } = Astro.props;
         <svg class="h-5 w-5 sm:h-6 sm:w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true">
           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
         </svg>
-        <span class="sr-only" data-i18n="open_main_menu">Open main menu</span>
+        <span class="sr-only" data-i18n="open_main_menu">{tI18n('open_main_menu')}</span>
       </button>
       <!-- Logo (solo móvil, centrado) -->
       <div class="flex md:hidden justify-center self-center col-start-2 min-w-0">
@@ -42,7 +52,7 @@ const { lang = 'en' } = Astro.props;
         <!-- Buy Dropdown -->
         <div class="relative group">
           <button class="text-black hover:text-red-600 px-2 lg:px-3 xl:px-3 py-2 md:text-sm lg:text-base font-medium flex items-center whitespace-nowrap">
-            <span data-i18n="buy">Buy</span>
+            <span data-i18n="buy">{tI18n('buy')}</span>
             <svg class="ml-1 w-4 h-4 transition-transform group-hover:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
             </svg>
@@ -53,7 +63,7 @@ const { lang = 'en' } = Astro.props;
             <!-- Buy a home with submenu -->
             <div class="relative group/submenu">
               <div class="flex items-center justify-between px-4 py-3 hover:bg-gray-50 cursor-pointer">
-                <span class="text-gray-900 font-medium" data-i18n="buy_a_home">Buy a home</span>
+                <span class="text-gray-900 font-medium" data-i18n="buy_a_home">{tI18n('buy_a_home')}</span>
                 <svg class="w-4 h-4 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
                 </svg>
@@ -64,7 +74,7 @@ const { lang = 'en' } = Astro.props;
                 <!-- Get Started -->
                 <div class="px-4 py-3 border-b border-gray-100">
                   <a href="/buy" class="flex items-center justify-between text-gray-900 hover:text-red-600 font-medium">
-                    <span data-i18n="get_started">Get started</span>
+                    <span data-i18n="get_started">{tI18n('get_started')}</span>
                     <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
                     </svg>
@@ -73,13 +83,13 @@ const { lang = 'en' } = Astro.props;
                 
                 <!-- Popular Section -->
                 <div class="px-4 py-2">
-                  <div class="text-xs font-semibold text-gray-500 uppercase tracking-wide mb-2" data-i18n="popular">Popular</div>
+                  <div class="text-xs font-semibold text-gray-500 uppercase tracking-wide mb-2" data-i18n="popular">{tI18n('popular')}</div>
                   <div class="space-y-1">
-                    <a href="/loan-options/conventional-loan" class="block w-full px-2 py-2 text-sm text-gray-700 hover:text-red-600 hover:bg-gray-50 rounded truncate" data-i18n="conventional_loans">Conventional Loans</a>
-                    <a href="/loan-options/fha-loan" class="block w-full px-2 py-2 text-sm text-gray-700 hover:text-red-600 hover:bg-gray-50 rounded truncate" data-i18n="fha_loans">FHA Loans</a>
-                    <a href="/loan-options/first-time-loan" class="block w-full px-2 py-2 text-sm text-gray-700 hover:text-red-600 hover:bg-gray-50 rounded truncate" data-i18n="first_time_homebuyer">First-Time Homebuyer</a>
-                    <a href="/loan-options/va-loan" class="block w-full px-2 py-2 text-sm text-gray-700 hover:text-red-600 hover:bg-gray-50 rounded truncate" data-i18n="va_loans">VA Loans</a>
-                    <a href="/loan-options/usda-loan" class="block w-full px-2 py-2 text-sm text-gray-700 hover:text-red-600 hover:bg-gray-50 rounded truncate" data-i18n="usda_loans">USDA Loans</a>
+                    <a href="/loan-options/conventional-loan" class="block w-full px-2 py-2 text-sm text-gray-700 hover:text-red-600 hover:bg-gray-50 rounded truncate" data-i18n="conventional_loans">{tI18n('conventional_loans')}</a>
+                    <a href="/loan-options/fha-loan" class="block w-full px-2 py-2 text-sm text-gray-700 hover:text-red-600 hover:bg-gray-50 rounded truncate" data-i18n="fha_loans">{tI18n('fha_loans')}</a>
+                    <a href="/loan-options/first-time-loan" class="block w-full px-2 py-2 text-sm text-gray-700 hover:text-red-600 hover:bg-gray-50 rounded truncate" data-i18n="first_time_homebuyer">{tI18n('first_time_homebuyer')}</a>
+                    <a href="/loan-options/va-loan" class="block w-full px-2 py-2 text-sm text-gray-700 hover:text-red-600 hover:bg-gray-50 rounded truncate" data-i18n="va_loans">{tI18n('va_loans')}</a>
+                    <a href="/loan-options/usda-loan" class="block w-full px-2 py-2 text-sm text-gray-700 hover:text-red-600 hover:bg-gray-50 rounded truncate" data-i18n="usda_loans">{tI18n('usda_loans')}</a>
                   </div>
                 </div>
               </div>
@@ -87,7 +97,7 @@ const { lang = 'en' } = Astro.props;
             
             <!-- Calculators -->
             <div class="px-4 py-3 hover:bg-gray-50">
-              <a href="/calculators" class="text-gray-900 font-medium" data-i18n="calculators">Calculators</a>
+              <a href="/calculators" class="text-gray-900 font-medium" data-i18n="calculators">{tI18n('calculators')}</a>
             </div>
           </div>
         </div>
@@ -95,7 +105,7 @@ const { lang = 'en' } = Astro.props;
         <!-- Refinance Dropdown -->
         <div class="relative group">
           <button class="text-black hover:text-red-600 px-2 lg:px-3 xl:px-3 py-2 md:text-sm lg:text-base font-medium flex items-center whitespace-nowrap">
-            <span data-i18n="refinance">Refinance</span>
+            <span data-i18n="refinance">{tI18n('refinance')}</span>
             <svg class="ml-1 w-4 h-4 transition-transform group-hover:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
             </svg>
@@ -106,7 +116,7 @@ const { lang = 'en' } = Astro.props;
             <!-- Refinance your home with submenu -->
             <div class="relative group/submenu">
               <div class="flex items-center justify-between px-4 py-3 hover:bg-gray-50 cursor-pointer">
-                <span class="text-gray-900 font-medium" data-i18n="refinance_your_home">Refinance your home</span>
+                <span class="text-gray-900 font-medium" data-i18n="refinance_your_home">{tI18n('refinance_your_home')}</span>
                 <svg class="w-4 h-4 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
                 </svg>
@@ -117,7 +127,7 @@ const { lang = 'en' } = Astro.props;
                 <!-- Get Started -->
                 <div class="px-4 py-3 border-b border-gray-100">
                   <a href="/refinance" class="flex items-center justify-between text-gray-900 hover:text-red-600 font-medium">
-                    <span data-i18n="get_started">Get started</span>
+                    <span data-i18n="get_started">{tI18n('get_started')}</span>
                     <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
                     </svg>
@@ -126,13 +136,13 @@ const { lang = 'en' } = Astro.props;
                 
                 <!-- Popular Section -->
                 <div class="px-4 py-2">
-                  <div class="text-xs font-semibold text-gray-500 uppercase tracking-wide mb-2" data-i18n="popular">Popular</div>
+                  <div class="text-xs font-semibold text-gray-500 uppercase tracking-wide mb-2" data-i18n="popular">{tI18n('popular')}</div>
                   <div class="space-y-1">
-                    <a href="/loan-options/refinance-loan" class="block w-full px-2 py-2 text-sm text-gray-700 hover:text-red-600 hover:bg-gray-50 rounded truncate" data-i18n="refinance_options">Refinance Options</a>
-                    <a href="/loan-options/conventional-loan" class="block w-full px-2 py-2 text-sm text-gray-700 hover:text-red-600 hover:bg-gray-50 rounded truncate" data-i18n="conventional_refinance">Conventional Refinance</a>
-                    <a href="/loan-options/fha-loan" class="block w-full px-2 py-2 text-sm text-gray-700 hover:text-red-600 hover:bg-gray-50 rounded truncate" data-i18n="fha_refinance">FHA Refinance</a>
-                    <a href="/loan-options/va-loan" class="block w-full px-2 py-2 text-sm text-gray-700 hover:text-red-600 hover:bg-gray-50 rounded truncate" data-i18n="va_refinance">VA Refinance</a>
-                    <a href="/loan-options/refinance-loan" class="block w-full px-2 py-2 text-sm text-gray-700 hover:text-red-600 hover:bg-gray-50 rounded truncate" data-i18n="cash_out_options">Cash-out Options</a>
+                    <a href="/loan-options/refinance-loan" class="block w-full px-2 py-2 text-sm text-gray-700 hover:text-red-600 hover:bg-gray-50 rounded truncate" data-i18n="refinance_options">{tI18n('refinance_options')}</a>
+                    <a href="/loan-options/conventional-loan" class="block w-full px-2 py-2 text-sm text-gray-700 hover:text-red-600 hover:bg-gray-50 rounded truncate" data-i18n="conventional_refinance">{tI18n('conventional_refinance')}</a>
+                    <a href="/loan-options/fha-loan" class="block w-full px-2 py-2 text-sm text-gray-700 hover:text-red-600 hover:bg-gray-50 rounded truncate" data-i18n="fha_refinance">{tI18n('fha_refinance')}</a>
+                    <a href="/loan-options/va-loan" class="block w-full px-2 py-2 text-sm text-gray-700 hover:text-red-600 hover:bg-gray-50 rounded truncate" data-i18n="va_refinance">{tI18n('va_refinance')}</a>
+                    <a href="/loan-options/refinance-loan" class="block w-full px-2 py-2 text-sm text-gray-700 hover:text-red-600 hover:bg-gray-50 rounded truncate" data-i18n="cash_out_options">{tI18n('cash_out_options')}</a>
                   </div>
                 </div>
               </div>
@@ -140,7 +150,7 @@ const { lang = 'en' } = Astro.props;
             
             <!-- Calculators -->
             <div class="px-4 py-3 hover:bg-gray-50">
-              <a href="/calculators" class="text-gray-900 font-medium" data-i18n="calculators">Calculators</a>
+              <a href="/calculators" class="text-gray-900 font-medium" data-i18n="calculators">{tI18n('calculators')}</a>
             </div>
           </div>
         </div>
@@ -148,7 +158,7 @@ const { lang = 'en' } = Astro.props;
         <!-- Rates Dropdown -->
         <div class="relative group">
           <button class="text-black hover:text-red-600 px-2 lg:px-3 xl:px-3 py-2 md:text-sm lg:text-base font-medium flex items-center whitespace-nowrap">
-            <span data-i18n="rates">Rates</span>
+            <span data-i18n="rates">{tI18n('rates')}</span>
             <svg class="ml-1 w-4 h-4 transition-transform group-hover:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
             </svg>
@@ -159,7 +169,7 @@ const { lang = 'en' } = Astro.props;
             <!-- Current rates with submenu -->
             <div class="relative group/submenu">
               <div class="flex items-center justify-between px-4 py-3 hover:bg-gray-50 cursor-pointer">
-                <span class="text-gray-900 font-medium" data-i18n="current_rates">Current rates</span>
+                <span class="text-gray-900 font-medium" data-i18n="current_rates">{tI18n('current_rates')}</span>
                 <svg class="w-4 h-4 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
                 </svg>
@@ -170,7 +180,7 @@ const { lang = 'en' } = Astro.props;
                 <!-- Get Started -->
                 <div class="px-4 py-3 border-b border-gray-100">
                   <a href="/rates" class="flex items-center justify-between text-gray-900 hover:text-red-600 font-medium">
-                    <span data-i18n="get_started">Get started</span>
+                    <span data-i18n="get_started">{tI18n('get_started')}</span>
                     <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
                     </svg>
@@ -179,15 +189,15 @@ const { lang = 'en' } = Astro.props;
                 
                 <!-- Popular Section -->
                 <div class="px-4 py-2">
-                  <div class="text-xs font-semibold text-gray-500 uppercase tracking-wide mb-2" data-i18n="popular">Popular</div>
+                  <div class="text-xs font-semibold text-gray-500 uppercase tracking-wide mb-2" data-i18n="popular">{tI18n('popular')}</div>
                   <div class="space-y-1">
-                    <a href="/rates?state=utah" class="block w-full px-2 py-2 text-sm text-gray-700 hover:text-red-600 hover:bg-gray-50 rounded truncate" data-i18n="utah">Utah</a>
-                    <a href="/rates?state=idaho" class="block w-full px-2 py-2 text-sm text-gray-700 hover:text-red-600 hover:bg-gray-50 rounded truncate" data-i18n="idaho">Idaho</a>
-                    <a href="/rates?state=nevada" class="block w-full px-2 py-2 text-sm text-gray-700 hover:text-red-600 hover:bg-gray-50 rounded truncate" data-i18n="nevada">Nevada</a>
-                    <a href="/rates?state=california" class="block w-full px-2 py-2 text-sm text-gray-700 hover:text-red-600 hover:bg-gray-50 rounded truncate" data-i18n="california">California</a>
-                    <a href="/rates?state=texas" class="block w-full px-2 py-2 text-sm text-gray-700 hover:text-red-600 hover:bg-gray-50 rounded truncate" data-i18n="texas">Texas</a>
-                    <a href="/rates?state=florida" class="block w-full px-2 py-2 text-sm text-gray-700 hover:text-red-600 hover:bg-gray-50 rounded truncate" data-i18n="florida">Florida</a>
-                    <a href="/rates?state=colorado" class="block w-full px-2 py-2 text-sm text-gray-700 hover:text-red-600 hover:bg-gray-50 rounded truncate" data-i18n="colorado">Colorado</a>
+                    <a href="/rates?state=utah" class="block w-full px-2 py-2 text-sm text-gray-700 hover:text-red-600 hover:bg-gray-50 rounded truncate" data-i18n="utah">{tI18n('utah')}</a>
+                    <a href="/rates?state=idaho" class="block w-full px-2 py-2 text-sm text-gray-700 hover:text-red-600 hover:bg-gray-50 rounded truncate" data-i18n="idaho">{tI18n('idaho')}</a>
+                    <a href="/rates?state=nevada" class="block w-full px-2 py-2 text-sm text-gray-700 hover:text-red-600 hover:bg-gray-50 rounded truncate" data-i18n="nevada">{tI18n('nevada')}</a>
+                    <a href="/rates?state=california" class="block w-full px-2 py-2 text-sm text-gray-700 hover:text-red-600 hover:bg-gray-50 rounded truncate" data-i18n="california">{tI18n('california')}</a>
+                    <a href="/rates?state=texas" class="block w-full px-2 py-2 text-sm text-gray-700 hover:text-red-600 hover:bg-gray-50 rounded truncate" data-i18n="texas">{tI18n('texas')}</a>
+                    <a href="/rates?state=florida" class="block w-full px-2 py-2 text-sm text-gray-700 hover:text-red-600 hover:bg-gray-50 rounded truncate" data-i18n="florida">{tI18n('florida')}</a>
+                    <a href="/rates?state=colorado" class="block w-full px-2 py-2 text-sm text-gray-700 hover:text-red-600 hover:bg-gray-50 rounded truncate" data-i18n="colorado">{tI18n('colorado')}</a>
                   </div>
                 </div>
               </div>
@@ -197,12 +207,12 @@ const { lang = 'en' } = Astro.props;
           </div>
         </div>
 
-        <a href="/realtors" class="text-black hover:text-red-600 px-2 lg:px-3 xl:px-3 py-2 md:text-sm lg:text-base font-medium whitespace-nowrap" data-i18n="realtors">For Realtors</a>
+        <a href="/realtors" class="text-black hover:text-red-600 px-2 lg:px-3 xl:px-3 py-2 md:text-sm lg:text-base font-medium whitespace-nowrap" data-i18n="realtors">{tI18n('realtors')}</a>
 
         <!-- Loan Options Dropdown -->
         <div class="relative group">
           <button class="text-black hover:text-red-600 px-2 lg:px-3 xl:px-3 py-2 md:text-sm lg:text-base font-medium flex items-center whitespace-nowrap">
-            <span data-i18n="loan_options">Loan Options</span>
+            <span data-i18n="loan_options">{tI18n('loan_options')}</span>
             <svg class="ml-1 w-4 h-4 transition-transform group-hover:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
             </svg>
@@ -213,7 +223,7 @@ const { lang = 'en' } = Astro.props;
             <!-- Loan programs with submenu -->
             <div class="relative group/submenu">
               <div class="flex items-center justify-between px-4 py-3 hover:bg-gray-50 cursor-pointer">
-                <span class="text-gray-900 font-medium" data-i18n="loan_programs">Loan programs</span>
+                <span class="text-gray-900 font-medium" data-i18n="loan_programs">{tI18n('loan_programs')}</span>
                 <svg class="w-4 h-4 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
                 </svg>
@@ -224,7 +234,7 @@ const { lang = 'en' } = Astro.props;
                 <!-- Get Started -->
                 <div class="px-4 py-3 border-b border-gray-100">
                   <a href="/loan-options" class="flex items-center justify-between text-gray-900 hover:text-red-600 font-medium">
-                    <span data-i18n="get_started">Get started</span>
+                    <span data-i18n="get_started">{tI18n('get_started')}</span>
                     <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
                     </svg>
@@ -233,12 +243,12 @@ const { lang = 'en' } = Astro.props;
                 
                 <!-- Popular Section -->
                 <div class="px-4 py-2">
-                  <div class="text-xs font-semibold text-gray-500 uppercase tracking-wide mb-2" data-i18n="popular">Popular</div>
+                  <div class="text-xs font-semibold text-gray-500 uppercase tracking-wide mb-2" data-i18n="popular">{tI18n('popular')}</div>
                   <div class="space-y-1">
-                    <a href="/loan-options/conventional-loan" class="block w-full px-2 py-2 text-sm text-gray-700 hover:text-red-600 hover:bg-gray-50 rounded truncate" data-i18n="conventional_loans">Conventional Loans</a>
-                    <a href="/loan-options/jumbo-loan" class="block w-full px-2 py-2 text-sm text-gray-700 hover:text-red-600 hover:bg-gray-50 rounded truncate" data-i18n="jumbo_loans">Jumbo Loans</a>
-                    <a href="/loan-options/investment-loan" class="block w-full px-2 py-2 text-sm text-gray-700 hover:text-red-600 hover:bg-gray-50 rounded truncate" data-i18n="investment_loans">Investment Loans</a>
-                    <a href="/loan-options/construction-loan" class="block w-full px-2 py-2 text-sm text-gray-700 hover:text-red-600 hover:bg-gray-50 rounded truncate" data-i18n="construction_loans">Construction Loans</a>
+                    <a href="/loan-options/conventional-loan" class="block w-full px-2 py-2 text-sm text-gray-700 hover:text-red-600 hover:bg-gray-50 rounded truncate" data-i18n="conventional_loans">{tI18n('conventional_loans')}</a>
+                    <a href="/loan-options/jumbo-loan" class="block w-full px-2 py-2 text-sm text-gray-700 hover:text-red-600 hover:bg-gray-50 rounded truncate" data-i18n="jumbo_loans">{tI18n('jumbo_loans')}</a>
+                    <a href="/loan-options/investment-loan" class="block w-full px-2 py-2 text-sm text-gray-700 hover:text-red-600 hover:bg-gray-50 rounded truncate" data-i18n="investment_loans">{tI18n('investment_loans')}</a>
+                    <a href="/loan-options/construction-loan" class="block w-full px-2 py-2 text-sm text-gray-700 hover:text-red-600 hover:bg-gray-50 rounded truncate" data-i18n="construction_loans">{tI18n('construction_loans')}</a>
                   </div>
                 </div>
               </div>
@@ -246,7 +256,7 @@ const { lang = 'en' } = Astro.props;
           </div>
         </div>
 
-        <a href="/blog/" class="text-black hover:text-red-600 px-2 lg:px-3 xl:px-3 py-2 md:text-sm lg:text-base font-medium whitespace-nowrap" data-i18n="blog">Blog</a>
+        <a href="/blog/" class="text-black hover:text-red-600 px-2 lg:px-3 xl:px-3 py-2 md:text-sm lg:text-base font-medium whitespace-nowrap" data-i18n="blog">{tI18n('blog')}</a>
       </nav>
       </div>
       
@@ -269,8 +279,8 @@ const { lang = 'en' } = Astro.props;
           </button>
           <!-- Dropdown (centered under button) -->
           <div class="absolute left-1/2 -translate-x-1/2 transform top-full mt-1 w-32 bg-white rounded-lg shadow-lg border border-gray-100 opacity-0 invisible group-hover:opacity-100 group-hover:visible focus-within:opacity-100 focus-within:visible transition-all duration-200 z-50">
-            <a href="/?lang=en" class="block px-4 py-2 text-sm text-gray-700 hover:text-red-600 hover:bg-gray-50 rounded-t" data-i18n="english">English</a>
-            <a href="/?lang=es" class="block px-4 py-2 text-sm text-gray-700 hover:text-red-600 hover:bg-gray-50 rounded-b" data-i18n="spanish">Español</a>
+            <a href="/?lang=en" class="block px-4 py-2 text-sm text-gray-700 hover:text-red-600 hover:bg-gray-50 rounded-t" data-i18n="english">{tI18n('english')}</a>
+            <a href="/?lang=es" class="block px-4 py-2 text-sm text-gray-700 hover:text-red-600 hover:bg-gray-50 rounded-b" data-i18n="spanish">{tI18n('spanish')}</a>
           </div>
         </div>
         <a href="tel:+13853080273" class="hidden md:inline-flex items-center gap-2 text-black hover:text-red-600">
@@ -279,8 +289,8 @@ const { lang = 'en' } = Astro.props;
            </svg>
            (385) 308-0273
          </a>
-        <a href="https://pedrolira.my1003app.com/318973/register" target="_blank" rel="noopener noreferrer" class="hidden md:inline-flex items-center px-4 py-2 rounded-full bg-black text-white hover:bg-red-600 transition-colors" data-i18n="apply">Apply</a>
-        <a href="/booking" class="hidden md:inline-flex items-center px-4 py-2 rounded-[48px] bg-black text-white hover:bg-red-600 transition-colors" data-i18n="book">Book</a>
+        <a href="https://pedrolira.my1003app.com/318973/register" target="_blank" rel="noopener noreferrer" class="hidden md:inline-flex items-center px-4 py-2 rounded-full bg-black text-white hover:bg-red-600 transition-colors" data-i18n="apply">{tI18n('apply')}</a>
+        <a href="/booking" class="hidden md:inline-flex items-center px-4 py-2 rounded-[48px] bg-black text-white hover:bg-red-600 transition-colors" data-i18n="book">{tI18n('book')}</a>
         <!-- Mobile mini actions (right) -->
         <div class="flex items-center gap-1 sm:gap-2 md:hidden">
           <a href="tel:+13853080273" class="inline-flex items-center justify-center w-8 h-8 sm:w-9 sm:h-9 rounded-full border border-gray-200 text-black hover:text-red-600 hover:border-red-300" aria-label="Call" data-i18n-aria="call">
@@ -289,27 +299,27 @@ const { lang = 'en' } = Astro.props;
             </svg>
           </a>
         <a href="https://pedrolira.my1003app.com/318973/register" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center rounded-full bg-black text-white hover:bg-red-600 text-[11px] sm:text-xs px-2.5 sm:px-3 py-1 whitespace-nowrap">
-          <span data-i18n="apply">Apply</span>
+          <span data-i18n="apply">{tI18n('apply')}</span>
           <span class="sr-only">now</span>
         </a>
-        <a href="/booking" class="inline-flex items-center justify-center rounded-full bg-black text-white hover:bg-red-600 text-[11px] sm:text-xs px-2.5 sm:px-3 py-1 whitespace-nowrap" data-i18n="book">Book</a>
+        <a href="/booking" class="inline-flex items-center justify-center rounded-full bg-black text-white hover:bg-red-600 text-[11px] sm:text-xs px-2.5 sm:px-3 py-1 whitespace-nowrap" data-i18n="book">{tI18n('book')}</a>
         </div>
       </div>
       <!-- Mobile menu panel -->
       <div id="mobile-menu" class="mobile-menu md:hidden fixed top-20 md:top-24 left-0 right-0 bg-white border-t border-gray-100 shadow-lg z-40 max-h-[70vh] overflow-y-auto" data-open="false">
         <div class="px-4 py-4 space-y-2">
-          <a href="/buy" class="block px-3 py-2 rounded-lg text-gray-900 hover:bg-gray-50 hover:text-red-600" data-i18n="buy">Buy</a>
-          <a href="/refinance" class="block px-3 py-2 rounded-lg text-gray-900 hover:bg-gray-50 hover:text-red-600" data-i18n="refinance">Refinance</a>
-          <a href="/rates" class="block px-3 py-2 rounded-lg text-gray-900 hover:bg-gray-50 hover:text-red-600" data-i18n="rates">Rates</a>
-          <a href="/realtors" class="block px-3 py-2 rounded-lg text-gray-900 hover:bg-gray-50 hover:text-red-600" data-i18n="realtors">For Realtors</a>
-          <a href="/loan-options" class="block px-3 py-2 rounded-lg text-gray-900 hover:bg-gray-50 hover:text-red-600" data-i18n="loan_options">Loan Options</a>
-          <a href="/calculators" class="block px-3 py-2 rounded-lg text-gray-900 hover:bg-gray-50 hover:text-red-600" data-i18n="calculators">Calculators</a>
-          <a href="/blog/" class="block px-3 py-2 rounded-lg text-gray-900 hover:bg-gray-50 hover:text-red-600" data-i18n="blog">Blog</a>
+          <a href="/buy" class="block px-3 py-2 rounded-lg text-gray-900 hover:bg-gray-50 hover:text-red-600" data-i18n="buy">{tI18n('buy')}</a>
+          <a href="/refinance" class="block px-3 py-2 rounded-lg text-gray-900 hover:bg-gray-50 hover:text-red-600" data-i18n="refinance">{tI18n('refinance')}</a>
+          <a href="/rates" class="block px-3 py-2 rounded-lg text-gray-900 hover:bg-gray-50 hover:text-red-600" data-i18n="rates">{tI18n('rates')}</a>
+          <a href="/realtors" class="block px-3 py-2 rounded-lg text-gray-900 hover:bg-gray-50 hover:text-red-600" data-i18n="realtors">{tI18n('realtors')}</a>
+          <a href="/loan-options" class="block px-3 py-2 rounded-lg text-gray-900 hover:bg-gray-50 hover:text-red-600" data-i18n="loan_options">{tI18n('loan_options')}</a>
+          <a href="/calculators" class="block px-3 py-2 rounded-lg text-gray-900 hover:bg-gray-50 hover:text-red-600" data-i18n="calculators">{tI18n('calculators')}</a>
+          <a href="/blog/" class="block px-3 py-2 rounded-lg text-gray-900 hover:bg-gray-50 hover:text-red-600" data-i18n="blog">{tI18n('blog')}</a>
           <div class="pt-2 border-t border-gray-100">
-            <div class="px-3 text-xs uppercase text-gray-500 mb-1" data-i18n="language">Language</div>
+            <div class="px-3 text-xs uppercase text-gray-500 mb-1" data-i18n="language">{tI18n('language')}</div>
             <div class="grid grid-cols-2 gap-2 px-3">
-              <a href="/?lang=en" class="block px-3 py-2 rounded-lg text-gray-900 hover:bg-gray-50 hover:text-red-600" data-i18n="english">English</a>
-              <a href="/?lang=es" class="block px-3 py-2 rounded-lg text-gray-900 hover:bg-gray-50 hover:text-red-600" data-i18n="spanish">Español</a>
+              <a href="/?lang=en" class="block px-3 py-2 rounded-lg text-gray-900 hover:bg-gray-50 hover:text-red-600" data-i18n="english">{tI18n('english')}</a>
+              <a href="/?lang=es" class="block px-3 py-2 rounded-lg text-gray-900 hover:bg-gray-50 hover:text-red-600" data-i18n="spanish">{tI18n('spanish')}</a>
             </div>
           </div>
           <div class="pt-2 border-t border-gray-100">
@@ -319,8 +329,8 @@ const { lang = 'en' } = Astro.props;
               </svg>
               (385) 308-0273
             </a>
-            <a href="https://pedrolira.my1003app.com/318973/register" target="_blank" rel="noopener noreferrer" class="mt-2 w-full inline-flex items-center justify-center px-4 py-2 rounded-full bg-black text-white hover:bg-red-600 transition-colors" data-i18n="apply">Apply</a>
-            <a href="/booking" class="mt-2 w-full inline-flex items-center justify-center px-4 py-2 rounded-[48px] bg-black text-white hover:bg-red-600 transition-colors" data-i18n="book">Book</a>
+            <a href="https://pedrolira.my1003app.com/318973/register" target="_blank" rel="noopener noreferrer" class="mt-2 w-full inline-flex items-center justify-center px-4 py-2 rounded-full bg-black text-white hover:bg-red-600 transition-colors" data-i18n="apply">{tI18n('apply')}</a>
+            <a href="/booking" class="mt-2 w-full inline-flex items-center justify-center px-4 py-2 rounded-[48px] bg-black text-white hover:bg-red-600 transition-colors" data-i18n="book">{tI18n('book')}</a>
           </div>
         </div>
       </div>

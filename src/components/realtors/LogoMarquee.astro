@@ -1,5 +1,6 @@
 ---
 import enPage from '../../translations/realtors/en.json';
+import i18nEsRealtors from '../../translations/realtors/es.json';
 
 export interface LogoItem {
   src: string;
@@ -19,7 +20,8 @@ const defaultLogos: LogoItem[] = Array.from({ length: 10 }, (_, i) => ({
 }));
 
 const { logos = defaultLogos, secondRowLogos } = Astro.props;
-const dict = enPage as any;
+// Diccionario del idioma de la página (antes siempre inglés).
+const dict = (Astro.url.searchParams.get('lang') === 'es' ? i18nEsRealtors : enPage) as any;
 const heading: string = dict?.marquee?.heading ?? 'Trusted by Realtors at top brokerages';
 const ariaLabel: string = dict?.marquee?.ariaLabel ?? 'Partner brokerages';
 

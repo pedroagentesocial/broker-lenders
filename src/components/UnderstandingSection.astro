@@ -1,14 +1,24 @@
 ---
+import i18nEn from '../translations/understanding-section/en.json';
+import i18nEs from '../translations/understanding-section/es.json';
 import en from '../translations/understanding-section/en.json';
 import es from '../translations/understanding-section/es.json';
 const enB64 = Buffer.from(JSON.stringify(en)).toString('base64');
 const esB64 = Buffer.from(JSON.stringify(es)).toString('base64');
+// Texto de cada `data-i18n` en el idioma de la página desde el servidor (antes iba
+// fijo en inglés y lo traducía el navegador; el script de abajo sigue igual).
+const i18nLang = Astro.url.searchParams.get('lang') === 'es' ? 'es' : 'en';
+const tI18n = (clave: string): string => {
+  const b = (o: any) => clave.split('.').reduce((x: any, k) => (x && k in x ? x[k] : undefined), o);
+  const v = b(i18nLang === 'es' ? i18nEs : i18nEn);
+  return typeof v === 'string' ? v : String(b(i18nEn) ?? '');
+};
 ---
 
 <section class="py-16 bg-white">
   <div class="w-full mx-auto px-4 sm:px-6 lg:px-8">
     <div class="text-center mb-12">
-      <h2 class="text-3xl font-bold text-gray-900 mb-4" data-i18n="understanding_title">Understanding leads to smarter choices</h2>
+      <h2 class="text-3xl font-bold text-gray-900 mb-4" data-i18n="understanding_title">{tI18n('understanding_title')}</h2>
     </div>
     
     <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 items-start">
@@ -22,8 +32,8 @@ const esB64 = Buffer.from(JSON.stringify(es)).toString('base64');
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"></path>
               </svg>
             </div>
-            <h3 class="font-semibold text-gray-900 mb-2" data-i18n="rate_updates_title">Rate updates</h3>
-            <p class="text-sm text-gray-600" data-i18n="rate_updates_description">Stay informed about current mortgage rates</p>
+            <h3 class="font-semibold text-gray-900 mb-2" data-i18n="rate_updates_title">{tI18n('rate_updates_title')}</h3>
+            <p class="text-sm text-gray-600" data-i18n="rate_updates_description">{tI18n('rate_updates_description')}</p>
           </div>
           <div class="flex justify-end">
             <div class="w-8 h-8 rounded-full bg-white flex items-center justify-center">
@@ -42,8 +52,8 @@ const esB64 = Buffer.from(JSON.stringify(es)).toString('base64');
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"></path>
               </svg>
             </div>
-            <h3 class="font-semibold text-gray-900 mb-2" data-i18n="first_time_buyers_title">First-time buyers</h3>
-            <p class="text-sm text-gray-600" data-i18n="first_time_buyers_description">Special programs and tips for first-time homebuyers</p>
+            <h3 class="font-semibold text-gray-900 mb-2" data-i18n="first_time_buyers_title">{tI18n('first_time_buyers_title')}</h3>
+            <p class="text-sm text-gray-600" data-i18n="first_time_buyers_description">{tI18n('first_time_buyers_description')}</p>
           </div>
           <div class="flex justify-end">
             <div class="w-8 h-8 rounded-full bg-white flex items-center justify-center">
@@ -59,8 +69,8 @@ const esB64 = Buffer.from(JSON.stringify(es)).toString('base64');
       <a href="https://pedrolira.my1003app.com/318973/register" target="_blank" class="bg-black hover:bg-gray-800 text-white p-8 rounded-2xl h-[408px] flex flex-col justify-between transition-colors block">
         <div>
           <!-- Updated title and subtitle -->
-          <h3 class="text-2xl font-bold mb-4" data-i18n="apply_refinance_title">Apply for refinance or purchase</h3>
-          <p class="text-gray-200 mb-6" data-i18n="apply_refinance_description">Start your application and explore competitive options for refinancing or buying.</p>
+          <h3 class="text-2xl font-bold mb-4" data-i18n="apply_refinance_title">{tI18n('apply_refinance_title')}</h3>
+          <p class="text-gray-200 mb-6" data-i18n="apply_refinance_description">{tI18n('apply_refinance_description')}</p>
         </div>
         <div class="flex justify-end">
           <div class="w-12 h-12 bg-white rounded-full flex items-center justify-center">
@@ -81,8 +91,8 @@ const esB64 = Buffer.from(JSON.stringify(es)).toString('base64');
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"></path>
               </svg>
             </div>
-            <h3 class="font-semibold text-gray-900 mb-2" data-i18n="refinancing_title">Refinancing</h3>
-            <p class="text-sm text-gray-600" data-i18n="refinancing_description">Learn when and how to refinance your mortgage</p>
+            <h3 class="font-semibold text-gray-900 mb-2" data-i18n="refinancing_title">{tI18n('refinancing_title')}</h3>
+            <p class="text-sm text-gray-600" data-i18n="refinancing_description">{tI18n('refinancing_description')}</p>
           </div>
           <div class="flex justify-end">
             <div class="w-8 h-8 rounded-full bg-white flex items-center justify-center">
@@ -102,8 +112,8 @@ const esB64 = Buffer.from(JSON.stringify(es)).toString('base64');
               </svg>
             </div>
             <!-- Updated title and subtitle -->
-            <h3 class="font-semibold text-gray-900 mb-2" data-i18n="investor_financing_title">Investor financing</h3>
-            <p class="text-sm text-gray-600" data-i18n="investor_financing_description">Explore flexible financing solutions for rental and investment properties</p>
+            <h3 class="font-semibold text-gray-900 mb-2" data-i18n="investor_financing_title">{tI18n('investor_financing_title')}</h3>
+            <p class="text-sm text-gray-600" data-i18n="investor_financing_description">{tI18n('investor_financing_description')}</p>
           </div>
           <div class="flex justify-end">
             <div class="w-8 h-8 rounded-full bg-white flex items-center justify-center">
