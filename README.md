@@ -160,6 +160,7 @@ no aparece en el header a propósito.
 | `credit-report-errors-before-a-mortgage` | 2026-12-22 |
 | `lender-credits-and-no-closing-cost-loans` | 2026-12-22 |
 | `rental-income-to-qualify` | 2026-12-22 |
+| `construction-to-permanent-loans` | 2026-12-22 |
 
 Todas las fechas usan `T13:00:00Z` (7am hora de Utah). Para mover un artículo basta con
 cambiar `publishDate` en el archivo `en/` — no hace falta redeploy si ya está en producción.
