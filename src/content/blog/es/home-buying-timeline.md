@@ -118,6 +118,6 @@ Está pasando mucho. Aquí está todo en una página, para que sepas qué es nor
 
 ## Dos cosas que hacer antes de estar bajo contrato
 
-Ten [tu preaprobación hecha y tus documentos juntos](/blog/prequalification-vs-preapproval?lang=es), y conoce tu número real de efectivo para cerrar para que la transferencia no te sorprenda — eso está en [el desglose de costos de cierre](/blog/closing-costs-explained?lang=es).
+Ten [tu preaprobación hecha y tus documentos juntos](/blog/prequalification-vs-preapproval/?lang=es), y conoce tu número real de efectivo para cerrar para que la transferencia no te sorprenda — eso está en [el desglose de costos de cierre](/blog/closing-costs-explained/?lang=es).
 
 Haz esas dos cosas y un cierre de 30 días deja de ser ambicioso. Se vuelve lo normal.

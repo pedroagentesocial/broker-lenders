@@ -111,4 +111,4 @@ A 2–4 unit home is more work than a single-family house: tenants, repairs and 
 
 ## Before you decide
 
-Your [debt-to-income ratio](/blog/how-much-house-can-i-afford) still decides most of it, and the [loan type comparison](/blog/loan-types-compared) shows which programs fit. If you're thinking about a second home or your first rental, [tell me the plan](/contactus) and we'll work out how much you'd need to bring.
+Your [debt-to-income ratio](/blog/how-much-house-can-i-afford/) still decides most of it, and the [loan type comparison](/blog/loan-types-compared/) shows which programs fit. If you're thinking about a second home or your first rental, [tell me the plan](/contactus) and we'll work out how much you'd need to bring.

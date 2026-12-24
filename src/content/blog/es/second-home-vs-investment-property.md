@@ -111,4 +111,4 @@ Una casa de 2 a 4 unidades da más trabajo que una casa sola: inquilinos, repara
 
 ## Antes de decidir
 
-Tu [relación deuda-ingreso](/blog/how-much-house-can-i-afford?lang=es) sigue decidiendo casi todo, y la [comparación de tipos de préstamo](/blog/loan-types-compared?lang=es) muestra qué programas te quedan. Si estás pensando en una segunda casa o en tu primera renta, [cuéntame el plan](/contactus?lang=es) y vemos cuánto necesitarías llevar.
+Tu [relación deuda-ingreso](/blog/how-much-house-can-i-afford/?lang=es) sigue decidiendo casi todo, y la [comparación de tipos de préstamo](/blog/loan-types-compared/?lang=es) muestra qué programas te quedan. Si estás pensando en una segunda casa o en tu primera renta, [cuéntame el plan](/contactus?lang=es) y vemos cuánto necesitarías llevar.

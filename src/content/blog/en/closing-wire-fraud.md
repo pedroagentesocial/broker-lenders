@@ -116,4 +116,4 @@ Those are only the cases people reported. In one 2025 case described in the FBI 
 
 ## Before your closing
 
-Your closing timeline, including when the wire happens, is in [From accepted offer to keys](/blog/home-buying-timeline). Know your real cash-to-close amount ahead of time by reviewing the [closing costs](/blog/closing-costs-explained), so a different number in an email catches your attention. And if anything about your wire seems off, [call me](/contactus) before you send it.
+Your closing timeline, including when the wire happens, is in [From accepted offer to keys](/blog/home-buying-timeline/). Know your real cash-to-close amount ahead of time by reviewing the [closing costs](/blog/closing-costs-explained/), so a different number in an email catches your attention. And if anything about your wire seems off, [call me](/contactus) before you send it.

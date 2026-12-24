@@ -110,4 +110,4 @@ Seasoning matters too. For a conventional cash-out, Fannie Mae requires the mort
 
 ## Run your own numbers
 
-Before choosing, compare three numbers: your current rate, today's refinance rate, and the HELOC rate you're actually being offered. If you're considering refinancing anyway, the break-even math is in [When refinancing is worth it](/blog/refinance-break-even), and you can model the new payment in the [refinance calculator](/calculators/refinance-calculator). If you want me to run both options on your real balance, [send me a message](/contactus).
+Before choosing, compare three numbers: your current rate, today's refinance rate, and the HELOC rate you're actually being offered. If you're considering refinancing anyway, the break-even math is in [When refinancing is worth it](/blog/refinance-break-even/), and you can model the new payment in the [refinance calculator](/calculators/refinance-calculator). If you want me to run both options on your real balance, [send me a message](/contactus).

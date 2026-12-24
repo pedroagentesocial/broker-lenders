@@ -111,4 +111,4 @@ Puedes hacer lo mismo por tu cuenta. Agregar un pago extra al año, unos $184 al
 
 ## Haz tus propias cuentas
 
-Prueba los dos plazos en la [calculadora hipotecaria](/calculators/mortgage-calculator?lang=es), y mira las tasas de hoy en la [página de tasas](/rates?lang=es). Si ya tienes un préstamo y piensas pasarte a un plazo más corto, lee primero [Cuándo sí conviene refinanciar](/blog/refinance-break-even?lang=es), porque los pagos extra te dan buena parte del mismo beneficio sin costos de cierre. Si quieres ver qué le queda a tu presupuesto, [mándame un mensaje](/contactus?lang=es).
+Prueba los dos plazos en la [calculadora hipotecaria](/calculators/mortgage-calculator?lang=es), y mira las tasas de hoy en la [página de tasas](/rates?lang=es). Si ya tienes un préstamo y piensas pasarte a un plazo más corto, lee primero [Cuándo sí conviene refinanciar](/blog/refinance-break-even/?lang=es), porque los pagos extra te dan buena parte del mismo beneficio sin costos de cierre. Si quieres ver qué le queda a tu presupuesto, [mándame un mensaje](/contactus?lang=es).

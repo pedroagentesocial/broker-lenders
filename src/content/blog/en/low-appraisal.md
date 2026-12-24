@@ -122,4 +122,4 @@ Even if you waived the appraisal contingency, two programs protect you by rule:
 
 ## Where to go from here
 
-The appraisal is one step in a longer timeline — see the whole sequence in [From accepted offer to keys](/blog/home-buying-timeline). And if you're facing a low value right now, send me the report; I'll tell you honestly whether it's worth challenging.
+The appraisal is one step in a longer timeline — see the whole sequence in [From accepted offer to keys](/blog/home-buying-timeline/). And if you're facing a low value right now, send me the report; I'll tell you honestly whether it's worth challenging.

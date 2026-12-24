@@ -136,4 +136,4 @@ La aprobación convencional no se traslada. Cada programa del gobierno tiene su 
 
 ## Siguientes pasos
 
-Para ver cómo se suman cuotas, impuestos y seguro, lee [Qué trae por dentro tu pago hipotecario](/blog/inside-your-monthly-payment?lang=es), y haz tus propias cuentas en la [calculadora hipotecaria](/calculators/mortgage-calculator?lang=es). Si ya tienes un condominio en mente, [mándame la dirección](/contactus?lang=es) y revisamos el edificio antes de que te encariñes con él.
+Para ver cómo se suman cuotas, impuestos y seguro, lee [Qué trae por dentro tu pago hipotecario](/blog/inside-your-monthly-payment/?lang=es), y haz tus propias cuentas en la [calculadora hipotecaria](/calculators/mortgage-calculator?lang=es). Si ya tienes un condominio en mente, [mándame la dirección](/contactus?lang=es) y revisamos el edificio antes de que te encariñes con él.

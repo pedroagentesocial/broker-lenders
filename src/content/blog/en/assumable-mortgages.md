@@ -133,7 +133,7 @@ The other cost is time. The process runs through the **seller's servicer**, not 
     <div class="bl-step-num">3</div>
     <div class="bl-step-body">
       <p class="bl-step-title">Compare it with a normal loan</p>
-      <p class="bl-step-text">Put the assumption, any second loan and all costs next to a new loan. Sometimes a seller credit or a <a href="/blog/rate-locks-and-buydowns">rate buydown</a> gets you close, with far less hassle.</p>
+      <p class="bl-step-text">Put the assumption, any second loan and all costs next to a new loan. Sometimes a seller credit or a <a href="/blog/rate-locks-and-buydowns/">rate buydown</a> gets you close, with far less hassle.</p>
     </div>
   </div>
 </div>

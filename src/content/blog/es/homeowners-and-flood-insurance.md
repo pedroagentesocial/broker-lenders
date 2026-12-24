@@ -99,7 +99,7 @@ El tiempo importa. Una póliza del NFIP normalmente tiene un **periodo de espera
 
 ## Tu prima es parte de tu pago
 
-Si tu préstamo tiene cuenta de plica (escrow), la prima se paga desde ahí y va incluida en tu pago mensual. Cuando la prima sube al renovar, tu pago de hipoteca también sube. Es una de las razones principales por las que los pagos suben después del primer año. Puedes ver cómo funciona en [Qué trae por dentro tu pago hipotecario](/blog/inside-your-monthly-payment?lang=es).
+Si tu préstamo tiene cuenta de plica (escrow), la prima se paga desde ahí y va incluida en tu pago mensual. Cuando la prima sube al renovar, tu pago de hipoteca también sube. Es una de las razones principales por las que los pagos suben después del primer año. Puedes ver cómo funciona en [Qué trae por dentro tu pago hipotecario](/blog/inside-your-monthly-payment/?lang=es).
 
 ## Seguro impuesto: la póliza que no escogiste
 
@@ -140,7 +140,7 @@ No ignores ninguna carta sobre seguro de tu administrador. Manda tu página de d
   <div class="bl-check"><span class="bl-check-icon">✓</span><span><b>Revisa la zona de inundación</b> Antes de ofertar, no después.</span></div>
   <div class="bl-check"><span class="bl-check-icon">✓</span><span><b>Pide dos o tres cotizaciones</b> Durante el periodo de inspección. Compara los deducibles, no solo la prima.</span></div>
   <div class="bl-check"><span class="bl-check-icon">✓</span><span><b>Pregunta por vientos y terremotos</b> Averigua qué está excluido y cuánto costaría una póliza aparte.</span></div>
-  <div class="bl-check"><span class="bl-check-icon">✓</span><span><b>¿Vas a comprar un condominio?</b> La póliza maestra del edificio y tu propia póliza HO-6 funcionan juntas. Mira <a href="/blog/buying-a-condo?lang=es">comprar un condominio</a>.</span></div>
+  <div class="bl-check"><span class="bl-check-icon">✓</span><span><b>¿Vas a comprar un condominio?</b> La póliza maestra del edificio y tu propia póliza HO-6 funcionan juntas. Mira <a href="/blog/buying-a-condo/?lang=es">comprar un condominio</a>.</span></div>
 </div>
 
-El seguro también es parte de tu efectivo para cerrar, porque el primer año normalmente se paga en el cierre. Mira cómo encaja con todo lo demás en [Costos de cierre, línea por línea](/blog/closing-costs-explained?lang=es). Si quieres ayuda para comparar cotizaciones de seguro junto con los números de tu préstamo, [mándame un mensaje](/contactus?lang=es).
+El seguro también es parte de tu efectivo para cerrar, porque el primer año normalmente se paga en el cierre. Mira cómo encaja con todo lo demás en [Costos de cierre, línea por línea](/blog/closing-costs-explained/?lang=es). Si quieres ayuda para comparar cotizaciones de seguro junto con los números de tu préstamo, [mándame un mensaje](/contactus?lang=es).

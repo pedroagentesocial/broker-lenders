@@ -87,4 +87,4 @@ La misma persona, la misma deuda, el mismo ingreso. El programa cambia la respue
 
 ## Siguientes pasos
 
-Las reglas generales de deuda-ingreso están en [¿Cuánta casa puedes pagar realmente?](/blog/how-much-house-can-i-afford?lang=es), y las diferencias entre programas más allá de los préstamos estudiantiles están en [Convencional, FHA, VA, USDA o jumbo](/blog/loan-types-compared?lang=es). Si tienes préstamos estudiantiles y quieres saber qué programa te da más espacio, mándame el estado de cuenta de tu administrador — me toma unos diez minutos correr los cuatro.
+Las reglas generales de deuda-ingreso están en [¿Cuánta casa puedes pagar realmente?](/blog/how-much-house-can-i-afford/?lang=es), y las diferencias entre programas más allá de los préstamos estudiantiles están en [Convencional, FHA, VA, USDA o jumbo](/blog/loan-types-compared/?lang=es). Si tienes préstamos estudiantiles y quieres saber qué programa te da más espacio, mándame el estado de cuenta de tu administrador — me toma unos diez minutos correr los cuatro.

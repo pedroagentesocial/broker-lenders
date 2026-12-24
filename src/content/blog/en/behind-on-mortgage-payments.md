@@ -118,4 +118,4 @@ After forbearance, the missed amount has to be paid back. Depending on your serv
 
 ## If you've already been through it
 
-If you lost a home or did a short sale, there's a path back. The waiting periods before you can buy again are in [Buying a home after bankruptcy or foreclosure](/blog/buying-after-bankruptcy-or-foreclosure). And if your payment went up because of escrow, the reason may be in [What's actually inside your mortgage payment](/blog/inside-your-monthly-payment). If you want to talk through your situation, [send me a message](/contactus).
+If you lost a home or did a short sale, there's a path back. The waiting periods before you can buy again are in [Buying a home after bankruptcy or foreclosure](/blog/buying-after-bankruptcy-or-foreclosure/). And if your payment went up because of escrow, the reason may be in [What's actually inside your mortgage payment](/blog/inside-your-monthly-payment/). If you want to talk through your situation, [send me a message](/contactus).

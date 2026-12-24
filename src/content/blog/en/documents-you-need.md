@@ -126,4 +126,4 @@ Income is generally averaged over 24 months. If year two is lower than year one,
 
 Make one folder. Scan everything as PDFs — all pages, no phone photos of a screen. Name the files plainly. It takes an evening, and it turns a three-week pre-approval into a two-day one.
 
-Then start the [application](https://pedrolira.my1003app.com/318973/register), or read [what a real pre-approval actually verifies](/blog/prequalification-vs-preapproval) so you know what's coming.
+Then start the [application](https://pedrolira.my1003app.com/318973/register), or read [what a real pre-approval actually verifies](/blog/prequalification-vs-preapproval/) so you know what's coming.

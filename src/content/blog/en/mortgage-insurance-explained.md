@@ -137,4 +137,4 @@ VA loans have no monthly mortgage insurance at all. Instead there's a one-time f
 
 If you'll be in the house five years, FHA's permanent MIP costs you five years of it and you refinance or sell before it matters much. If you'll be there twenty, the same MIP is a five-figure difference, and getting to conventional — now or later — is worth real effort.
 
-Compare the programs on our [loan options](/loan-options) page, see [how mortgage insurance duration changes the whole FHA-versus-conventional decision](/blog/loan-types-compared), and if you already own and you're still paying PMI — send me your statement. It takes me ten minutes to tell you whether you can drop it.
+Compare the programs on our [loan options](/loan-options) page, see [how mortgage insurance duration changes the whole FHA-versus-conventional decision](/blog/loan-types-compared/), and if you already own and you're still paying PMI — send me your statement. It takes me ten minutes to tell you whether you can drop it.

@@ -100,4 +100,4 @@ Los límites de FHA funcionan como los conformes, pero más bajos. En 2026 el pi
   <div class="bl-check is-warn"><span class="bl-check-icon">!</span><span><b>Los límites cambian cada año</b> Estos son los números de 2026. Vuelve a revisarlos si compras el próximo año.</span></div>
 </div>
 
-Todos los programas lado a lado están en [Convencional, FHA, VA, USDA o jumbo](/blog/loan-types-compared?lang=es), y las reglas para veteranos en <a href="/blog/va-loans-explained?lang=es">Préstamos VA explicados</a>. Si estás cerca del límite, [mándame los números](/contactus?lang=es) y cotizo las dos opciones.
+Todos los programas lado a lado están en [Convencional, FHA, VA, USDA o jumbo](/blog/loan-types-compared/?lang=es), y las reglas para veteranos en <a href="/blog/va-loans-explained/?lang=es">Préstamos VA explicados</a>. Si estás cerca del límite, [mándame los números](/contactus?lang=es) y cotizo las dos opciones.

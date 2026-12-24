@@ -110,4 +110,4 @@ El tiempo también cuenta. Para un cash-out convencional, Fannie Mae exige que l
 
 ## Haz tus propias cuentas
 
-Antes de escoger, compara tres números: tu tasa actual, la tasa de refinanciamiento de hoy y la tasa de HELOC que de verdad te están ofreciendo. Si de todas formas estás pensando en refinanciar, la cuenta del punto de equilibrio está en [Cuándo sí conviene refinanciar](/blog/refinance-break-even?lang=es), y puedes calcular el nuevo pago en la [calculadora de refinanciamiento](/calculators/refinance-calculator?lang=es). Si quieres que corra las dos opciones con tu saldo real, [mándame un mensaje](/contactus?lang=es).
+Antes de escoger, compara tres números: tu tasa actual, la tasa de refinanciamiento de hoy y la tasa de HELOC que de verdad te están ofreciendo. Si de todas formas estás pensando en refinanciar, la cuenta del punto de equilibrio está en [Cuándo sí conviene refinanciar](/blog/refinance-break-even/?lang=es), y puedes calcular el nuevo pago en la [calculadora de refinanciamiento](/calculators/refinance-calculator?lang=es). Si quieres que corra las dos opciones con tu saldo real, [mándame un mensaje](/contactus?lang=es).

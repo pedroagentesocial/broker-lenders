@@ -121,4 +121,4 @@ Que termine el periodo de espera no te aprueba por sí solo. Todavía tienes que
 
 ## Siguientes pasos
 
-Los umbrales de puntaje y un plan de 60 días están en [Cuánto vale tu puntaje de crédito](/blog/credit-score-and-your-rate?lang=es), y las diferencias entre programas en [Convencional, FHA, VA, USDA o jumbo](/blog/loan-types-compared?lang=es). Si me dices tu fecha de liberación o de cierre del proceso, [vemos juntos](/contactus?lang=es) cuándo se abre cada programa y qué hacer mientras tanto.
+Los umbrales de puntaje y un plan de 60 días están en [Cuánto vale tu puntaje de crédito](/blog/credit-score-and-your-rate/?lang=es), y las diferencias entre programas en [Convencional, FHA, VA, USDA o jumbo](/blog/loan-types-compared/?lang=es). Si me dices tu fecha de liberación o de cierre del proceso, [vemos juntos](/contactus?lang=es) cuándo se abre cada programa y qué hacer mientras tanto.

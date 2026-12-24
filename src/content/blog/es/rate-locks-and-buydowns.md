@@ -100,4 +100,4 @@ Un buydown 2-1 no cambia tu préstamo. Pone dinero en una cuenta de plica que su
 
 ## Antes de decidir
 
-Mira dónde están las tasas en nuestra [página de tasas](/rates?lang=es), modela el pago de las dos formas en la [calculadora hipotecaria](/calculators/mortgage-calculator?lang=es), y recuerda que estas tres herramientas aparecen en la página 2 de tu Loan Estimate — [donde ocurre la comparación real](/blog/closing-costs-explained?lang=es).
+Mira dónde están las tasas en nuestra [página de tasas](/rates?lang=es), modela el pago de las dos formas en la [calculadora hipotecaria](/calculators/mortgage-calculator?lang=es), y recuerda que estas tres herramientas aparecen en la página 2 de tu Loan Estimate — [donde ocurre la comparación real](/blog/closing-costs-explained/?lang=es).

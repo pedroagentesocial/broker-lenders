@@ -118,9 +118,9 @@ The appraisal is what makes this work. It's done **as if the repairs were finish
 
 <div class="bl-callout">
   <p class="bl-callout-title">Pedro's note</p>
-  <p>A renovation loan isn't the right tool for every repair. If the job is small and you have the savings, a normal loan closes faster and with less paperwork. If you already own the home and have a low rate, a <a href="/blog/heloc-vs-cash-out-refinance">HELOC</a> may make more sense than replacing the whole mortgage. These loans shine when the house is a good deal because of its condition, and when you couldn't otherwise pay for the work.</p>
+  <p>A renovation loan isn't the right tool for every repair. If the job is small and you have the savings, a normal loan closes faster and with less paperwork. If you already own the home and have a low rate, a <a href="/blog/heloc-vs-cash-out-refinance/">HELOC</a> may make more sense than replacing the whole mortgage. These loans shine when the house is a good deal because of its condition, and when you couldn't otherwise pay for the work.</p>
 </div>
 
 ## Before you fall for a fixer-upper
 
-Get a home inspection, get real bids, and make sure the finished home is worth what you'll have in it. Compare your payment in the [mortgage calculator](/calculators/mortgage-calculator), and see how the appraisal can change things in [The appraisal came in low](/blog/low-appraisal). If you've found a house with potential, [send me the listing](/contactus) and we'll see which option fits.
+Get a home inspection, get real bids, and make sure the finished home is worth what you'll have in it. Compare your payment in the [mortgage calculator](/calculators/mortgage-calculator), and see how the appraisal can change things in [The appraisal came in low](/blog/low-appraisal/). If you've found a house with potential, [send me the listing](/contactus) and we'll see which option fits.

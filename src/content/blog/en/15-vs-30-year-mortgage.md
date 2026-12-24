@@ -111,4 +111,4 @@ You can do the same on your own. Adding one extra payment a year, about $184 a m
 
 ## Run your own numbers
 
-Try both terms in the [mortgage calculator](/calculators/mortgage-calculator), and see today's rates on the [rates page](/rates). If you already have a loan and you're thinking about moving to a shorter term, read [When refinancing is worth it](/blog/refinance-break-even) first, since extra payments get you much of the same benefit with no closing costs. If you want to see what fits your budget, [send me a message](/contactus).
+Try both terms in the [mortgage calculator](/calculators/mortgage-calculator), and see today's rates on the [rates page](/rates). If you already have a loan and you're thinking about moving to a shorter term, read [When refinancing is worth it](/blog/refinance-break-even/) first, since extra payments get you much of the same benefit with no closing costs. If you want to see what fits your budget, [send me a message](/contactus).

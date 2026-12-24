@@ -118,9 +118,9 @@ El avalúo es lo que hace que esto funcione. Se hace **como si las reparaciones 
 
 <div class="bl-callout">
   <p class="bl-callout-title">Nota de Pedro</p>
-  <p>Un préstamo de renovación no es la herramienta para cualquier reparación. Si la obra es chica y tienes los ahorros, un préstamo normal cierra más rápido y con menos papeleo. Si ya eres dueño y tienes una tasa baja, un <a href="/blog/heloc-vs-cash-out-refinance?lang=es">HELOC</a> puede tener más sentido que reemplazar toda la hipoteca. Estos préstamos brillan cuando la casa es buen negocio por su condición y no podrías pagar la obra de otra forma.</p>
+  <p>Un préstamo de renovación no es la herramienta para cualquier reparación. Si la obra es chica y tienes los ahorros, un préstamo normal cierra más rápido y con menos papeleo. Si ya eres dueño y tienes una tasa baja, un <a href="/blog/heloc-vs-cash-out-refinance/?lang=es">HELOC</a> puede tener más sentido que reemplazar toda la hipoteca. Estos préstamos brillan cuando la casa es buen negocio por su condición y no podrías pagar la obra de otra forma.</p>
 </div>
 
 ## Antes de enamorarte de una casa para arreglar
 
-Haz una inspección, consigue cotizaciones reales y asegúrate de que la casa terminada valga lo que vas a meterle. Compara tu pago en la [calculadora hipotecaria](/calculators/mortgage-calculator?lang=es), y mira cómo puede cambiar las cosas el avalúo en [El avalúo salió bajo](/blog/low-appraisal?lang=es). Si encontraste una casa con potencial, [mándame el anuncio](/contactus?lang=es) y vemos qué opción te queda.
+Haz una inspección, consigue cotizaciones reales y asegúrate de que la casa terminada valga lo que vas a meterle. Compara tu pago en la [calculadora hipotecaria](/calculators/mortgage-calculator?lang=es), y mira cómo puede cambiar las cosas el avalúo en [El avalúo salió bajo](/blog/low-appraisal/?lang=es). Si encontraste una casa con potencial, [mándame el anuncio](/contactus?lang=es) y vemos qué opción te queda.

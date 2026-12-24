@@ -137,4 +137,4 @@ Los préstamos VA no tienen ningún seguro hipotecario mensual. En su lugar hay 
 
 Si vas a estar cinco años en la casa, el MIP permanente de FHA te cuesta cinco años y refinancias o vendes antes de que importe mucho. Si vas a estar veinte, ese mismo MIP es una diferencia de cinco cifras, y llegar a convencional — hoy o después — vale un esfuerzo real.
 
-Compara los programas en nuestra página de [opciones de préstamo](/loan-options?lang=es), mira [cómo la duración del seguro hipotecario cambia toda la decisión entre FHA y convencional](/blog/loan-types-compared?lang=es), y si ya eres dueño y sigues pagando PMI — mándame tu estado de cuenta. Me toma diez minutos decirte si ya lo puedes quitar.
+Compara los programas en nuestra página de [opciones de préstamo](/loan-options?lang=es), mira [cómo la duración del seguro hipotecario cambia toda la decisión entre FHA y convencional](/blog/loan-types-compared/?lang=es), y si ya eres dueño y sigues pagando PMI — mándame tu estado de cuenta. Me toma diez minutos decirte si ya lo puedes quitar.

@@ -87,4 +87,4 @@ Same person, same debt, same income. The program changes the answer by more than
 
 ## Where to go from here
 
-The general rules for debt-to-income are in [How much house can you actually afford?](/blog/how-much-house-can-i-afford), and the program differences beyond student loans are in [Conventional, FHA, VA, USDA or jumbo](/blog/loan-types-compared). If you have student loans and want to know which program gives you the most room, send me your servicer statement — it takes me about ten minutes to run all four.
+The general rules for debt-to-income are in [How much house can you actually afford?](/blog/how-much-house-can-i-afford/), and the program differences beyond student loans are in [Conventional, FHA, VA, USDA or jumbo](/blog/loan-types-compared/). If you have student loans and want to know which program gives you the most room, send me your servicer statement — it takes me about ten minutes to run all four.

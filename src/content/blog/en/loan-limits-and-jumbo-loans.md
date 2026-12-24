@@ -100,4 +100,4 @@ FHA's limits work like the conforming ones, but lower. In 2026, the floor is $54
   <div class="bl-check is-warn"><span class="bl-check-icon">!</span><span><b>Limits change every year</b> These are the 2026 numbers. Check again if you're buying next year.</span></div>
 </div>
 
-All the programs side by side are in [Conventional, FHA, VA, USDA or jumbo](/blog/loan-types-compared), and the rules for veterans are in <a href="/blog/va-loans-explained">VA loans, explained</a>. If you're near the limit, [send me the numbers](/contactus) and I'll price both options.
+All the programs side by side are in [Conventional, FHA, VA, USDA or jumbo](/blog/loan-types-compared/), and the rules for veterans are in <a href="/blog/va-loans-explained/">VA loans, explained</a>. If you're near the limit, [send me the numbers](/contactus) and I'll price both options.

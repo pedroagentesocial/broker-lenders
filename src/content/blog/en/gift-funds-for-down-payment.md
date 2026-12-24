@@ -101,7 +101,7 @@ The lender has to see the money leave the donor's account and arrive where it's 
   </div>
 </div>
 
-Whichever route you choose, confirm the wiring instructions by phone before anyone sends money. Real estate wire fraud is common, and a gift is a big target. See <a href="/blog/closing-wire-fraud">wire fraud at closing</a>.
+Whichever route you choose, confirm the wiring instructions by phone before anyone sends money. Real estate wire fraud is common, and a gift is a big target. See <a href="/blog/closing-wire-fraud/">wire fraud at closing</a>.
 
 ## Taxes: who pays, if anyone
 
@@ -120,4 +120,4 @@ If a parent or another relative is selling you the home, they can give you part 
 
 ## Before you start
 
-The other ways to cover a down payment are in [You don't need 20% down](/blog/down-payment-myths), and the documents you'll need are in [The document list that gets you approved](/blog/documents-you-need). If a relative wants to help, [let me know early](/contactus) and we'll work out the cleanest way to do it.
+The other ways to cover a down payment are in [You don't need 20% down](/blog/down-payment-myths/), and the documents you'll need are in [The document list that gets you approved](/blog/documents-you-need/). If a relative wants to help, [let me know early](/contactus) and we'll work out the cleanest way to do it.

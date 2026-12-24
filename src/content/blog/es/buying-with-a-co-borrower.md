@@ -132,4 +132,4 @@ Recuerda también que quitar a alguien del título no lo quita de la deuda. El p
 
 ## Antes de decidir
 
-A veces hay una mejor forma de que un familiar ayude. Un [regalo para el enganche](/blog/down-payment-myths?lang=es) puede bajar el préstamo sin que nadie más firme, y pagar un carro o una tarjeta puede mejorar tu relación rápido. En [¿Cuánta casa puedes pagar realmente?](/blog/how-much-house-can-i-afford?lang=es) están las cuentas. Si quieres ver las dos versiones de tu solicitud, solo y con ayuda, [mándame un mensaje](/contactus?lang=es) y las corremos.
+A veces hay una mejor forma de que un familiar ayude. Un [regalo para el enganche](/blog/down-payment-myths/?lang=es) puede bajar el préstamo sin que nadie más firme, y pagar un carro o una tarjeta puede mejorar tu relación rápido. En [¿Cuánta casa puedes pagar realmente?](/blog/how-much-house-can-i-afford/?lang=es) están las cuentas. Si quieres ver las dos versiones de tu solicitud, solo y con ayuda, [mándame un mensaje](/contactus?lang=es) y las corremos.

@@ -99,7 +99,7 @@ Timing matters. An NFIP policy usually has a **30-day waiting period** before it
 
 ## Your premium is part of your payment
 
-If your loan has an escrow account, the premium is paid from it, and it's built into your monthly payment. When the premium goes up at renewal, your mortgage payment goes up too. It's one of the main reasons payments rise after the first year. You can see how that works in [What's actually inside your mortgage payment](/blog/inside-your-monthly-payment).
+If your loan has an escrow account, the premium is paid from it, and it's built into your monthly payment. When the premium goes up at renewal, your mortgage payment goes up too. It's one of the main reasons payments rise after the first year. You can see how that works in [What's actually inside your mortgage payment](/blog/inside-your-monthly-payment/).
 
 ## Force-placed insurance: the policy you didn't choose
 
@@ -140,7 +140,7 @@ Don't ignore any letter about insurance from your servicer. Send your declaratio
   <div class="bl-check"><span class="bl-check-icon">✓</span><span><b>Check the flood zone</b> Before you offer, not after.</span></div>
   <div class="bl-check"><span class="bl-check-icon">✓</span><span><b>Get two or three quotes</b> During the inspection period. Compare the deductibles, not just the premium.</span></div>
   <div class="bl-check"><span class="bl-check-icon">✓</span><span><b>Ask about wind and earthquake</b> Find out what's excluded and what a separate policy would cost.</span></div>
-  <div class="bl-check"><span class="bl-check-icon">✓</span><span><b>Buying a condo?</b> The building's master policy and your own HO-6 policy work together. See <a href="/blog/buying-a-condo">buying a condo</a>.</span></div>
+  <div class="bl-check"><span class="bl-check-icon">✓</span><span><b>Buying a condo?</b> The building's master policy and your own HO-6 policy work together. See <a href="/blog/buying-a-condo/">buying a condo</a>.</span></div>
 </div>
 
-Insurance is also part of your cash to close, since the first year is usually paid at closing. See how it fits with everything else in [Closing costs, line by line](/blog/closing-costs-explained). If you want help comparing insurance quotes alongside your loan numbers, [send me a message](/contactus).
+Insurance is also part of your cash to close, since the first year is usually paid at closing. See how it fits with everything else in [Closing costs, line by line](/blog/closing-costs-explained/). If you want help comparing insurance quotes alongside your loan numbers, [send me a message](/contactus).

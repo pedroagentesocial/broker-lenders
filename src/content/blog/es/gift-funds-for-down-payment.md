@@ -101,7 +101,7 @@ El prestamista tiene que ver que el dinero sale de la cuenta de quien regala y l
   </div>
 </div>
 
-Elijas la vía que elijas, confirmen por teléfono las instrucciones de transferencia antes de que alguien mande dinero. El fraude de transferencias en bienes raíces es común, y un regalo es un blanco grande. Mira <a href="/blog/closing-wire-fraud?lang=es">fraude de transferencias al cierre</a>.
+Elijas la vía que elijas, confirmen por teléfono las instrucciones de transferencia antes de que alguien mande dinero. El fraude de transferencias en bienes raíces es común, y un regalo es un blanco grande. Mira <a href="/blog/closing-wire-fraud/?lang=es">fraude de transferencias al cierre</a>.
 
 ## Impuestos: quién paga, si es que alguien paga
 
@@ -120,4 +120,4 @@ Si tu papá, tu mamá u otro familiar te vende la casa, te puede regalar parte d
 
 ## Antes de empezar
 
-Las otras formas de cubrir el enganche están en [No necesitas 20% de enganche](/blog/down-payment-myths?lang=es), y los documentos que vas a necesitar en [La lista de documentos que te aprueban](/blog/documents-you-need?lang=es). Si un familiar quiere ayudar, [avísame pronto](/contactus?lang=es) y vemos la forma más limpia de hacerlo.
+Las otras formas de cubrir el enganche están en [No necesitas 20% de enganche](/blog/down-payment-myths/?lang=es), y los documentos que vas a necesitar en [La lista de documentos que te aprueban](/blog/documents-you-need/?lang=es). Si un familiar quiere ayudar, [avísame pronto](/contactus?lang=es) y vemos la forma más limpia de hacerlo.

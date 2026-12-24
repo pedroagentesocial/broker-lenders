@@ -133,7 +133,7 @@ El otro costo es el tiempo. El proceso pasa por el **administrador del préstamo
     <div class="bl-step-num">3</div>
     <div class="bl-step-body">
       <p class="bl-step-title">Compárala con un préstamo normal</p>
-      <p class="bl-step-text">Pon la asunción, cualquier segundo préstamo y todos los costos junto a un préstamo nuevo. A veces un crédito del vendedor o una <a href="/blog/rate-locks-and-buydowns?lang=es">reducción de tasa</a> te acerca mucho, con menos complicaciones.</p>
+      <p class="bl-step-text">Pon la asunción, cualquier segundo préstamo y todos los costos junto a un préstamo nuevo. A veces un crédito del vendedor o una <a href="/blog/rate-locks-and-buydowns/?lang=es">reducción de tasa</a> te acerca mucho, con menos complicaciones.</p>
     </div>
   </div>
 </div>

@@ -132,4 +132,4 @@ Also remember that taking someone off the title doesn't take them off the debt. 
 
 ## Before you decide
 
-Sometimes there's a better way for a relative to help. A [gift toward the down payment](/blog/down-payment-myths) can lower the loan without anyone else signing it, and paying off a car or a credit card can improve your ratio quickly. [How much house you can actually afford](/blog/how-much-house-can-i-afford) walks through the math. If you want to see both versions of your application, alone and with a helper, [send me a message](/contactus) and we'll run them.
+Sometimes there's a better way for a relative to help. A [gift toward the down payment](/blog/down-payment-myths/) can lower the loan without anyone else signing it, and paying off a car or a credit card can improve your ratio quickly. [How much house you can actually afford](/blog/how-much-house-can-i-afford/) walks through the math. If you want to see both versions of your application, alone and with a helper, [send me a message](/contactus) and we'll run them.

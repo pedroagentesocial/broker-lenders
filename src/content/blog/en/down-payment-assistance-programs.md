@@ -108,4 +108,4 @@ These are the official state housing finance agencies. Programs and amounts chan
 
 ## Before you start
 
-Program help often works best combined with others: the low-down-payment loans in [You don't need 20% down](/blog/down-payment-myths), and family money as explained in <a href="/blog/gift-funds-for-down-payment">Using a gift for your down payment</a>. If you'd like to know which programs you might qualify for, [send me a message](/contactus) with your state and city.
+Program help often works best combined with others: the low-down-payment loans in [You don't need 20% down](/blog/down-payment-myths/), and family money as explained in <a href="/blog/gift-funds-for-down-payment/">Using a gift for your down payment</a>. If you'd like to know which programs you might qualify for, [send me a message](/contactus) with your state and city.

@@ -99,4 +99,4 @@ A 2-1 buydown doesn't change your loan. It puts money in an escrow account that 
 
 ## Before you decide
 
-Look at where rates are on our [rates page](/rates), model the payment both ways in the [mortgage calculator](/calculators/mortgage-calculator), and remember that all three of these tools show up on page 2 of your Loan Estimate — [where the real comparison happens](/blog/closing-costs-explained).
+Look at where rates are on our [rates page](/rates), model the payment both ways in the [mortgage calculator](/calculators/mortgage-calculator), and remember that all three of these tools show up on page 2 of your Loan Estimate — [where the real comparison happens](/blog/closing-costs-explained/).

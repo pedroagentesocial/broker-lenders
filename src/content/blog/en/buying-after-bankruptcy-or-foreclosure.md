@@ -121,4 +121,4 @@ The end of the waiting period doesn't approve you by itself. You still have to m
 
 ## Where to go from here
 
-The score thresholds and a 60-day plan are in [What your credit score is really worth](/blog/credit-score-and-your-rate), and the program differences are in [Conventional, FHA, VA, USDA or jumbo](/blog/loan-types-compared). If you tell me your discharge or completion date, [I'll work out with you](/contactus) when each program opens up and what to do until then.
+The score thresholds and a 60-day plan are in [What your credit score is really worth](/blog/credit-score-and-your-rate/), and the program differences are in [Conventional, FHA, VA, USDA or jumbo](/blog/loan-types-compared/). If you tell me your discharge or completion date, [I'll work out with you](/contactus) when each program opens up and what to do until then.

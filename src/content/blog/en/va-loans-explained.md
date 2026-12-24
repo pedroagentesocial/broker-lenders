@@ -119,7 +119,7 @@ Besides your debt-to-income ratio, VA looks at **residual income**: the money le
   <div class="bl-check"><span class="bl-check-icon">✓</span><span><b>Request your Certificate of Eligibility</b> Through VA.gov, or your lender can usually pull it for you.</span></div>
   <div class="bl-check"><span class="bl-check-icon">✓</span><span><b>Check whether you're exempt</b> A disability rating, even one still in process, can save you thousands.</span></div>
   <div class="bl-check is-warn"><span class="bl-check-icon">!</span><span><b>It's for a home you'll live in</b> VA loans are for your occupancy, not for investment properties.</span></div>
-  <div class="bl-check is-warn"><span class="bl-check-icon">!</span><span><b>Condos need VA approval</b> If you're buying a condo, check that the project is on VA's list. See <a href="/blog/buying-a-condo">buying a condo</a>.</span></div>
+  <div class="bl-check is-warn"><span class="bl-check-icon">!</span><span><b>Condos need VA approval</b> If you're buying a condo, check that the project is on VA's list. See <a href="/blog/buying-a-condo/">buying a condo</a>.</span></div>
 </div>
 
-To compare VA with conventional and FHA, read [Conventional, FHA, VA, USDA or jumbo](/blog/loan-types-compared). And if you have a VA loan with a high rate, the 0.5% IRRRL can make refinancing much cheaper; the math is in [When refinancing is worth it](/blog/refinance-break-even). Ready to see your numbers? [Send me a message](/contactus).
+To compare VA with conventional and FHA, read [Conventional, FHA, VA, USDA or jumbo](/blog/loan-types-compared/). And if you have a VA loan with a high rate, the 0.5% IRRRL can make refinancing much cheaper; the math is in [When refinancing is worth it](/blog/refinance-break-even/). Ready to see your numbers? [Send me a message](/contactus).

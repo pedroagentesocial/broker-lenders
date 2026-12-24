@@ -108,4 +108,4 @@ Estas son las agencias estatales oficiales de financiamiento de vivienda. Los pr
 
 ## Antes de empezar
 
-La ayuda de un programa muchas veces funciona mejor combinada con otras cosas: los préstamos con enganche bajo de [No necesitas 20% de enganche](/blog/down-payment-myths?lang=es), y el dinero de la familia como se explica en <a href="/blog/gift-funds-for-down-payment?lang=es">Usar un regalo para tu enganche</a>. Si quieres saber para qué programas podrías calificar, [mándame un mensaje](/contactus?lang=es) con tu estado y tu ciudad.
+La ayuda de un programa muchas veces funciona mejor combinada con otras cosas: los préstamos con enganche bajo de [No necesitas 20% de enganche](/blog/down-payment-myths/?lang=es), y el dinero de la familia como se explica en <a href="/blog/gift-funds-for-down-payment/?lang=es">Usar un regalo para tu enganche</a>. Si quieres saber para qué programas podrías calificar, [mándame un mensaje](/contactus?lang=es) con tu estado y tu ciudad.

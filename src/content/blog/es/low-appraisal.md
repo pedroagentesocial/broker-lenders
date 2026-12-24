@@ -122,4 +122,4 @@ Aunque hayas renunciado a la contingencia de avalúo, dos programas te protegen 
 
 ## Siguientes pasos
 
-El avalúo es un paso dentro de un proceso más largo — mira la secuencia completa en [De la oferta aceptada a las llaves](/blog/home-buying-timeline?lang=es). Y si ahora mismo tienes un avalúo bajo, mándame el reporte; te digo con honestidad si vale la pena impugnarlo.
+El avalúo es un paso dentro de un proceso más largo — mira la secuencia completa en [De la oferta aceptada a las llaves](/blog/home-buying-timeline/?lang=es). Y si ahora mismo tienes un avalúo bajo, mándame el reporte; te digo con honestidad si vale la pena impugnarlo.

@@ -118,6 +118,6 @@ Plenty is happening. Here is the whole thing on one page, so you know what's nor
 
 ## Two things to do before you're even under contract
 
-Have your [pre-approval done and your documents gathered](/blog/prequalification-vs-preapproval), and know your real cash-to-close number so the wire doesn't surprise you — that's in [the closing cost breakdown](/blog/closing-costs-explained).
+Have your [pre-approval done and your documents gathered](/blog/prequalification-vs-preapproval/), and know your real cash-to-close number so the wire doesn't surprise you — that's in [the closing cost breakdown](/blog/closing-costs-explained/).
 
 Do those two things and a 30-day close stops being ambitious. It becomes the default.

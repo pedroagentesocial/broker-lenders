@@ -135,4 +135,4 @@ Conventional approval doesn't carry over. Each government program has its own pr
 
 ## Where to go from here
 
-To see how dues, taxes and insurance stack up, read [What's actually inside your mortgage payment](/blog/inside-your-monthly-payment), and run your own numbers in the [mortgage calculator](/calculators/mortgage-calculator). If you've got a condo in mind, [send me the address](/contactus) and we'll check the building before you get attached to it.
+To see how dues, taxes and insurance stack up, read [What's actually inside your mortgage payment](/blog/inside-your-monthly-payment/), and run your own numbers in the [mortgage calculator](/calculators/mortgage-calculator). If you've got a condo in mind, [send me the address](/contactus) and we'll check the building before you get attached to it.

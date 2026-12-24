@@ -126,4 +126,4 @@ El ingreso normalmente se promedia sobre 24 meses. Si el segundo año es más ba
 
 Arma una sola carpeta. Escanea todo en PDF — todas las páginas, nada de fotos de la pantalla con el celular. Nombra los archivos de forma clara. Te toma una tarde, y convierte una preaprobación de tres semanas en una de dos días.
 
-Después empieza la [solicitud](https://pedrolira.my1003app.com/318973/register), o lee [qué verifica realmente una preaprobación](/blog/prequalification-vs-preapproval?lang=es) para saber qué viene.
+Después empieza la [solicitud](https://pedrolira.my1003app.com/318973/register), o lee [qué verifica realmente una preaprobación](/blog/prequalification-vs-preapproval/?lang=es) para saber qué viene.

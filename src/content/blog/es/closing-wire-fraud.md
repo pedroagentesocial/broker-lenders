@@ -116,4 +116,4 @@ Y esos son solo los casos que la gente denunció. En un caso de 2025 que describ
 
 ## Antes de tu cierre
 
-El calendario de tu cierre, incluido el momento de la transferencia, está en [De la oferta aceptada a las llaves](/blog/home-buying-timeline?lang=es). Conoce desde antes tu monto real para cerrar revisando los [costos de cierre](/blog/closing-costs-explained?lang=es), para que un número distinto en un correo te llame la atención. Y si algo de tu transferencia te parece raro, [llámame](/contactus?lang=es) antes de mandarla.
+El calendario de tu cierre, incluido el momento de la transferencia, está en [De la oferta aceptada a las llaves](/blog/home-buying-timeline/?lang=es). Conoce desde antes tu monto real para cerrar revisando los [costos de cierre](/blog/closing-costs-explained/?lang=es), para que un número distinto en un correo te llame la atención. Y si algo de tu transferencia te parece raro, [llámame](/contactus?lang=es) antes de mandarla.

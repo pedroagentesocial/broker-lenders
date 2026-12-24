@@ -118,4 +118,4 @@ Después de una indulgencia, lo que no pagaste se tiene que devolver. Según tu 
 
 ## Si ya pasaste por esto
 
-Si perdiste una casa o hiciste una venta corta, hay forma de volver. Los periodos de espera antes de comprar otra vez están en [Comprar casa después de una bancarrota o ejecución hipotecaria](/blog/buying-after-bankruptcy-or-foreclosure?lang=es). Y si tu pago subió por la cuenta de plica, la razón puede estar en [Qué trae por dentro tu pago hipotecario](/blog/inside-your-monthly-payment?lang=es). Si quieres platicar tu situación, [mándame un mensaje](/contactus?lang=es).
+Si perdiste una casa o hiciste una venta corta, hay forma de volver. Los periodos de espera antes de comprar otra vez están en [Comprar casa después de una bancarrota o ejecución hipotecaria](/blog/buying-after-bankruptcy-or-foreclosure/?lang=es). Y si tu pago subió por la cuenta de plica, la razón puede estar en [Qué trae por dentro tu pago hipotecario](/blog/inside-your-monthly-payment/?lang=es). Si quieres platicar tu situación, [mándame un mensaje](/contactus?lang=es).
