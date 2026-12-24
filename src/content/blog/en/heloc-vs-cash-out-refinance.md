@@ -3,6 +3,7 @@ title: "HELOC or cash-out refinance? How to pull equity without giving up your l
 seoTitle: 'HELOC or cash-out refinance? Pull equity, keep your low rate'
 description: "Both turn your home equity into cash, but they work in opposite ways. On a $250,000 balance at 3.5%, the wrong choice can cost you thousands a year in interest. Here is how each one works, a side-by-side example, the limits, and when each one wins."
 publishDate: 2026-11-02T13:00:00Z
+updatedDate: 2026-12-24T13:00:00Z
 category: "Refinance"
 kicker: "Home equity"
 readingMinutes: 7
@@ -105,7 +106,7 @@ Seasoning matters too. For a conventional cash-out, Fannie Mae requires the mort
 
 <div class="bl-callout">
   <p class="bl-callout-title">Pedro's note</p>
-  <p>Two things people learn too late. First, on your primary home you get three business days to cancel after signing either one, so the money doesn't arrive the day you sign — plan for it. Second, the interest is only tax-deductible if you use the money to buy, build or substantially improve the home that secures the loan. Paying off a car or a credit card doesn't qualify. Ask your tax preparer before you count on the deduction.</p>
+  <p>Two things people learn too late. First, on your primary home you get three business days to cancel after signing either one, so the money doesn't arrive the day you sign — plan for it. There's one exception: if the cash-out is with the same lender that made your current loan, you can only cancel the new money, not the whole refinance. Here's <a href="/blog/right-of-rescission-refinance/">how that right works</a>. Second, the interest is only tax-deductible if you use the money to buy, build or substantially improve the home that secures the loan. Paying off a car or a credit card doesn't qualify. Ask your tax preparer before you count on the deduction.</p>
 </div>
 
 ## Run your own numbers

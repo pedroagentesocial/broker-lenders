@@ -3,6 +3,7 @@ title: "¿HELOC o refinanciamiento con retiro de efectivo? Cómo sacar tu plusva
 seoTitle: '¿HELOC o cash-out? Saca tu plusvalía sin perder tu tasa baja'
 description: "Los dos convierten el valor acumulado de tu casa en efectivo, pero funcionan al revés. Con un saldo de $250,000 al 3.5%, escoger mal te puede costar miles al año en intereses. Aquí está cómo funciona cada uno, un ejemplo lado a lado, los límites y cuándo gana cada uno."
 publishDate: 2026-11-02T13:00:00Z
+updatedDate: 2026-12-24T13:00:00Z
 category: "Refinanciar"
 kicker: "Plusvalía"
 readingMinutes: 7
@@ -105,7 +106,7 @@ El tiempo también cuenta. Para un cash-out convencional, Fannie Mae exige que l
 
 <div class="bl-callout">
   <p class="bl-callout-title">Nota de Pedro</p>
-  <p>Dos cosas que la gente aprende tarde. Primero, en tu casa principal tienes tres días hábiles para cancelar después de firmar cualquiera de los dos, así que el dinero no llega el día que firmas — planéalo. Segundo, los intereses solo son deducibles si usas el dinero para comprar, construir o mejorar de forma sustancial la casa que garantiza el préstamo. Pagar un carro o una tarjeta no cuenta. Pregúntale a tu preparador de impuestos antes de contar con la deducción.</p>
+  <p>Dos cosas que la gente aprende tarde. Primero, en tu casa principal tienes tres días hábiles para cancelar después de firmar cualquiera de los dos, así que el dinero no llega el día que firmas — planéalo. Hay una excepción: si el cash-out es con el mismo prestamista que te dio tu préstamo actual, solo puedes cancelar el dinero nuevo, no todo el refinanciamiento. Aquí te explico <a href="/blog/right-of-rescission-refinance/?lang=es">cómo funciona ese derecho</a>. Segundo, los intereses solo son deducibles si usas el dinero para comprar, construir o mejorar de forma sustancial la casa que garantiza el préstamo. Pagar un carro o una tarjeta no cuenta. Pregúntale a tu preparador de impuestos antes de contar con la deducción.</p>
 </div>
 
 ## Haz tus propias cuentas
