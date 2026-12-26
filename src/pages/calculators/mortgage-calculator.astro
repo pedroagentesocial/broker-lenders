@@ -71,7 +71,7 @@ const dict = lang === 'es' ? esDict : enDict;
       try {
         const containers = [document.body];
         containers.forEach(container => {
-          const localLinks = container ? container.querySelectorAll('a[href^="/"]') : [];
+          const localLinks = container ? container.querySelectorAll('a[href^="/"]:not([hreflang])') : [];
           localLinks.forEach(a => {
             const raw = a.getAttribute('href') || '';
             if (!raw || raw.startsWith('#') || raw.startsWith('tel:') || raw.startsWith('mailto:') || /([?&])lang=/.test(raw)) return;
@@ -79,7 +79,7 @@ const dict = lang === 'es' ? esDict : enDict;
             try { href = new URL(a.href, window.location.origin); } catch { return; }
             if (href.origin !== window.location.origin) return;
             if (lang) {
-              href.searchParams.set('lang', lang);
+              if (lang === 'es') href.searchParams.set('lang', 'es'); else href.searchParams.delete('lang');
               a.setAttribute('href', href.pathname + href.search + href.hash);
             }
           });
@@ -792,12 +792,12 @@ const dict = lang === 'es' ? esDict : enDict;
             const sections = ['calculator-main','mc-howto','mc-tips','mc-faqs'];
             sections.forEach(secId => {
                 const container = document.getElementById(secId) || document.body;
-                const localLinks = container ? container.querySelectorAll<HTMLAnchorElement>('a[href^="/"]') : [];
+                const localLinks = container ? container.querySelectorAll<HTMLAnchorElement>('a[href^="/"]:not([hreflang])') : [];
                 localLinks.forEach(a => {
                     try {
                         const href = new URL(a.href, window.location.origin);
                         if (href.origin === window.location.origin) {
-                            href.searchParams.set('lang', lang);
+                            if (lang === 'es') href.searchParams.set('lang', 'es'); else href.searchParams.delete('lang');
                             a.href = href.pathname + href.search + href.hash;
                         }
                     } catch {}

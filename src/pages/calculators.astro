@@ -335,7 +335,7 @@ const esB64 = toB64(es);
         try {
           const u = new URL(a.getAttribute('href'), window.location.origin);
           if (lang) {
-            u.searchParams.set('lang', lang);
+            if (lang === 'es') u.searchParams.set('lang', 'es'); else u.searchParams.delete('lang');
           }
           a.setAttribute('href', u.pathname + u.search);
         } catch {}
@@ -343,7 +343,7 @@ const esB64 = toB64(es);
       const home = document.querySelector('nav a[href="/"]');
       if (home) {
         const u = new URL(home.getAttribute('href'), window.location.origin);
-        if (lang) u.searchParams.set('lang', lang);
+        if (lang) if (lang === 'es') u.searchParams.set('lang', 'es'); else u.searchParams.delete('lang');
         home.setAttribute('href', u.pathname + u.search);
       }
     };

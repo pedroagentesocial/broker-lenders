@@ -40,7 +40,7 @@ export const traduccionesContacto: Record<string, any> = {
       submit: 'Send Message',
       validationConsent: 'Please complete required fields and accept the consent checkbox.',
       validationCaptcha: 'Complete the CAPTCHA to continue.',
-      consentText: 'I confirm that I have read the <a href="/legal/privacy" class="text-black underline hover:text-red-600">Privacy Policy</a> and agree to the <a href="/legal/terms-of-use" class="text-black underline hover:text-red-600">Terms &amp; Conditions</a> provided by the company. By providing my phone number, I agree to receive SMS notifications and promotional messages from Broker Lenders LLC. Message &amp; data rates may apply.'
+      consentText: 'I confirm that I have read the <a href="/legal/privacy/" class="text-black underline hover:text-red-600">Privacy Policy</a> and agree to the <a href="/legal/terms-of-use/" class="text-black underline hover:text-red-600">Terms &amp; Conditions</a> provided by the company. By providing my phone number, I agree to receive SMS notifications and promotional messages from Broker Lenders LLC. Message &amp; data rates may apply.'
     },
     submit: { success: 'Data submitted successfully', error: 'Submission failed. Please try again.' }
   },
@@ -83,7 +83,7 @@ export const traduccionesContacto: Record<string, any> = {
       submit: 'Enviar mensaje',
       validationConsent: 'Completa los campos requeridos y marca la casilla de consentimiento.',
       validationCaptcha: 'Completa el CAPTCHA para continuar.',
-      consentText: 'Confirmo que he leído la <a href="/legal/privacy" class="text-black underline hover:text-red-600">Política de Privacidad</a> y acepto los <a href="/legal/terms-of-use" class="text-black underline hover:text-red-600">Términos y Condiciones</a> proporcionados por la empresa. Al proporcionar mi número de teléfono, acepto recibir notificaciones SMS y mensajes promocionales de Broker Lenders LLC. Pueden aplicarse tarifas de mensajes y datos.'
+      consentText: 'Confirmo que he leído la <a href="/legal/privacy/?lang=es" class="text-black underline hover:text-red-600">Política de Privacidad</a> y acepto los <a href="/legal/terms-of-use/?lang=es" class="text-black underline hover:text-red-600">Términos y Condiciones</a> proporcionados por la empresa. Al proporcionar mi número de teléfono, acepto recibir notificaciones SMS y mensajes promocionales de Broker Lenders LLC. Pueden aplicarse tarifas de mensajes y datos.'
     },
     submit: { success: 'Datos enviados correctamente', error: 'Error al enviar. Intenta nuevamente.' }
   }

@@ -13,6 +13,10 @@ const { lang = 'en' } = Astro.props;
 // Texto de cada `data-i18n` en el idioma de la página desde el servidor (antes iba
 // fijo en inglés y lo traducía el navegador; el script de abajo sigue igual).
 const i18nLang = Astro.url.searchParams.get('lang') === 'es' ? 'es' : 'en';
+// Esta misma página en cada idioma: inglés en la dirección limpia, español en ?lang=es.
+const rutaActual = Astro.url.pathname.replace(/\/+$/, '');
+const rutaLimpia = rutaActual.startsWith('/404') ? '/' : `${rutaActual}/`;
+const rutaIdioma = { en: rutaLimpia, es: `${rutaLimpia}?lang=es` };
 const tI18n = (clave: string): string => {
   const b = (o: any) => clave.split('.').reduce((x: any, k) => (x && k in x ? x[k] : undefined), o);
   const v = b(i18nLang === 'es' ? i18nEs : i18nEn);
@@ -279,8 +283,8 @@ const tI18n = (clave: string): string => {
           </button>
           <!-- Dropdown (centered under button) -->
           <div class="absolute left-1/2 -translate-x-1/2 transform top-full mt-1 w-32 bg-white rounded-lg shadow-lg border border-gray-100 opacity-0 invisible group-hover:opacity-100 group-hover:visible focus-within:opacity-100 focus-within:visible transition-all duration-200 z-50">
-            <a href="/?lang=en" class="block px-4 py-2 text-sm text-gray-700 hover:text-red-600 hover:bg-gray-50 rounded-t" data-i18n="english">{tI18n('english')}</a>
-            <a href="/?lang=es" class="block px-4 py-2 text-sm text-gray-700 hover:text-red-600 hover:bg-gray-50 rounded-b" data-i18n="spanish">{tI18n('spanish')}</a>
+            <a href={rutaIdioma.en} hreflang="en" class="block px-4 py-2 text-sm text-gray-700 hover:text-red-600 hover:bg-gray-50 rounded-t" data-i18n="english">{tI18n('english')}</a>
+            <a href={rutaIdioma.es} hreflang="es" class="block px-4 py-2 text-sm text-gray-700 hover:text-red-600 hover:bg-gray-50 rounded-b" data-i18n="spanish">{tI18n('spanish')}</a>
           </div>
         </div>
         <a href="tel:+13853080273" class="hidden md:inline-flex items-center gap-2 text-black hover:text-red-600">
@@ -318,8 +322,8 @@ const tI18n = (clave: string): string => {
           <div class="pt-2 border-t border-gray-100">
             <div class="px-3 text-xs uppercase text-gray-500 mb-1" data-i18n="language">{tI18n('language')}</div>
             <div class="grid grid-cols-2 gap-2 px-3">
-              <a href="/?lang=en" class="block px-3 py-2 rounded-lg text-gray-900 hover:bg-gray-50 hover:text-red-600" data-i18n="english">{tI18n('english')}</a>
-              <a href="/?lang=es" class="block px-3 py-2 rounded-lg text-gray-900 hover:bg-gray-50 hover:text-red-600" data-i18n="spanish">{tI18n('spanish')}</a>
+              <a href={rutaIdioma.en} hreflang="en" class="block px-3 py-2 rounded-lg text-gray-900 hover:bg-gray-50 hover:text-red-600" data-i18n="english">{tI18n('english')}</a>
+              <a href={rutaIdioma.es} hreflang="es" class="block px-3 py-2 rounded-lg text-gray-900 hover:bg-gray-50 hover:text-red-600" data-i18n="spanish">{tI18n('spanish')}</a>
             </div>
           </div>
           <div class="pt-2 border-t border-gray-100">
@@ -368,7 +372,7 @@ const tI18n = (clave: string): string => {
       const current = new URL(window.location.href);
       const buildHref = (lang) => {
         const url = new URL(current);
-        url.searchParams.set('lang', lang);
+        if (lang === 'es') url.searchParams.set('lang', 'es'); else url.searchParams.delete('lang');
         // Return path + query to avoid forcing origin
         const qs = url.searchParams.toString();
         return qs ? `${url.pathname}?${qs}` : url.pathname;
@@ -454,7 +458,7 @@ const tI18n = (clave: string): string => {
       const header = document.querySelector('header');
       if (!header) return;
       // Note: remove extra space in selector to avoid missing matches
-      const anchors = header.querySelectorAll('a[href^="/"]');
+      const anchors = header.querySelectorAll('a[href^="/"]:not([hreflang])');
       anchors.forEach(a => {
         const raw = a.getAttribute('href') || '';
         // Skip language selection links (already include ?lang), hash, tel, mail, or external
@@ -463,7 +467,7 @@ const tI18n = (clave: string): string => {
         try { href = new URL(a.href, window.location.origin); } catch { return; }
         if (href.origin !== window.location.origin) return;
         if (currentLang) {
-          href.searchParams.set('lang', currentLang);
+          if (currentLang === 'es') href.searchParams.set('lang', 'es'); else href.searchParams.delete('lang');
           a.setAttribute('href', href.pathname + href.search + href.hash);
         }
       });

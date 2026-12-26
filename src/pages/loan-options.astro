@@ -309,7 +309,7 @@ const tI18n = (clave: string): string => {
         try {
           const href = new URL(linkElement.getAttribute('href') || '', window.location.origin);
           if (href.origin === window.location.origin) {
-            href.searchParams.set('lang', lang);
+            if (lang === 'es') href.searchParams.set('lang', 'es'); else href.searchParams.delete('lang');
             linkElement.setAttribute('href', href.pathname + href.search + href.hash);
           }
         } catch {}

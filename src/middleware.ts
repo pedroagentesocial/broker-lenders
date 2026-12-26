@@ -1,5 +1,6 @@
 import type { MiddlewareHandler } from 'astro';
 import { applySecurityHeaders } from './lib/securityHeaders';
+import { enlacesOficiales } from './lib/enlaces';
 
 /**
  * Redirección al dominio canónico.
@@ -71,5 +72,5 @@ export const onRequest: MiddlewareHandler = async (context, next) => {
     return context.redirect(url.toString(), 301);
   }
 
-  return applySecurityHeaders(await next());
+  return applySecurityHeaders(await enlacesOficiales(await next(), context.url));
 };

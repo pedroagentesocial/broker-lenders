@@ -398,12 +398,12 @@ const tPartes = (clave: string): [string, string] => {
       };
       const preserveLangOnLocalLinks = (lang) => {
         try {
-          document.querySelectorAll('a[href]').forEach(a => {
+          document.querySelectorAll('a[href]:not([hreflang])').forEach(a => {
             let href;
             try { href = new URL(a.getAttribute('href'), window.location.origin); } catch { return; }
             if (href.origin !== window.location.origin) return;
             if (lang) {
-              href.searchParams.set('lang', lang);
+              if (lang === 'es') href.searchParams.set('lang', 'es'); else href.searchParams.delete('lang');
               a.setAttribute('href', href.pathname + href.search + href.hash);
             }
           });

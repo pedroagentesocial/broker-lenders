@@ -89,12 +89,13 @@ const esB64 = toB64(esDict);
     if (el && typeof value === 'string') el.textContent = value;
   };
   const preserveLangOnLinks = (lang) => {
+    const query = lang === 'es' ? '?lang=es' : '';
     const l1 = document.getElementById('wayshelp-card1-link');
     const l2 = document.getElementById('wayshelp-card2-link');
     const l3 = document.getElementById('wayshelp-card3-link');
-    if (l1) l1.setAttribute('href', `/calculators/refinance-calculator?lang=${lang}`);
-    if (l2) l2.setAttribute('href', `/calculators/mortgage-calculator?lang=${lang}`);
-    if (l3) l3.setAttribute('href', `/rates?lang=${lang}`);
+    if (l1) l1.setAttribute('href', `/calculators/refinance-calculator/${query}`);
+    if (l2) l2.setAttribute('href', `/calculators/mortgage-calculator/${query}`);
+    if (l3) l3.setAttribute('href', `/rates/${query}`);
   };
   const applyTranslations = (lang) => {
     const dict = translations[lang] || translations.en;
