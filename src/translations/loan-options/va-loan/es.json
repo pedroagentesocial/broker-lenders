@@ -36,5 +36,39 @@
     "title": "Honre su servicio con los beneficios que merece",
     "getStarted": "Comenzar",
     "callButton": "Llamar (385) 308-0273"
+  },
+  "faq": {
+    "title": "Preguntas frecuentes sobre préstamos VA",
+    "subtitle": "Beneficios para veteranos y militares elegibles.",
+    "items": [
+      {
+        "q": "¿Qué es un préstamo VA?",
+        "a": "Un préstamo VA es una hipoteca respaldada por el Departamento de Asuntos de Veteranos para militares, veteranos y cónyuges sobrevivientes elegibles, con tasas competitivas y sin pago inicial."
+      },
+      {
+        "q": "¿Los préstamos VA requieren pago inicial?",
+        "a": "Por lo general, no. Quienes califican pueden comprar con 0% de pago inicial, según su derecho al beneficio (entitlement) y los requisitos del prestamista."
+      },
+      {
+        "q": "¿Qué es la tarifa de financiamiento VA (funding fee)?",
+        "a": "Es una tarifa única que se puede incluir en el préstamo. Algunas personas están exentas, por ejemplo quienes reciben compensación por una discapacidad relacionada con el servicio."
+      },
+      {
+        "q": "¿Puedo usar un préstamo VA más de una vez?",
+        "a": "Sí. El derecho al beneficio se puede restaurar o volver a usar, según lo que le quede disponible y la situación de su préstamo VA anterior. Le ayudamos a revisar su caso."
+      },
+      {
+        "q": "¿Hay requisitos para la propiedad?",
+        "a": "La casa debe cumplir los requisitos mínimos de propiedad del VA en cuanto a seguridad y habitabilidad. El valuador los revisa como parte del proceso."
+      },
+      {
+        "q": "¿Puedo refinanciar con un préstamo VA?",
+        "a": "Sí. Entre las opciones están el VA IRRRL (refinanciamiento simplificado) para bajar la tasa y el VA cash-out para usar el capital de su casa. Lo ajustamos a sus metas."
+      },
+      {
+        "q": "¿Los préstamos VA llevan seguro hipotecario?",
+        "a": "No llevan seguro hipotecario mensual. Existe la tarifa de financiamiento VA, pero no el PMI de otros préstamos, lo que baja el pago mensual para muchas personas."
+      }
+    ]
   }
 }

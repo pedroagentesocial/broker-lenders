@@ -1,7 +1,7 @@
 ---
 import Layout from '../../layouts/Layout.astro';
 import WaysHelp from '../../components/WaysHelp.astro';
-import FAQSectionConventional from '../../components/FAQSectionConventional.astro';
+import LoanFAQ from '../../components/LoanFAQ.astro';
 import Contact from '../../components/Contact.astro';
 import ImportantLegal from '../../components/ImportantLegal.astro';
 import enDict from '../../translations/loan-options/conventional-loan/en.json';
@@ -187,7 +187,7 @@ const esB64 = Buffer.from(JSON.stringify(esDict)).toString('base64');
         <div>
           <img 
             src={ImgFamilyHome.src} 
-            alt="Happy family in new home" 
+            alt={lang === 'es' ? 'Familia feliz en su casa nueva' : 'Happy family in new home'} 
             class="w-full h-96 object-cover rounded-2xl"
           />
         </div>
@@ -203,7 +203,7 @@ const esB64 = Buffer.from(JSON.stringify(esDict)).toString('base64');
         <div class="h-full">
           <img 
             src={ImgAdvisor1.src} 
-            alt="Couple meeting mortgage advisor" 
+            alt={lang === 'es' ? 'Pareja en reunión con un asesor hipotecario' : 'Couple meeting mortgage advisor'} 
             class="w-full h-full object-cover rounded-2xl"
           />
         </div>
@@ -325,7 +325,7 @@ const esB64 = Buffer.from(JSON.stringify(esDict)).toString('base64');
         <div>
           <img 
             src={ImgAdvisor2.src} 
-            alt="Conventional loan discussion" 
+            alt={lang === 'es' ? 'Conversación sobre un préstamo convencional' : 'Conventional loan discussion'} 
             class="w-full h-96 object-cover rounded-2xl"
           />
         </div>
@@ -337,7 +337,7 @@ const esB64 = Buffer.from(JSON.stringify(esDict)).toString('base64');
   <WaysHelp />
 
   <!-- FAQ Section -->
-  <FAQSectionConventional />
+  <LoanFAQ faq={dict.faq} />
 
   <!-- Contact Section -->
   <Contact lang={lang} />
@@ -345,9 +345,7 @@ const esB64 = Buffer.from(JSON.stringify(esDict)).toString('base64');
   <!-- Final CTA -->
   <section class="py-16 bg-white">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-      <h2 class="text-3xl font-bold text-gray-900 mb-8">
-        Move forward with a Conventional loan
-      </h2>
+      <h2 class="text-3xl font-bold text-gray-900 mb-8" data-i18n="finalCTA.title">{dict.finalCTA.title}</h2>
       <div class="flex items-center justify-center gap-4">
         <a href="https://pedrolira.my1003app.com/318973/register" target="_blank" rel="noopener noreferrer" class="bg-black text-white px-8 py-3 rounded-[48px] font-semibold hover:bg-red-600 hover:text-white transition-colors inline-flex items-center justify-center" data-i18n="answersSection.getStarted">
           {dict.answersSection.getStarted}

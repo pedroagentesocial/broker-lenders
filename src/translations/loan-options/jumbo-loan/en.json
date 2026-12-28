@@ -36,5 +36,39 @@
     "title": "Move forward with a Jumbo loan",
     "getStarted": "Get started",
     "callNow": "Call (385) 308-0273"
+  },
+  "faq": {
+    "title": "FAQs about Jumbo loans",
+    "subtitle": "Guidance for financing high-value properties.",
+    "items": [
+      {
+        "q": "What is a jumbo loan?",
+        "a": "A jumbo loan exceeds conforming loan limits set by FHFA. It helps finance high-value homes that require larger loan amounts than conventional limits."
+      },
+      {
+        "q": "How much down payment is required?",
+        "a": "Down payments typically range from 10% to 20%+ depending on borrower profile, property type, and loan amount."
+      },
+      {
+        "q": "What credit score do I need?",
+        "a": "Jumbo loans often require strong credit, typically 700+, though some programs allow lower with compensating factors."
+      },
+      {
+        "q": "Are reserve funds required?",
+        "a": "Yes, jumbo programs commonly require several months of reserves (post-closing liquidity) to strengthen the file."
+      },
+      {
+        "q": "Do jumbo loans allow second homes or investment properties?",
+        "a": "Many jumbo programs allow primary, second home, and investment purchases, with stricter requirements for non-primary occupancy."
+      },
+      {
+        "q": "Is an appraisal different for jumbo?",
+        "a": "Expect a high-quality appraisal; some lenders require two appraisals for certain properties or price points."
+      },
+      {
+        "q": "Fixed vs ARM for jumbo?",
+        "a": "Both are available. ARMs can offer lower initial rates. The right choice depends on timelines and risk preferences."
+      }
+    ]
   }
 }

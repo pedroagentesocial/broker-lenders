@@ -1,7 +1,7 @@
 ---
 import Layout from '../../layouts/Layout.astro';
 import WaysHelp from '../../components/WaysHelp.astro';
-import FAQSectionRefinance from '../../components/FAQSectionRefinance.astro';
+import LoanFAQ from '../../components/LoanFAQ.astro';
 import Contact from '../../components/Contact.astro';
 import ImportantLegal from '../../components/ImportantLegal.astro';
 import enDict from '../../translations/loan-options/refinance-loan/en.json';
@@ -159,7 +159,7 @@ const esB64 = Buffer.from(JSON.stringify(esDict)).toString('base64');
         <div>
           <img 
             src={ImgRefiFamily.src} 
-            alt="Refinance your home" 
+            alt={lang === 'es' ? 'Refinancia tu casa' : 'Refinance your home'} 
             class="w-full h-96 object-cover rounded-2xl"
           />
         </div>
@@ -175,7 +175,7 @@ const esB64 = Buffer.from(JSON.stringify(esDict)).toString('base64');
         <div class="h-full">
           <img 
             src={ImgAdvisor2.src} 
-            alt="Homebuyers working with mortgage advisor" 
+            alt={lang === 'es' ? 'Compradores de casa con un asesor hipotecario' : 'Homebuyers working with mortgage advisor'} 
             class="w-full h-full object-cover rounded-2xl"
           />
         </div>
@@ -254,7 +254,7 @@ const esB64 = Buffer.from(JSON.stringify(esDict)).toString('base64');
         <div>
           <img 
             src={ImgFamilyHome.src} 
-            alt="Homebuyer family at home" 
+            alt={lang === 'es' ? 'Familia compradora en su casa' : 'Homebuyer family at home'} 
             class="w-full h-96 object-cover rounded-2xl"
           />
         </div>
@@ -266,7 +266,7 @@ const esB64 = Buffer.from(JSON.stringify(esDict)).toString('base64');
   <WaysHelp />
 
   <!-- FAQ Section -->
-  <FAQSectionRefinance />
+  <LoanFAQ faq={dict.faq} />
 
   <!-- Contact Section -->
   <Contact lang={lang} />

@@ -35,5 +35,43 @@
     "title": "Logre sus metas de propiedad de vivienda con un préstamo FHA",
     "getStarted": "Comenzar",
     "callNow": "Llamar (385) 308-0273"
+  },
+  "faq": {
+    "title": "Preguntas frecuentes sobre préstamos FHA",
+    "subtitle": "Todo lo que necesita saber sobre los préstamos FHA",
+    "items": [
+      {
+        "q": "¿Qué es un préstamo FHA?",
+        "a": "Un préstamo FHA es una hipoteca asegurada por la Administración Federal de Vivienda (FHA). Permite comprar casa con un pago inicial desde el 3.5% y con requisitos de crédito más flexibles que los préstamos convencionales."
+      },
+      {
+        "q": "¿Quién califica para un préstamo FHA?",
+        "a": "Los préstamos FHA están disponibles para quienes compran por primera vez y para quienes ya han comprado antes. Necesita un puntaje de crédito de al menos 580 para dar el 3.5% de pago inicial, o de 500 a 579 para dar el 10%. También debe tener empleo estable e ingresos suficientes para cubrir los pagos de la hipoteca."
+      },
+      {
+        "q": "¿Cuáles son los beneficios de un préstamo FHA?",
+        "a": "Entre los beneficios están un pago inicial más bajo (desde el 3.5%), requisitos de puntaje de crédito más flexibles, tasas de interés competitivas y la posibilidad de usar dinero regalado para el pago inicial. Los préstamos FHA también permiten una relación deuda-ingresos más alta que los convencionales."
+      },
+      {
+        "q": "¿Cuánto puedo pedir prestado con un préstamo FHA?",
+        "a": "El límite de un préstamo FHA depende del condado y del tipo de propiedad. En 2027, para una casa de una unidad va de $556,010 en los condados de menor costo a $1,283,100 en los más caros, y es más alto en Alaska y Hawái. El monto de su préstamo también dependerá de sus ingresos, sus deudas y su perfil de crédito."
+      },
+      {
+        "q": "¿Qué documentos necesito para un préstamo FHA?",
+        "a": "Por lo general necesitará talones de pago recientes, formularios W-2 y declaraciones de impuestos de los últimos 2 años, estados de cuenta bancarios, verificación de empleo e identificación. Según su situación, se pueden pedir otros documentos."
+      },
+      {
+        "q": "¿Puedo refinanciar un préstamo FHA?",
+        "a": "Sí, los préstamos FHA se pueden refinanciar. Puede usar un FHA Streamline Refinance para bajar su tasa con pocos documentos, o refinanciar a un préstamo convencional si tiene suficiente capital en su casa. En la mayoría de los casos, el Streamline no requiere avalúo."
+      },
+      {
+        "q": "¿Qué es el seguro hipotecario de los préstamos FHA?",
+        "a": "Los préstamos FHA requieren una prima inicial de seguro hipotecario (1.75% del monto base del préstamo) y una prima anual. La prima anual va de 0.15% a 0.75% según el monto, el plazo y el pago inicial; en un préstamo a 30 años con 3.5% de pago inicial suele ser de 0.55%. La prima inicial se puede incluir en el préstamo, y la anual se paga cada mes junto con la hipoteca."
+      },
+      {
+        "q": "¿Cuánto tarda el proceso de un préstamo FHA?",
+        "a": "El proceso de un préstamo FHA suele tardar de 30 a 45 días desde la solicitud hasta el cierre. Puede variar según el avalúo, qué tan completos estén los documentos y las condiciones del mercado. Trabajar con un prestamista con experiencia en FHA puede agilizar el proceso."
+      }
+    ]
   }
 }

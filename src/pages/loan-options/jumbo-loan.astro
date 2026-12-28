@@ -1,7 +1,7 @@
 ---
 import Layout from '../../layouts/Layout.astro';
 import WaysHelp from '../../components/WaysHelp.astro';
-import FAQSectionJumbo from '../../components/FAQSectionJumbo.astro';
+import LoanFAQ from '../../components/LoanFAQ.astro';
 import Contact from '../../components/Contact.astro';
 import ImportantLegal from '../../components/ImportantLegal.astro';
 import enDict from '../../translations/loan-options/jumbo-loan/en.json';
@@ -170,7 +170,7 @@ const esB64 = Buffer.from(JSON.stringify(esDict)).toString('base64');
         <div>
           <img 
             src={ImgLuxuryHome.src} 
-            alt="Luxury home exterior" 
+            alt={lang === 'es' ? 'Fachada de una casa de lujo' : 'Luxury home exterior'} 
             class="w-full h-96 object-cover rounded-2xl"
           />
         </div>
@@ -186,7 +186,7 @@ const esB64 = Buffer.from(JSON.stringify(esDict)).toString('base64');
         <div class="h-full">
           <img 
             src={ImgAdvisor1.src} 
-            alt="Homebuyer working with mortgage advisor" 
+            alt={lang === 'es' ? 'Comprador de casa con un asesor hipotecario' : 'Homebuyer working with mortgage advisor'} 
             class="w-full h-full object-cover rounded-2xl"
           />
         </div>
@@ -265,7 +265,7 @@ const esB64 = Buffer.from(JSON.stringify(esDict)).toString('base64');
         <div>
           <img 
             src={ImgLuxuryHome.src} 
-            alt="Jumbo loan consultation" 
+            alt={lang === 'es' ? 'Consulta sobre un préstamo jumbo' : 'Jumbo loan consultation'} 
             class="w-full h-96 object-cover rounded-2xl"
           />
         </div>
@@ -277,7 +277,7 @@ const esB64 = Buffer.from(JSON.stringify(esDict)).toString('base64');
   <WaysHelp />
 
   <!-- FAQ Section -->
-  <FAQSectionJumbo />
+  <LoanFAQ faq={dict.faq} />
 
   <!-- Contact Section -->
   <Contact lang={lang} />

@@ -36,5 +36,39 @@
     "title": "Honor your service with the benefits you deserve",
     "getStarted": "Get started",
     "callButton": "Call (385) 308-0273"
+  },
+  "faq": {
+    "title": "FAQs about VA loans",
+    "subtitle": "Benefits for eligible veterans and service members.",
+    "items": [
+      {
+        "q": "What is a VA loan?",
+        "a": "A VA loan is a mortgage backed by the Department of Veterans Affairs for eligible service members, veterans, and surviving spouses, offering competitive rates and no down payment."
+      },
+      {
+        "q": "Do VA loans require a down payment?",
+        "a": "Typically no. Qualified borrowers can purchase with 0% down, subject to entitlement and lender requirements."
+      },
+      {
+        "q": "What is the VA funding fee?",
+        "a": "A one-time fee that can be financed into the loan. Some borrowers (e.g., those with service-connected disabilities) may be exempt from the funding fee."
+      },
+      {
+        "q": "Can I use a VA loan more than once?",
+        "a": "Yes. Entitlement can be restored or reused, subject to remaining entitlement and prior VA loan status. We'll help assess your situation."
+      },
+      {
+        "q": "Are there property requirements?",
+        "a": "Homes must meet VA minimum property requirements for safety and habitability. Appraisers check MPRs as part of the process."
+      },
+      {
+        "q": "Can I refinance with a VA loan?",
+        "a": "Yes. Options include VA IRRRL (streamline) for lowering rate and VA cash-out for accessing equity. We'll tailor to your goals."
+      },
+      {
+        "q": "Do VA loans have mortgage insurance?",
+        "a": "There is no monthly mortgage insurance. The VA funding fee applies, but not the PMI found on other loans, which lowers the monthly payment for many borrowers."
+      }
+    ]
   }
 }

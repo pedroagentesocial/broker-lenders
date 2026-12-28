@@ -36,5 +36,39 @@
     "title": "Achieve your financial goals with a Refinance loan",
     "getStarted": "Get started",
     "callNow": "Call (385) 308-0273"
+  },
+  "faq": {
+    "title": "FAQs about Refinancing",
+    "subtitle": "Smart ways to restructure your mortgage.",
+    "items": [
+      {
+        "q": "When should I refinance?",
+        "a": "Refinance when you can lower your rate, change term, remove PMI, consolidate debt, or switch programs (e.g., FHA to conventional) to meet financial goals."
+      },
+      {
+        "q": "What is a cash-out refinance?",
+        "a": "A cash-out refinance replaces your existing mortgage with a larger one and gives you the difference in cash for home improvements, investments, or other needs."
+      },
+      {
+        "q": "Can I remove PMI by refinancing?",
+        "a": "Yes, if your loan-to-value is 80% or less on a conventional refinance. Appraised value and equity position determine eligibility."
+      },
+      {
+        "q": "What documents are needed?",
+        "a": "Similar to a purchase: income docs, credit check, appraisal (in most cases), mortgage statements, and homeowner’s insurance details."
+      },
+      {
+        "q": "How long does a refinance take?",
+        "a": "Typical timelines are 20–30 days depending on appraisal and documentation. We aim for smooth, efficient closings."
+      },
+      {
+        "q": "FHA Streamline vs full refinance?",
+        "a": "Streamline is a simplified FHA refi to lower rate with minimal documentation, often without appraisal. Full refi allows program changes and broader goals."
+      },
+      {
+        "q": "Can I change from 30-year to 15-year?",
+        "a": "Yes. Shorter terms can save interest over time and may increase monthly payments. We model options so you can choose confidently."
+      }
+    ]
   }
 }

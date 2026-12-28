@@ -36,5 +36,39 @@
     "title": "Haz crecer tu portafolio con un préstamo para propiedad de inversión",
     "getStarted": "Comenzar",
     "callNow": "Llamar (385) 308-0273"
+  },
+  "faq": {
+    "title": "Preguntas frecuentes sobre préstamos para inversión",
+    "subtitle": "Respuestas para financiar rentas y portafolios.",
+    "items": [
+      {
+        "q": "¿Qué es un préstamo para propiedad de inversión?",
+        "a": "Es el financiamiento para propiedades donde no vas a vivir como residencia principal. Las condiciones y los requisitos son distintos: se fijan más en el ingreso por renta y en las reservas."
+      },
+      {
+        "q": "¿Cuánto pago inicial se requiere?",
+        "a": "El pago inicial suele empezar entre 15% y 20% para propiedades de una unidad. Las de varias unidades y las rentas a corto plazo pueden requerir más."
+      },
+      {
+        "q": "¿Puedo usar la renta proyectada para calificar?",
+        "a": "Sí. Los prestamistas suelen usar la renta de mercado del avalúo (o los contratos de renta) para ayudarte a calificar. Los programas DSCR pueden calificar según cuánto cubre la renta del pago."
+      },
+      {
+        "q": "¿Qué son los préstamos DSCR?",
+        "a": "Los préstamos DSCR (Debt Service Coverage Ratio) se basan sobre todo en el flujo de efectivo de la propiedad y no en tu ingreso personal. Son útiles si tienes varias propiedades o ingresos complejos."
+      },
+      {
+        "q": "¿Se requieren reservas?",
+        "a": "Los préstamos de inversión suelen pedir varios meses de reservas después del cierre para fortalecer tu solicitud, sobre todo en portafolios grandes."
+      },
+      {
+        "q": "¿La tasa es distinta a la de una residencia principal?",
+        "a": "Sí. Los préstamos de inversión suelen tener tasas más altas y ajustes de precio porque implican más riesgo. Buscamos la mejor opción para tus metas."
+      },
+      {
+        "q": "¿Puedo financiar rentas a corto plazo (Airbnb/VRBO)?",
+        "a": "Algunos programas las permiten con documentos específicos y requisitos de mercado. Te guiamos por las opciones para las que calificas."
+      }
+    ]
   }
 }

@@ -181,7 +181,7 @@ const dict = lang === 'es' ? esDict : enDict;
 									</div>
 									<!-- Tooltip -->
 									<div class="absolute bottom-full left-1/2 transform -translate-x-1/2 mb-1 px-2 py-1 bg-black text-white text-[9px] rounded opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50 w-48 text-center leading-tight">
-										Example: $250,000 - Enter the remaining balance on your current mortgage
+										<span data-i18n="form.tooltips.current_mortgage_balance">{dict.form.tooltips.current_mortgage_balance}</span>
 										<!-- Arrow pointing down -->
 										<div class="absolute top-full left-1/2 transform -translate-x-1/2 w-0 h-0 border-l-2 border-r-2 border-t-2 border-transparent border-t-black"></div>
 									</div>
@@ -212,7 +212,7 @@ const dict = lang === 'es' ? esDict : enDict;
 									</div>
 									<!-- Tooltip -->
 									<div class="absolute bottom-full left-1/2 transform -translate-x-1/2 mb-1 px-2 py-1 bg-black text-white text-[9px] rounded opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50 w-48 text-center leading-tight">
-										Example: 25 years - How many years are remaining on your current mortgage
+										<span data-i18n="form.tooltips.years_left">{dict.form.tooltips.years_left}</span>
 										<!-- Arrow pointing down -->
 										<div class="absolute top-full left-1/2 transform -translate-x-1/2 w-0 h-0 border-l-2 border-r-2 border-t-2 border-transparent border-t-black"></div>
 									</div>
@@ -240,7 +240,7 @@ const dict = lang === 'es' ? esDict : enDict;
 									</div>
 									<!-- Tooltip -->
 									<div class="absolute bottom-full left-1/2 transform -translate-x-1/2 mb-1 px-2 py-1 bg-black text-white text-[9px] rounded opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50 w-48 text-center leading-tight">
-										Example: $350,000 - Current estimated market value of your home
+										<span data-i18n="form.tooltips.current_home_value">{dict.form.tooltips.current_home_value}</span>
 										<!-- Arrow pointing down -->
 										<div class="absolute top-full left-1/2 transform -translate-x-1/2 w-0 h-0 border-l-2 border-r-2 border-t-2 border-transparent border-t-black"></div>
 									</div>
@@ -265,7 +265,7 @@ const dict = lang === 'es' ? esDict : enDict;
 							<div class="bg-white p-1.5 rounded-lg">
 								<!-- Label positioned above input, aligned with placeholder text -->
 								<div class="flex justify-start px-1.5 mb-0.5">
-									<span class="text-xs font-medium text-gray-700">Credit profile</span>
+									<span class="text-xs font-medium text-gray-700" data-i18n="form.labels.credit_profile">{dict.form.labels.credit_profile}</span>
 								</div>
 								<!-- Select Field -->
 								<select 
@@ -370,9 +370,7 @@ const dict = lang === 'es' ? esDict : enDict;
                 <h2 class="text-2xl font-bold text-gray-900 mb-6" data-i18n="modal.title">{dict.modal?.title || 'Legal Disclosures'}</h2>
 				
 				<div class="space-y-6 text-gray-700 leading-relaxed">
-					<p>
-						This Broker Lenders refinance calculator is for estimation purposes only. Results do not reflect all loan programs and are subject to individual program loan limits. Qualification, rates and payments will vary based on timing and individual circumstances. This is not a commitment to lend.
-					</p>
+					<p data-i18n="modal.intro">{dict.modal.intro}</p>
 					
 					<div>
                         <h3 class="text-lg font-semibold text-gray-900 mb-3" data-i18n="modal.payment_example_title">{dict.modal?.payment_example_title || 'Payment Example'}</h3>
@@ -380,10 +378,10 @@ const dict = lang === 'es' ? esDict : enDict;
 						
 						<div class="bg-gray-50 p-4 rounded-lg space-y-2">
                             <p><strong data-i18n="modal.labels.loan_amount">{(dict.modal && dict.modal.labels && dict.modal.labels.loan_amount) || 'Loan amount:'}</strong> $300,000</p>
-                            <p><strong data-i18n="modal.labels.loan_type">{(dict.modal && dict.modal.labels && dict.modal.labels.loan_type) || 'Loan type:'}</strong> 30-year Fixed-Rate Loan</p>
+                            <p><strong data-i18n="modal.labels.loan_type">{(dict.modal && dict.modal.labels && dict.modal.labels.loan_type) || 'Loan type:'}</strong> <span data-i18n="modal.loan_type_value">{dict.modal.loan_type_value}</span></p>
                             <p><strong data-i18n="modal.labels.interest_apr">{(dict.modal && dict.modal.labels && dict.modal.labels.interest_apr) || 'Interest rate/APR:'}</strong> 7.375% (7.692% APR)</p>
                             <p><strong data-i18n="modal.labels.monthly_payment">{(dict.modal && dict.modal.labels && dict.modal.labels.monthly_payment) || 'Monthly payment:'}</strong> $2,072.03</p>
-                            <p><strong data-i18n="modal.labels.points">{(dict.modal && dict.modal.labels && dict.modal.labels.points) || 'Points:'}</strong> 1.875 points, costs due at closing</p>
+                            <p><strong data-i18n="modal.labels.points">{(dict.modal && dict.modal.labels && dict.modal.labels.points) || 'Points:'}</strong> <span data-i18n="modal.points_value">{dict.modal.points_value}</span></p>
                             <p><strong data-i18n="modal.labels.ltv">{(dict.modal && dict.modal.labels && dict.modal.labels.ltv) || 'Loan-to-value (LTV):'}</strong> 80.00%</p>
 						</div>
 					</div>
@@ -582,39 +580,39 @@ const dict = lang === 'es' ? esDict : enDict;
 					<!-- FAQ Item 6 -->
 					<div class="border border-gray-200 rounded-lg">
 						<button class="faq-button w-full px-6 py-4 text-left flex justify-between items-center hover:bg-gray-50 focus:outline-none focus:bg-gray-50">
-							<span class="font-medium text-gray-900">Are there tax implications to paying off my mortgage early?</span>
+							<span class="font-medium text-gray-900" data-i18n="faqs.items.q6.title">{dict.faqs.items.q6.title}</span>
 							<svg class="faq-icon w-5 h-5 text-gray-500 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24">
 								<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
 							</svg>
 						</button>
 						<div class="faq-content hidden px-6 pb-4 text-gray-600">
-							Paying off your mortgage early means less mortgage interest to deduct on your taxes. However, the tax deduction is typically worth less than the interest you save by paying off the loan early, especially with current tax law changes.
+							<span data-i18n="faqs.items.q6.body">{dict.faqs.items.q6.body}</span>
 						</div>
 					</div>
 
 					<!-- FAQ Item 7 -->
 					<div class="border border-gray-200 rounded-lg">
 						<button class="faq-button w-full px-6 py-4 text-left flex justify-between items-center hover:bg-gray-50 focus:outline-none focus:bg-gray-50">
-							<span class="font-medium text-gray-900">What's the best strategy for paying off my mortgage early?</span>
+							<span class="font-medium text-gray-900" data-i18n="faqs.items.q7.title">{dict.faqs.items.q7.title}</span>
 							<svg class="faq-icon w-5 h-5 text-gray-500 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24">
 								<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
 							</svg>
 						</button>
 						<div class="faq-content hidden px-6 pb-4 text-gray-600">
-							The best strategy depends on your situation. Options include making bi-weekly payments, adding extra to your monthly payment, applying windfalls like bonuses or tax refunds, or refinancing to a shorter term. Start with what fits your budget and goals.
+							<span data-i18n="faqs.items.q7.body">{dict.faqs.items.q7.body}</span>
 						</div>
 					</div>
 
 					<!-- FAQ Item 8 -->
 					<div class="border border-gray-200 rounded-lg">
 						<button class="faq-button w-full px-6 py-4 text-left flex justify-between items-center hover:bg-gray-50 focus:outline-none focus:bg-gray-50">
-							<span class="font-medium text-gray-900">When should I avoid making extra mortgage payments?</span>
+							<span class="font-medium text-gray-900" data-i18n="faqs.items.q8.title">{dict.faqs.items.q8.title}</span>
 							<svg class="faq-icon w-5 h-5 text-gray-500 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24">
 								<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
 							</svg>
 						</button>
 						<div class="faq-content hidden px-6 pb-4 text-gray-600">
-							Avoid extra payments if you have high-interest debt (credit cards), lack an emergency fund, aren't maximizing employer 401(k) matching, or have a very low mortgage rate where investing might yield better returns.
+							<span data-i18n="faqs.items.q8.body">{dict.faqs.items.q8.body}</span>
 						</div>
 					</div>
 				</div>
@@ -630,6 +628,7 @@ const dict = lang === 'es' ? esDict : enDict;
 </Layout>
 
 <script>
+	import { avisoEnIdioma } from '../../lib/errores-calculadora';
 	
 	// Mortgage Payoff Calculator Logic
 	class MortgageCalculator {
@@ -876,7 +875,7 @@ const dict = lang === 'es' ? esDict : enDict;
 				const errorDiv = document.createElement('div');
 				errorDiv.id = `${fieldId}-error`;
 				errorDiv.className = 'text-red-500 text-sm mt-1 px-2';
-				errorDiv.textContent = message;
+				errorDiv.textContent = avisoEnIdioma(message);
 				
 				// Insert error message after the field's parent container
 				if (container && container.parentNode) {

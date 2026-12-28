@@ -31,11 +31,11 @@ function formatTimestamp(timestamp: string | number | Date) {
     day: 'numeric',
     year: 'numeric'
   };
-  return date.toLocaleString('en-US', options) + ' UTC';
+  return date.toLocaleString(lang === 'es' ? 'es-MX' : 'en-US', options) + ' UTC';
 }
 
-const formattedTimestamp = formatTimestamp(ratesData.timestamp);
 const lang = langDePagina(Astro);
+const formattedTimestamp = formatTimestamp(ratesData.timestamp);
 const dict = lang === 'es' ? esRates : enRates;
 ---
 
@@ -398,40 +398,40 @@ const dict = lang === 'es' ? esRates : enRates;
     <div class="bg-white rounded-[58px] w-full max-w-4xl max-h-[80vh] mx-4 relative">
       <!-- Header fijo -->
       <div class="sticky top-0 bg-white rounded-t-[58px] px-8 py-6 border-b border-gray-200 flex justify-between items-center">
-        <h2 id="rates-modal-title" class="text-2xl font-bold text-gray-900">Legal Disclosures</h2>
+        <h2 id="rates-modal-title" class="text-2xl font-bold text-gray-900">{dict.modal.title}</h2>
         <button id="closeModal" class="text-gray-500 hover:text-gray-700 text-2xl font-bold">×</button>
       </div>
       
       <!-- Contenido con scroll -->
       <div class="px-8 py-6 overflow-y-auto max-h-[60vh]">
         <div class="space-y-4 text-gray-700 leading-relaxed">
-          <p id="rates-modal-p1">Every situation is different. These figures are for estimation purposes only and may not reflect the exact terms of your loan. This is not a commitment to lend.</p>
+          <p id="rates-modal-p1">{dict.modal.p1}</p>
           
-          <p id="rates-modal-p2"><strong id="rates-modal-p2-strong">30-year Fixed-Rate Loan:</strong> Payment assumes a loan-to-value (LTV) of 80.00%.</p>
+          <p id="rates-modal-p2"><strong id="rates-modal-p2-strong">{dict.modal.p2Strong}</strong>{dict.modal.p2Rest}</p>
           
-          <p id="rates-modal-p3"><strong id="rates-modal-p3-strong">30-year USDA Fixed-Rate Loan:</strong> Payment assumes a loan-to-value (LTV) of 100.00%. USDA loans require an upfront guarantee fee and an annual fee, which are not reflected in the rate shown.</p>
+          <p id="rates-modal-p3"><strong id="rates-modal-p3-strong">{dict.modal.p3Strong}</strong>{dict.modal.p3Rest}</p>
           
-          <p id="rates-modal-p4"><strong id="rates-modal-p4-strong">30-year FHA Fixed-Rate Loan:</strong> Payment assumes a loan-to-value (LTV) of 80.00%.</p>
+          <p id="rates-modal-p4"><strong id="rates-modal-p4-strong">{dict.modal.p4Strong}</strong>{dict.modal.p4Rest}</p>
           
-          <p id="rates-modal-p5">Payment includes a one-time upfront mortgage insurance premium at 1.75% of the base loan amount and a monthly mortgage insurance premium (MIP) calculated at 0.5% of the base loan amount. For mortgages with a loan-to-value (LTV) ratio of 80.00%, the 0.5% monthly MIP will be paid for the first 11 years of the mortgage term. Thereafter, the monthly loan payment will consist of equal monthly principal and interest payments until the end of the loan.</p>
+          <p id="rates-modal-p5">{dict.modal.p5}</p>
           
-          <p id="rates-modal-p6"><strong id="rates-modal-p6-strong">30-year Fixed-Rate Jumbo Loan:</strong> Payment assumes a loan-to-value (LTV) of 70.00%.</p>
+          <p id="rates-modal-p6"><strong id="rates-modal-p6-strong">{dict.modal.p6Strong}</strong>{dict.modal.p6Rest}</p>
           
-          <p id="rates-modal-p7"><strong id="rates-modal-p7-strong">30-year Fixed-Rate VA Loan:</strong> Payment assumes a loan-to-value (LTV) of 80.00%.</p>
+          <p id="rates-modal-p7"><strong id="rates-modal-p7-strong">{dict.modal.p7Strong}</strong>{dict.modal.p7Rest}</p>
           
-          <p id="rates-modal-p8">VA loans do not require PMI. The VA loan is a benefit of military service and only offered to veterans, surviving spouses and active duty military.</p>
+          <p id="rates-modal-p8">{dict.modal.p8}</p>
           
-          <h3 id="rates-modal-assumptions-title" class="text-lg font-semibold text-gray-900 mt-6">Assumptions</h3>
+          <h3 id="rates-modal-assumptions-title" class="text-lg font-semibold text-gray-900 mt-6">{dict.modal.assumptionsTitle}</h3>
           
-          <p id="rates-modal-assumptions-intro">The rates shown are a national index average published by a third party, not a quote for your loan. For the estimated monthly payment, we assumed:</p>
+          <p id="rates-modal-assumptions-intro">{dict.modal.assumptionsIntro}</p>
           
           <ul class="list-disc pl-6 space-y-2">
-            <li id="rates-modal-assumption-1">You're buying a single-family home that's your primary residence.</li>
-            <li id="rates-modal-assumption-2">Closing costs will be paid up front, not rolled into the loan.</li>
-            <li id="rates-modal-assumption-3">Your debt-to-income ratio is less than 43%.</li>
-            <li id="rates-modal-assumption-4">Your credit score is 740.</li>
-            <li id="rates-modal-assumption-5">You'll have an escrow account for payment of taxes and insurance.</li>
-            <li id="rates-modal-assumption-6">A loan amount of $350,000, or $1,100,000 for the jumbo example.</li>
+            <li id="rates-modal-assumption-1">{dict.modal.assumptions[0]}</li>
+            <li id="rates-modal-assumption-2">{dict.modal.assumptions[1]}</li>
+            <li id="rates-modal-assumption-3">{dict.modal.assumptions[2]}</li>
+            <li id="rates-modal-assumption-4">{dict.modal.assumptions[3]}</li>
+            <li id="rates-modal-assumption-5">{dict.modal.assumptions[4]}</li>
+            <li id="rates-modal-assumption-6">{dict.modal.assumptions[5]}</li>
           </ul>
         </div>
       </div>
@@ -791,7 +791,7 @@ const dict = lang === 'es' ? esRates : enRates;
         const footerTs = document.getElementById('rates-footer-ts-prefix');
         if (footerTs && data.timestamp) {
           const d = new Date(data.timestamp);
-          const formatted = d.toLocaleString('en-US', { timeZone: 'UTC', hour: '2-digit', minute: '2-digit', hour12: true, month: 'long', day: 'numeric', year: 'numeric' }) + ' UTC';
+          const formatted = d.toLocaleString(new URLSearchParams(window.location.search).get('lang') === 'es' ? 'es-MX' : 'en-US', { timeZone: 'UTC', hour: '2-digit', minute: '2-digit', hour12: true, month: 'long', day: 'numeric', year: 'numeric' }) + ' UTC';
           const prefix = (window.__dictRates && window.__dictRates.grid && window.__dictRates.grid.footer && window.__dictRates.grid.footer.timestampPrefix) || 'Rates are current as of';
           footerTs.textContent = `${prefix} ${formatted}`;
         }

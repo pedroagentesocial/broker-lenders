@@ -36,5 +36,39 @@
     "title": "Avanza con un préstamo Jumbo",
     "getStarted": "Comenzar",
     "callNow": "Llamar (385) 308-0273"
+  },
+  "faq": {
+    "title": "Preguntas frecuentes sobre préstamos jumbo",
+    "subtitle": "Orientación para financiar propiedades de alto valor.",
+    "items": [
+      {
+        "q": "¿Qué es un préstamo jumbo?",
+        "a": "Un préstamo jumbo pasa del límite de préstamo conforme que fija la FHFA. Sirve para comprar casas de alto valor que necesitan un préstamo mayor que el límite convencional."
+      },
+      {
+        "q": "¿Cuánto pago inicial se requiere?",
+        "a": "El pago inicial suele ir del 10% al 20% o más, según tu perfil, el tipo de propiedad y el monto del préstamo."
+      },
+      {
+        "q": "¿Qué puntaje de crédito necesito?",
+        "a": "Los préstamos jumbo suelen pedir buen crédito, normalmente de 700 o más, aunque algunos programas aceptan menos si hay otros factores a tu favor."
+      },
+      {
+        "q": "¿Se requieren reservas?",
+        "a": "Sí. Los programas jumbo suelen pedir varios meses de reservas (dinero disponible después del cierre) para fortalecer tu solicitud."
+      },
+      {
+        "q": "¿Los préstamos jumbo sirven para una segunda casa o una inversión?",
+        "a": "Muchos programas jumbo permiten comprar una residencia principal, una segunda casa o una propiedad de inversión, con requisitos más estrictos si no vas a vivir ahí."
+      },
+      {
+        "q": "¿El avalúo es distinto en un préstamo jumbo?",
+        "a": "Se pide un avalúo muy completo. Algunos prestamistas exigen dos en ciertas propiedades o rangos de precio."
+      },
+      {
+        "q": "¿Tasa fija o ARM en un préstamo jumbo?",
+        "a": "Hay de las dos. Las ARM pueden empezar con una tasa más baja. La mejor opción depende de tus planes y de cuánto riesgo quieras asumir."
+      }
+    ]
   }
 }

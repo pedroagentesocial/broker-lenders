@@ -35,5 +35,43 @@
     "title": "Achieve your homeownership goals with an FHA loan",
     "getStarted": "Get started",
     "callNow": "Call (385) 308-0273"
+  },
+  "faq": {
+    "title": "FAQs about FHA loans",
+    "subtitle": "Everything you need to know about FHA loans",
+    "items": [
+      {
+        "q": "What is an FHA loan?",
+        "a": "An FHA loan is a mortgage insured by the Federal Housing Administration. It allows borrowers to purchase a home with as little as 3.5% down payment and more flexible credit requirements than conventional loans."
+      },
+      {
+        "q": "Who qualifies for an FHA loan?",
+        "a": "FHA loans are available to first-time homebuyers and repeat buyers. You'll need a credit score of at least 580 for 3.5% down payment, or 500-579 for 10% down payment. You must also have steady employment and sufficient income to afford the mortgage payments."
+      },
+      {
+        "q": "What are the benefits of an FHA loan?",
+        "a": "Benefits include lower down payment requirements (as low as 3.5%), more lenient credit score requirements, competitive interest rates, and the ability to use gift funds for your down payment. FHA loans also allow higher debt-to-income ratios compared to conventional loans."
+      },
+      {
+        "q": "How much can I borrow with an FHA loan?",
+        "a": "FHA loan limits vary by county and property type. In 2027, the limit for a one-unit home runs from $556,010 in lower-cost counties to $1,283,100 in the most expensive ones, and it is higher in Alaska and Hawaii. Your actual loan amount will also depend on your income, debts, and credit profile."
+      },
+      {
+        "q": "What documents do I need for an FHA loan?",
+        "a": "You'll typically need: recent pay stubs, W-2 forms from the past 2 years, tax returns from the past 2 years, bank statements, employment verification, and identification. Additional documents may be required based on your specific situation."
+      },
+      {
+        "q": "Can I refinance an FHA loan?",
+        "a": "Yes, FHA loans can be refinanced. You can use an FHA Streamline Refinance to lower your rate with minimal documentation, or refinance to a conventional loan if you have sufficient equity. Streamline refinances don't require an appraisal in most cases."
+      },
+      {
+        "q": "What is mortgage insurance for FHA loans?",
+        "a": "FHA loans require an upfront mortgage insurance premium (1.75% of the base loan amount) and an annual premium. The annual premium runs from 0.15% to 0.75% depending on the loan amount, term, and down payment; on a 30-year loan with 3.5% down it is typically 0.55%. The upfront premium can be financed into the loan, while the annual premium is paid monthly with your mortgage payment."
+      },
+      {
+        "q": "How long does the FHA loan process take?",
+        "a": "The typical FHA loan process takes 30-45 days from application to closing. This can vary based on factors like appraisal timing, documentation completeness, and current market conditions. Working with an experienced FHA lender can help expedite the process."
+      }
+    ]
   }
 }

@@ -35,5 +35,39 @@
     "title": "Start your journey as a first-time homebuyer",
     "getStarted": "Get started",
     "callNow": "Call (385) 308-0273"
+  },
+  "faq": {
+    "title": "FAQs for First-Time Homebuyers",
+    "subtitle": "Clear guidance for your first purchase.",
+    "items": [
+      {
+        "q": "Who qualifies as a first-time homebuyer?",
+        "a": "Typically someone who hasn’t owned a home in the past three years. Some programs have additional criteria."
+      },
+      {
+        "q": "What down payment options exist?",
+        "a": "Programs may offer low or 0% down depending on eligibility (e.g., FHA 3.5%, VA 0%, USDA 0%)."
+      },
+      {
+        "q": "Are there assistance programs?",
+        "a": "Yes. Local, state, and national grants or DPA programs can help with down payment and closing costs."
+      },
+      {
+        "q": "What credit score do I need?",
+        "a": "Minimum scores vary by program. We’ll guide you to the best fit and help with improvement plans if needed."
+      },
+      {
+        "q": "What are closing costs?",
+        "a": "Typical costs include lender fees, appraisal, title, escrow, and prepaids. We provide a transparent estimate upfront."
+      },
+      {
+        "q": "Should I get pre-approved?",
+        "a": "Absolutely. Pre-approval clarifies budget, strengthens offers, and speeds up closing once you find a home."
+      },
+      {
+        "q": "Can I use gift funds?",
+        "a": "Often yes, depending on the program. We’ll help document properly for underwriting."
+      }
+    ]
   }
 }

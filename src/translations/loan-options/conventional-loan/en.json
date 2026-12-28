@@ -45,5 +45,42 @@
     },
     "getStarted": "Get started",
     "callNow": "Call (385) 308-0273"
+  },
+  "faq": {
+    "title": "FAQs about Conventional loans",
+    "subtitle": "Answers to common questions about conventional financing.",
+    "items": [
+      {
+        "q": "What is a conventional loan?",
+        "a": "A conventional loan is not insured by a government agency (FHA, VA, USDA). It typically offers competitive rates and flexible terms for well-qualified borrowers."
+      },
+      {
+        "q": "How much is the minimum down payment?",
+        "a": "Down payments typically start at 3% for primary residences (first-time buyers) and 5%+, depending on occupancy, credit, and loan type."
+      },
+      {
+        "q": "Do conventional loans require PMI?",
+        "a": "Private Mortgage Insurance (PMI) is required when the down payment is less than 20%. You can ask in writing to cancel it once your balance reaches 80% of the home's original value and, if you're current on your payments, it must end on its own at 78%."
+      },
+      {
+        "q": "What credit score do I need?",
+        "a": "Most lenders look for a 620+ FICO score. Better scores generally help you qualify for lower rates and better terms."
+      },
+      {
+        "q": "Fixed vs. Adjustable (ARM): which should I choose?",
+        "a": "Fixed-rate loans keep the same rate for the life of the loan. ARMs start lower but can adjust later. The right choice depends on your timeline and risk tolerance."
+      },
+      {
+        "q": "Can I use a conventional loan for investment properties?",
+        "a": "Yes. Conventional loans can finance primary homes, second homes, and investment properties. Requirements are stricter for investment properties."
+      },
+      {
+        "q": "How long does closing take?",
+        "a": "Typical timelines are 25–35 days, depending on appraisal timing, documentation, and underwriting. We help you move efficiently."
+      }
+    ]
+  },
+  "finalCTA": {
+    "title": "Move forward with a Conventional loan"
   }
 }

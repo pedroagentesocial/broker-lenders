@@ -36,5 +36,39 @@
     "title": "Construya con confianza con un Préstamo de Construcción",
     "getStarted": "Comenzar",
     "callNow": "Llamar (385) 308-0273"
+  },
+  "faq": {
+    "title": "Preguntas frecuentes sobre préstamos de construcción",
+    "subtitle": "Construya con confianza y con un financiamiento claro, paso a paso.",
+    "items": [
+      {
+        "q": "¿Qué es un préstamo de construcción a permanente?",
+        "a": "Financia la obra y, al terminarla, se convierte en una hipoteca normal, muchas veces con un solo cierre para ahorrar costos."
+      },
+      {
+        "q": "¿Cómo se entregan los fondos?",
+        "a": "El dinero se entrega por etapas (draws) conforme avanza la obra, con inspecciones que lo verifican según las reglas del prestamista."
+      },
+      {
+        "q": "¿Necesito un contrato con el constructor?",
+        "a": "Sí. Se requiere un contrato y un presupuesto detallados, con plazos, materiales y desglose de costos."
+      },
+      {
+        "q": "¿Se requiere avalúo?",
+        "a": "Por lo general sí, con base en los planos y las especificaciones (el valor que tendrá la casa ya terminada)."
+      },
+      {
+        "q": "¿Puedo asegurar mi tasa durante la construcción?",
+        "a": "Puede haber opciones para asegurar la tasa por más tiempo. Le ayudamos a evaluar el momento y las alternativas."
+      },
+      {
+        "q": "¿Cómo funcionan los pagos de solo interés?",
+        "a": "Durante la obra, los pagos suelen ser solo de interés sobre el dinero ya entregado. Después pasan a cubrir capital e interés."
+      },
+      {
+        "q": "¿Y la reserva para imprevistos?",
+        "a": "Se puede pedir una reserva para cubrir costos inesperados y cambios en la obra."
+      }
+    ]
   }
 }

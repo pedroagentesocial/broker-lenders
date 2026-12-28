@@ -35,5 +35,39 @@
     "title": "Comience su viaje como comprador de vivienda por primera vez",
     "getStarted": "Comenzar",
     "callNow": "Llamar (385) 308-0273"
+  },
+  "faq": {
+    "title": "Preguntas frecuentes de quienes compran su primera casa",
+    "subtitle": "Orientación clara para su primera compra.",
+    "items": [
+      {
+        "q": "¿Quién califica como comprador de primera vivienda?",
+        "a": "Por lo general, quien no ha sido dueño de una casa en los últimos tres años. Algunos programas tienen otros requisitos."
+      },
+      {
+        "q": "¿Qué opciones de pago inicial existen?",
+        "a": "Hay programas con pago inicial bajo o de 0% para quienes califican (por ejemplo, FHA 3.5%, VA 0%, USDA 0%)."
+      },
+      {
+        "q": "¿Hay programas de ayuda?",
+        "a": "Sí. Hay subvenciones y programas de ayuda para el pago inicial (DPA) locales, estatales y nacionales que pueden apoyarle con el pago inicial y los costos de cierre."
+      },
+      {
+        "q": "¿Qué puntaje de crédito necesito?",
+        "a": "El puntaje mínimo varía según el programa. Le orientamos hacia el que mejor le convenga y, si hace falta, le ayudamos con un plan para mejorarlo."
+      },
+      {
+        "q": "¿Qué son los costos de cierre?",
+        "a": "Suelen incluir los cargos del prestamista, el avalúo, el título, el depósito en garantía (escrow) y los pagos por adelantado. Le damos un estimado claro desde el principio."
+      },
+      {
+        "q": "¿Me conviene obtener una preaprobación?",
+        "a": "Por supuesto. La preaprobación aclara su presupuesto, fortalece sus ofertas y agiliza el cierre cuando encuentre casa."
+      },
+      {
+        "q": "¿Puedo usar dinero regalado?",
+        "a": "Muchas veces sí, según el programa. Le ayudamos a documentarlo bien para la evaluación del préstamo."
+      }
+    ]
   }
 }

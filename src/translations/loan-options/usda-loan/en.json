@@ -36,5 +36,39 @@
     "title": "Achieve your rural homeownership dreams with a USDA loan",
     "getStarted": "Get started",
     "callButton": "Call (385) 308-0273"
+  },
+  "faq": {
+    "title": "FAQs about USDA loans",
+    "subtitle": "Zero down options for eligible rural areas.",
+    "items": [
+      {
+        "q": "What is a USDA loan?",
+        "a": "A USDA loan is a government-backed mortgage for eligible rural and suburban areas, offering 0% down payment and affordable terms for qualified borrowers."
+      },
+      {
+        "q": "Which areas are eligible?",
+        "a": "USDA publishes a map of eligible rural areas, and many small towns and suburban areas qualify. We help check your exact property address."
+      },
+      {
+        "q": "Are there income limits?",
+        "a": "Yes. Household income can't exceed 115% of the area median, adjusted for family size. Income from every adult in the household counts, even if they don't sign the loan."
+      },
+      {
+        "q": "Do USDA loans require a down payment?",
+        "a": "USDA loans typically require 0% down for eligible borrowers, making them one of the most accessible programs for qualifying areas."
+      },
+      {
+        "q": "What fees are required?",
+        "a": "USDA has a guarantee fee (often financed into the loan) and a modest annual fee included in your monthly payment, similar to mortgage insurance."
+      },
+      {
+        "q": "What credit score do I need?",
+        "a": "Scores of 640+ are common for automated approvals. Lower scores may be considered with strong compensating factors and manual underwriting."
+      },
+      {
+        "q": "How long does USDA approval take?",
+        "a": "USDA requires a final approval by the agency after lender underwriting. Timelines vary by state; expect a few extra days for that step."
+      }
+    ]
   }
 }

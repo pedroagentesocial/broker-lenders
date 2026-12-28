@@ -36,5 +36,39 @@
     "title": "Logre sus sueños de propiedad de vivienda rural con un préstamo USDA",
     "getStarted": "Comenzar",
     "callButton": "Llamar (385) 308-0273"
+  },
+  "faq": {
+    "title": "Preguntas frecuentes sobre préstamos USDA",
+    "subtitle": "Opciones sin pago inicial en zonas rurales elegibles.",
+    "items": [
+      {
+        "q": "¿Qué es un préstamo USDA?",
+        "a": "Un préstamo USDA es una hipoteca respaldada por el gobierno para zonas rurales y suburbanas elegibles, con 0% de pago inicial y condiciones accesibles para quienes califican."
+      },
+      {
+        "q": "¿Qué zonas son elegibles?",
+        "a": "El USDA publica un mapa de las zonas rurales elegibles, y muchos pueblos pequeños y zonas suburbanas califican. Le ayudamos a revisar la dirección exacta de la propiedad."
+      },
+      {
+        "q": "¿Hay límites de ingresos?",
+        "a": "Sí. Los ingresos del hogar no pueden pasar del 115% de la mediana de ingresos de la zona, según el tamaño de la familia. Cuentan los ingresos de todos los adultos del hogar, aunque no firmen el préstamo."
+      },
+      {
+        "q": "¿Los préstamos USDA requieren pago inicial?",
+        "a": "Por lo general piden 0% de pago inicial a quienes califican, lo que los hace uno de los programas más accesibles en las zonas elegibles."
+      },
+      {
+        "q": "¿Qué cuotas hay que pagar?",
+        "a": "El USDA cobra una cuota de garantía inicial (que muchas veces se incluye en el préstamo) y una cuota anual moderada que se paga dentro de la mensualidad, parecida a un seguro hipotecario."
+      },
+      {
+        "q": "¿Qué puntaje de crédito necesito?",
+        "a": "Para una aprobación automática es común tener 640 o más. Con un puntaje menor se puede considerar una evaluación manual si hay otros factores fuertes a su favor."
+      },
+      {
+        "q": "¿Cuánto tarda la aprobación del USDA?",
+        "a": "Después de la evaluación del prestamista, el USDA debe dar su aprobación final. El tiempo varía según el estado; cuente con algunos días extra para ese paso."
+      }
+    ]
   }
 }

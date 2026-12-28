@@ -31,7 +31,8 @@
     "options": {
       "years_15": "15 años",
       "years_20": "20 años",
-      "years_30": "30 años"
+      "years_30": "30 años",
+      "score_720": "720 o más"
     },
     "optional_toggle": "Opcional: Ingresa impuestos y seguro",
     "placeholders": {
@@ -123,7 +124,13 @@
       "monthly": "Mensual",
       "annual": "Anual",
       "total_cost": "Costo total"
-    }
+    },
+    "equity_after": "El capital de tu casa después de",
+    "cost_after": "Tu desglose de costos después de",
+    "years": "años",
+    "rent": "Rentar",
+    "buy": "Comprar",
+    "difference": "Diferencia"
   },
   "faqs": {
     "title": "Preguntas frecuentes de la calculadora Comprar vs Alquilar",
@@ -138,12 +145,12 @@
         "a": "Proyectamos el valor de la vivienda con una tasa de apreciación anual y restamos el saldo del préstamo en el año elegido. Esa diferencia es la equity mostrada en la gráfica."
       },
       {
-        "q": "¿Qué incluyen Monthly, Annual y Total cost?",
-        "a": "Monthly usa costos del año seleccionado prorrateados al mes (capital e interés, impuestos, mantenimiento, HOA, seguro de vivienda y PMI si aplica). Annual multiplica por 12. Total cost agrega pago inicial y closing costs en compra, y depósito de seguridad en renta."
+        "q": "¿Qué incluyen Mensual, Anual y Costo total?",
+        "a": "Mensual usa los costos del año seleccionado prorrateados al mes (capital e interés, impuestos, mantenimiento, HOA, seguro de vivienda y PMI si aplica). Anual multiplica por 12. Costo total agrega el pago inicial y los costos de cierre en la compra, y el depósito de seguridad en la renta."
       },
       {
-        "q": "¿Cómo afecta el slider de años?",
-        "a": "Actualiza la equity, el crecimiento de la renta y los costos estimados. También recalcula los modos Monthly, Annual y Total cost para el año seleccionado."
+        "q": "¿Qué cambia al mover el control de años?",
+        "a": "Actualiza el capital de la casa, el crecimiento de la renta y los costos estimados. También recalcula Mensual, Anual y Costo total para el año seleccionado."
       },
       {
         "q": "¿Cuándo aparece el PMI?",
@@ -154,5 +161,28 @@
         "a": "No. Son estimaciones orientativas. Tasas, costos y pagos cambian según momento y perfil. Úsalas como referencia y revisa opciones con Broker Lenders."
       }
     ]
+  },
+  "notes": {
+    "payment": {
+      "title": "1. Ejemplo de pago:",
+      "text": "Una tasa de interés del 6.5% (6.791% APR) corresponde al costo de 2.00 punto(s) ($7,000.00) pagados al cierre. En una hipoteca de $350,000, harías pagos mensuales de $2,212.24. El pago mensual no incluye impuestos ni primas de seguro. El monto real del pago será mayor. El pago asume una relación préstamo-valor (LTV) de 80.00%."
+    },
+    "equity": {
+      "title": "2. Ejemplo de capital:",
+      "text": "El capital que tienes en tu casa es su valor proyectado en un año determinado menos el saldo del préstamo. Por ejemplo, si das 20% de pago inicial en una compra de $250,000 con un préstamo fijo a 30 años al 6.5%, y la casa sube de valor 3.18% al año, tu capital después de 5 años sería de aproximadamente $107,878."
+    },
+    "cost": {
+      "title": "3. Desglose de costos:",
+      "text": "El costo total y el costo del primer año incluyen gastos únicos relacionados con obtener una hipoteca, entre ellos el pago inicial y los costos de cierre. En el caso de rentar, el gasto único incluye un depósito de seguridad. Estos gastos únicos no aparecen en el costo mensual ni en el costo anual después del primer año. El desglose es solo para fines de estimación. La calificación, las tasas y los pagos varían según el momento y las circunstancias de cada persona. Estimaciones de Broker Lenders."
+    }
+  },
+  "costs": {
+    "title": "Costos estimados",
+    "property_tax": "Impuestos a la propiedad",
+    "closing": "Costos de cierre",
+    "pmi": "Seguro hipotecario privado (PMI)",
+    "insurance": "Seguro de vivienda",
+    "hoa": "Cuotas de la asociación de propietarios (HOA)",
+    "maintenance": "Mantenimiento de la casa"
   }
 }

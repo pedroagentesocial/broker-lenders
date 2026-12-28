@@ -1,7 +1,7 @@
 ---
 import Layout from '../../layouts/Layout.astro';
 import WaysHelp from '../../components/WaysHelp.astro';
-import FAQSectionFirstTime from '../../components/FAQSectionFirstTime.astro';
+import LoanFAQ from '../../components/LoanFAQ.astro';
 import Contact from '../../components/Contact.astro';
 import ImportantLegal from '../../components/ImportantLegal.astro';
 import enDict from '../../translations/loan-options/first-time-loan/en.json';
@@ -171,7 +171,7 @@ const esB64 = Buffer.from(JSON.stringify(esDict)).toString('base64');
         <div>
           <img 
             src={ImgFamilyKeys.src} 
-            alt="First-time homebuyers receiving keys" 
+            alt={lang === 'es' ? 'Compradores de primera vivienda recibiendo sus llaves' : 'First-time homebuyers receiving keys'} 
             class="w-full h-96 object-cover rounded-2xl"
           />
         </div>
@@ -187,7 +187,7 @@ const esB64 = Buffer.from(JSON.stringify(esDict)).toString('base64');
         <div class="h-full">
           <img 
             src={ImgAdvisor1.src} 
-            alt="Homebuyers working with mortgage advisor" 
+            alt={lang === 'es' ? 'Compradores de casa con un asesor hipotecario' : 'Homebuyers working with mortgage advisor'} 
             class="w-full h-full object-cover rounded-2xl"
           />
         </div>
@@ -268,7 +268,7 @@ const esB64 = Buffer.from(JSON.stringify(esDict)).toString('base64');
         <div>
           <img 
             src={ImgFamilyLiving.src} 
-            alt="Happy first-time homebuyer family" 
+            alt={lang === 'es' ? 'Familia feliz con su primera casa' : 'Happy first-time homebuyer family'} 
             class="w-full h-96 object-cover rounded-2xl"
           />
         </div>
@@ -280,7 +280,7 @@ const esB64 = Buffer.from(JSON.stringify(esDict)).toString('base64');
   <WaysHelp />
 
   <!-- FAQ Section -->
-  <FAQSectionFirstTime />
+  <LoanFAQ faq={dict.faq} />
 
   <!-- Contact Section -->
   <Contact lang={lang} />

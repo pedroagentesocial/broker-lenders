@@ -32,6 +32,11 @@
     "buttons": {
       "calculate": "Calculate",
       "legal_disclosures": "Legal disclosures"
+    },
+    "tooltips": {
+      "current_mortgage_balance": "Example: $250,000 - Enter the remaining balance on your current mortgage",
+      "years_left": "Example: 25 years - How many years are remaining on your current mortgage",
+      "current_home_value": "Example: $350,000 - Current estimated market value of your home"
     }
   },
   "howToUse": {
@@ -104,6 +109,18 @@
       "q5": {
         "title": "Is refinancing better than making extra payments?",
         "body": "It depends on your rate, term, and goals. Refinancing can lower your rate or shorten your term, while extra payments directly reduce your principal. Compare scenarios to determine the best option."
+      },
+      "q6": {
+        "title": "Are there tax implications to paying off my mortgage early?",
+        "body": "Paying off your mortgage early means less mortgage interest to deduct on your taxes. However, the tax deduction is typically worth less than the interest you save by paying off the loan early, especially with current tax law changes."
+      },
+      "q7": {
+        "title": "What's the best strategy for paying off my mortgage early?",
+        "body": "The best strategy depends on your situation. Options include making bi-weekly payments, adding extra to your monthly payment, applying windfalls like bonuses or tax refunds, or refinancing to a shorter term. Start with what fits your budget and goals."
+      },
+      "q8": {
+        "title": "When should I avoid making extra mortgage payments?",
+        "body": "Avoid extra payments if you have high-interest debt (credit cards), lack an emergency fund, aren't maximizing employer 401(k) matching, or have a very low mortgage rate where investing might yield better returns."
       }
     }
   },
@@ -122,6 +139,9 @@
     "paragraph2": "One point is equal to one percent of your loan amount. Payment does not include taxes and insurance. The actual payment amount will be greater. Some state and county maximum loan amount restrictions may apply. Rates shown are valid on publication date of April 18, 2024.",
     "footer": {
       "note": "¹If you didn't enter taxes and insurance amounts, an estimate of your taxes is based on the state selected. This does not include all fees."
-    }
+    },
+    "loan_type_value": "30-year Fixed-Rate Loan",
+    "points_value": "1.875 points, costs due at closing",
+    "intro": "This Broker Lenders mortgage payoff calculator is for estimation purposes only. Results do not reflect all loan programs and are subject to individual program loan limits. Qualification, rates and payments will vary based on timing and individual circumstances. This is not a commitment to lend."
   }
 }

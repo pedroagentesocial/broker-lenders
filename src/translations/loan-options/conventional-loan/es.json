@@ -45,5 +45,42 @@
     },
     "getStarted": "Comenzar",
     "callNow": "Llamar (385) 308-0273"
+  },
+  "faq": {
+    "title": "Preguntas frecuentes sobre préstamos convencionales",
+    "subtitle": "Respuestas a las dudas más comunes sobre el financiamiento convencional.",
+    "items": [
+      {
+        "q": "¿Qué es un préstamo convencional?",
+        "a": "Un préstamo convencional no está asegurado por una agencia del gobierno (FHA, VA, USDA). Suele ofrecer tasas competitivas y plazos flexibles para quienes tienen un buen perfil de crédito."
+      },
+      {
+        "q": "¿Cuál es el pago inicial mínimo?",
+        "a": "El pago inicial suele empezar en 3% para la residencia principal (compradores de primera vivienda) y en 5% o más en otros casos, según el uso de la casa, el crédito y el tipo de préstamo."
+      },
+      {
+        "q": "¿Los préstamos convencionales requieren PMI?",
+        "a": "El seguro hipotecario privado (PMI) se requiere cuando el pago inicial es menor al 20%. Puede pedir por escrito que lo cancelen cuando su saldo baje al 80% del valor original de la casa y, si está al corriente, debe terminar solo al llegar al 78%."
+      },
+      {
+        "q": "¿Qué puntaje de crédito necesito?",
+        "a": "La mayoría de los prestamistas busca un puntaje FICO de 620 o más. Con un mejor puntaje, por lo general se consiguen tasas más bajas y mejores condiciones."
+      },
+      {
+        "q": "Tasa fija o ajustable (ARM): ¿cuál me conviene?",
+        "a": "Con la tasa fija paga el mismo interés durante toda la vida del préstamo. Las ARM empiezan más bajas, pero pueden cambiar después. La mejor opción depende de sus planes y de cuánto riesgo quiera asumir."
+      },
+      {
+        "q": "¿Puedo usar un préstamo convencional para una propiedad de inversión?",
+        "a": "Sí. Los préstamos convencionales sirven para la residencia principal, una segunda casa o una propiedad de inversión. Los requisitos son más estrictos para las propiedades de inversión."
+      },
+      {
+        "q": "¿Cuánto tarda el cierre?",
+        "a": "Suele tardar de 25 a 35 días, según el avalúo, los documentos y la evaluación del préstamo. Le ayudamos a avanzar sin retrasos."
+      }
+    ]
+  },
+  "finalCTA": {
+    "title": "Avance con un préstamo convencional"
   }
 }

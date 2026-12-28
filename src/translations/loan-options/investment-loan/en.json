@@ -36,5 +36,39 @@
     "title": "Grow your portfolio with an Investment property loan",
     "getStarted": "Get started",
     "callNow": "Call (385) 308-0273"
+  },
+  "faq": {
+    "title": "FAQs about Investment property loans",
+    "subtitle": "Answers for rental and portfolio financing.",
+    "items": [
+      {
+        "q": "What is an investment property loan?",
+        "a": "Financing for properties you do not occupy as a primary residence. Terms and requirements differ from primary homes, focusing on rental income and reserves."
+      },
+      {
+        "q": "How much down payment is required?",
+        "a": "Typical down payments start at 15–20% for single-unit properties. Multi-unit and short-term rentals may require higher down payments."
+      },
+      {
+        "q": "Can I use projected rent to qualify?",
+        "a": "Yes, lenders often use market rent from the appraisal (or lease agreements) to help qualify. DSCR programs may qualify based on rental coverage ratios."
+      },
+      {
+        "q": "What are DSCR loans?",
+        "a": "Debt Service Coverage Ratio loans qualify primarily on the property’s cash flow rather than personal income. Helpful for investors with multiple properties or complex income."
+      },
+      {
+        "q": "Are reserves required?",
+        "a": "Investment loans commonly require several months of reserves after closing to strengthen the file, especially for larger portfolios."
+      },
+      {
+        "q": "Do rates differ from primary homes?",
+        "a": "Yes, investment loans typically have higher rates and pricing adjustments due to increased risk. We'll structure the best option for your goals."
+      },
+      {
+        "q": "Can I finance short-term rentals (Airbnb/VRBO)?",
+        "a": "Some programs allow short-term rentals with specific documentation and market requirements. We'll guide you through eligible options."
+      }
+    ]
   }
 }

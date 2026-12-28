@@ -1,7 +1,7 @@
 ---
 import Layout from '../../layouts/Layout.astro';
 import WaysHelp from '../../components/WaysHelp.astro';
-import FAQSectionUSDA from '../../components/FAQSectionUSDA.astro';
+import LoanFAQ from '../../components/LoanFAQ.astro';
 import Contact from '../../components/Contact.astro';
 import ImportantLegal from '../../components/ImportantLegal.astro';
 import enDict from '../../translations/loan-options/usda-loan/en.json';
@@ -170,7 +170,7 @@ const esB64 = Buffer.from(JSON.stringify(esDict)).toString('base64');
         <div>
           <img 
             src={ImgRuralFarmhouse.src} 
-            alt="Rural home" 
+            alt={lang === 'es' ? 'Casa en zona rural' : 'Rural home'} 
             class="w-full h-96 object-cover rounded-2xl"
           />
         </div>
@@ -186,7 +186,7 @@ const esB64 = Buffer.from(JSON.stringify(esDict)).toString('base64');
         <div class="h-full">
           <img 
             src={ImgAdvisor1.src} 
-            alt="Rural homebuyers with mortgage advisor" 
+            alt={lang === 'es' ? 'Compradores en zona rural con un asesor hipotecario' : 'Rural homebuyers with mortgage advisor'} 
             class="w-full h-full object-cover rounded-2xl"
           />
         </div>
@@ -265,7 +265,7 @@ const esB64 = Buffer.from(JSON.stringify(esDict)).toString('base64');
         <div>
           <img 
             src={ImgRuralFarmhouse.src} 
-            alt="Rural home" 
+            alt={lang === 'es' ? 'Casa en zona rural' : 'Rural home'} 
             class="w-full h-96 object-cover rounded-2xl"
           />
         </div>
@@ -277,7 +277,7 @@ const esB64 = Buffer.from(JSON.stringify(esDict)).toString('base64');
   <WaysHelp />
 
   <!-- FAQ Section -->
-  <FAQSectionUSDA />
+  <LoanFAQ faq={dict.faq} />
 
   <!-- Contact Section (replaces Don't wonder...) -->
   <Contact lang={lang} />

@@ -36,5 +36,39 @@
     "title": "Build confidently with a Construction loan",
     "getStarted": "Get started",
     "callNow": "Call (385) 308-0273"
+  },
+  "faq": {
+    "title": "FAQs about Construction Loans",
+    "subtitle": "Build confidently with clear financing steps.",
+    "items": [
+      {
+        "q": "What is a construction-to-permanent loan?",
+        "a": "It finances the build and then converts to a standard mortgage at completion, often with one closing to save on costs."
+      },
+      {
+        "q": "How are draws handled?",
+        "a": "Funds are disbursed in stages (draws) as work is completed, verified by inspections per lender guidelines."
+      },
+      {
+        "q": "Do I need a builder contract?",
+        "a": "Yes, a detailed contract and budget are required, including timelines, materials, and cost breakdowns."
+      },
+      {
+        "q": "Is an appraisal required?",
+        "a": "Typically yes, based on plans and specs (the 'as-completed' appraised value)."
+      },
+      {
+        "q": "Can I lock my rate during construction?",
+        "a": "Extended rate locks may be available; we’ll help evaluate timing and options."
+      },
+      {
+        "q": "How do interest-only payments work?",
+        "a": "During construction, payments are often interest-only on funds disbursed, then convert to full principal and interest."
+      },
+      {
+        "q": "What about contingency reserves?",
+        "a": "A reserve may be required to account for unforeseen costs and change orders."
+      }
+    ]
   }
 }

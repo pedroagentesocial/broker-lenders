@@ -397,10 +397,10 @@ const dict = lang === 'es' ? esDict : enDict;
 						
 						<div class="bg-gray-50 p-4 rounded-lg space-y-2">
                             <p><strong id="rc-legal-label-loan-amount" data-i18n="modal.labels.loan_amount">{dict.modal.labels.loan_amount}</strong> $300,000</p>
-                            <p><strong id="rc-legal-label-loan-type" data-i18n="modal.labels.loan_type">{dict.modal.labels.loan_type}</strong> 30-year Fixed-Rate Loan</p>
+                            <p><strong id="rc-legal-label-loan-type" data-i18n="modal.labels.loan_type">{dict.modal.labels.loan_type}</strong> <span data-i18n="modal.loan_type_value">{dict.modal.loan_type_value}</span></p>
                             <p><strong id="rc-legal-label-interest-apr" data-i18n="modal.labels.interest_apr">{dict.modal.labels.interest_apr}</strong> 7.375% (7.692% APR)</p>
                             <p><strong id="rc-legal-label-monthly-payment" data-i18n="modal.labels.monthly_payment">{dict.modal.labels.monthly_payment}</strong> $2,072.03</p>
-                            <p><strong id="rc-legal-label-points" data-i18n="modal.labels.points">{dict.modal.labels.points}</strong> 1.875 points, costs due at closing</p>
+                            <p><strong id="rc-legal-label-points" data-i18n="modal.labels.points">{dict.modal.labels.points}</strong> <span data-i18n="modal.points_value">{dict.modal.points_value}</span></p>
                             <p><strong id="rc-legal-label-ltv" data-i18n="modal.labels.ltv">{dict.modal.labels.ltv}</strong> 80.00%</p>
 						</div>
 					</div>
@@ -633,6 +633,7 @@ const dict = lang === 'es' ? esDict : enDict;
 </Layout>
 
 <script>
+	import { avisoEnIdioma } from '../../lib/errores-calculadora';
 	
 	// Mortgage Calculator Logic
 	class MortgageCalculator {
@@ -954,7 +955,7 @@ const dict = lang === 'es' ? esDict : enDict;
 				const errorDiv = document.createElement('div');
 				errorDiv.id = `${fieldId}-error`;
 				errorDiv.className = 'text-red-500 text-sm mt-1 px-2';
-				errorDiv.textContent = message;
+				errorDiv.textContent = avisoEnIdioma(message);
 				
 				// Insert error message after the field's parent container
 				if (container && container.parentNode) {

@@ -62,7 +62,9 @@
     "paragraph2": "One point is equal to one percent of your loan amount. Payment does not include taxes and insurance. The actual payment amount will be greater. Some state and county maximum loan amount restrictions may apply. Rates shown are valid on publication date of April 18, 2024.",
     "footer": {
       "note": "¹If you didn't enter taxes and insurance amounts, an estimate of your taxes is based on the state selected. This does not include all fees."
-    }
+    },
+    "loan_type_value": "30-year Fixed-Rate Loan",
+    "points_value": "1.875 points, costs due at closing"
   },
   "howto": {
     "title": "How to use a refinance calculator",

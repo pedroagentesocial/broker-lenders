@@ -36,5 +36,39 @@
     "title": "Alcanza tus metas financieras con un préstamo de refinanciamiento",
     "getStarted": "Comenzar",
     "callNow": "Llamar (385) 308-0273"
+  },
+  "faq": {
+    "title": "Preguntas frecuentes sobre refinanciamiento",
+    "subtitle": "Formas inteligentes de reestructurar tu hipoteca.",
+    "items": [
+      {
+        "q": "¿Cuándo me conviene refinanciar?",
+        "a": "Cuando puedes bajar tu tasa, cambiar el plazo, quitar el PMI, consolidar deudas o cambiar de programa (por ejemplo, de FHA a convencional) para cumplir tus metas financieras."
+      },
+      {
+        "q": "¿Qué es un refinanciamiento con retiro de efectivo (cash-out)?",
+        "a": "Reemplaza tu hipoteca actual por una mayor y te da la diferencia en efectivo para mejoras en la casa, inversiones u otras necesidades."
+      },
+      {
+        "q": "¿Puedo quitar el PMI al refinanciar?",
+        "a": "Sí, si tu préstamo es del 80% del valor de la casa o menos en un refinanciamiento convencional. Depende del valor del avalúo y del capital que tengas."
+      },
+      {
+        "q": "¿Qué documentos se necesitan?",
+        "a": "Son parecidos a los de una compra: comprobantes de ingresos, revisión de crédito, avalúo (en la mayoría de los casos), estados de cuenta de la hipoteca y datos del seguro de la casa."
+      },
+      {
+        "q": "¿Cuánto tarda un refinanciamiento?",
+        "a": "Suele tardar de 20 a 30 días, según el avalúo y los documentos. Buscamos que el cierre sea fluido y eficiente."
+      },
+      {
+        "q": "¿FHA Streamline o refinanciamiento completo?",
+        "a": "El Streamline es un refinanciamiento FHA simplificado para bajar la tasa con pocos documentos y muchas veces sin avalúo. El completo permite cambiar de programa y cubrir metas más amplias."
+      },
+      {
+        "q": "¿Puedo cambiar de 30 a 15 años?",
+        "a": "Sí. Un plazo más corto puede ahorrarte intereses con el tiempo, aunque puede subir el pago mensual. Te mostramos los números de cada opción para que elijas con confianza."
+      }
+    ]
   }
 }

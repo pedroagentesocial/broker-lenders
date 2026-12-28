@@ -35,9 +35,9 @@ const esB64 = toB64(es);
 	<div class="bg-white py-4">
 		<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 			<nav class="text-sm">
-				<a href={withLang('/')} class="text-gray-700 hover:text-gray-900">Home</a>
+				<a href={withLang('/')} class="text-gray-700 hover:text-gray-900">{lang === 'es' ? 'Inicio' : 'Home'}</a>
 				<span class="mx-2 text-gray-500">/</span>
-				<span class="text-gray-700">Calculators</span>
+				<span class="text-gray-700">{lang === 'es' ? 'Calculadoras' : 'Calculators'}</span>
 			</nav>
 		</div>
 	</div>

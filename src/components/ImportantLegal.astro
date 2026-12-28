@@ -3,15 +3,14 @@ import i18nEn from '../translations/important-legal/en.json';
 import i18nEs from '../translations/important-legal/es.json';
 import en from '../translations/important-legal/en.json';
 import es from '../translations/important-legal/es.json';
-const enB64 = Buffer.from(JSON.stringify(en)).toString('base64');
-const esB64 = Buffer.from(JSON.stringify(es)).toString('base64');
 // El año y la fecha de revisión salen del build: estaban congelados en 2024.
 const currentYear = new Date().getFullYear();
-const reviewedOn = new Intl.DateTimeFormat('en-US', {
-  year: 'numeric',
-  month: 'long',
-  timeZone: 'UTC',
-}).format(new Date());
+const mesRevision = (locale: string) =>
+  new Intl.DateTimeFormat(locale, { year: 'numeric', month: 'long', timeZone: 'UTC' }).format(new Date());
+const reviewedEn = mesRevision('en-US');
+const reviewedEs = mesRevision('es-MX');
+const enB64 = Buffer.from(JSON.stringify({ ...en, reviewed_on: reviewedEn })).toString('base64');
+const esB64 = Buffer.from(JSON.stringify({ ...es, reviewed_on: reviewedEs })).toString('base64');
 // Texto de cada `data-i18n` en el idioma de la página desde el servidor (antes iba
 // fijo en inglés y lo traducía el navegador; el script de abajo sigue igual).
 const i18nLang = Astro.url.searchParams.get('lang') === 'es' ? 'es' : 'en';
@@ -78,7 +77,7 @@ const tI18n = (clave: string): string => {
           <div class="pt-2 border-t border-gray-100">
             <p class="text-xs text-gray-500">
               &copy; {currentYear} <span data-i18n="copyright_notice">{tI18n('copyright_notice')}</span>
-              <span data-i18n="last_reviewed">{tI18n('last_reviewed')}</span> {reviewedOn}
+              <span data-i18n="last_reviewed">{tI18n('last_reviewed')}</span> <span data-i18n="reviewed_on">{i18nLang === 'es' ? reviewedEs : reviewedEn}</span>
             </p>
           </div>
         </div>
