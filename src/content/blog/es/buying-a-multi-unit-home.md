@@ -3,10 +3,11 @@ title: "Comprar un dúplex, tríplex o cuádruplex para vivir ahí: el enganche,
 seoTitle: 'Comprar un dúplex o cuádruplex para vivir: enganche y renta'
 description: "Si vives en una de las unidades, una propiedad de dos a cuatro unidades se puede financiar como tu residencia principal, con 5% de enganche en un préstamo convencional aprobado por el sistema automatizado de Fannie Mae o con 3.5% en FHA. Aquí te explico cuánto enganche pide cada opción, cómo cuentan los prestamistas la renta de las otras unidades, las reservas que vas a necesitar y la prueba extra que pone FHA a las propiedades de tres y cuatro unidades."
 publishDate: 2026-11-25T16:00:00Z
+updatedDate: 2026-12-28T18:00:00Z
 category: "Comprar"
 kicker: "De 2 a 4 unidades"
 readingMinutes: 6
-keywords: "comprar dúplex para vivir, comprar cuádruplex con FHA, enganche para dúplex, propiedad de 2 a 4 unidades residencia principal, convencional 5 por ciento multifamiliar, renta para calificar dúplex, prueba de autosuficiencia FHA, límites FHA 2026 dos unidades, reservas para 2 a 4 unidades, vivir en una unidad y rentar las otras"
+keywords: "comprar dúplex para vivir, comprar cuádruplex con FHA, enganche para dúplex, propiedad de 2 a 4 unidades residencia principal, convencional 5 por ciento multifamiliar, renta para calificar dúplex, prueba de autosuficiencia FHA, límites FHA 2027 dos unidades, reservas para 2 a 4 unidades, vivir en una unidad y rentar las otras"
 sources:
   - label: "Fannie Mae — Matriz de elegibilidad (5 de agosto de 2026, en inglés)"
     url: "https://singlefamily.fanniemae.com/media/20786/display"
@@ -16,8 +17,8 @@ sources:
     url: "https://selling-guide.fanniemae.com/sel/b3-4.1-01/minimum-reserve-requirements"
   - label: "HUD — Manual de vivienda unifamiliar FHA 4000.1 (revisado el 12 de agosto de 2026)"
     url: "https://www.hud.gov/sites/default/files/Housing/documents/40001-hsgh-Update-18.pdf"
-  - label: "HUD — FHA anuncia los límites de préstamo de 2026"
-    url: "https://www.hud.gov/news/hud-no-25-145"
+  - label: "HUD — FHA anuncia los límites de préstamo de 2027"
+    url: "https://www.hud.gov/news/hud-no-26-103"
 ---
 
 Vivir en una unidad y rentar las demás es una de las formas más viejas de comprar una casa que de otro modo no podrías pagar. Los prestamistas no lo tratan como comprar una propiedad de renta. Mientras vayas a vivir ahí, una propiedad de dos a cuatro unidades se puede financiar como tu **residencia principal**, con mucho menos enganche que una inversión, y la renta de las otras unidades te puede ayudar a calificar.
@@ -38,16 +39,16 @@ Vivir en una unidad y rentar las demás es una de las formas más viejas de comp
 
 Un préstamo de saldo alto es un préstamo convencional que pasa el límite normal pero queda dentro del límite más alto de un condado caro. Si te fueras a mudar y rentar todas las unidades, es una propiedad de inversión, y el mínimo convencional sube a 25% de enganche en dos a cuatro unidades.
 
-FHA también tiene límites más altos para edificios más grandes. Para 2026, su piso y su techo según el número de unidades son:
+FHA también tiene límites más altos para edificios más grandes. Para 2027, su piso y su techo según el número de unidades son:
 
 <figure class="bl-fig">
-  <p class="bl-fig-title">Límites de préstamo FHA para 2026, por número de unidades</p>
+  <p class="bl-fig-title">Límites de préstamo FHA para 2027, por número de unidades</p>
   <p class="bl-fig-sub">El piso aplica en los condados más baratos y el techo en los más caros. El límite de tu condado puede estar en cualquier punto entre los dos.</p>
   <div class="bl-bars">
-    <div class="bl-bar"><div class="bl-bar-label">Una unidad <small>techo $1,249,125</small></div><div class="bl-bar-track"><div class="bl-bar-fill" style="--w:52%;--c:#9ca3af">piso $541,287</div></div></div>
-    <div class="bl-bar"><div class="bl-bar-label">Dos unidades <small>techo $1,599,375</small></div><div class="bl-bar-track"><div class="bl-bar-fill" style="--w:67%;--c:#374151">piso $693,050</div></div></div>
-    <div class="bl-bar"><div class="bl-bar-label">Tres unidades <small>techo $1,933,200</small></div><div class="bl-bar-track"><div class="bl-bar-fill" style="--w:80%;--c:#374151">piso $837,700</div></div></div>
-    <div class="bl-bar"><div class="bl-bar-label">Cuatro unidades <small>techo $2,402,625</small></div><div class="bl-bar-track"><div class="bl-bar-fill" style="--w:100%;--c:#111827">piso $1,041,125</div></div></div>
+    <div class="bl-bar"><div class="bl-bar-label">Una unidad <small>techo $1,283,100</small></div><div class="bl-bar-track"><div class="bl-bar-fill" style="--w:52%;--c:#9ca3af">piso $556,010</div></div></div>
+    <div class="bl-bar"><div class="bl-bar-label">Dos unidades <small>techo $1,642,875</small></div><div class="bl-bar-track"><div class="bl-bar-fill" style="--w:67%;--c:#374151">piso $711,900</div></div></div>
+    <div class="bl-bar"><div class="bl-bar-label">Tres unidades <small>techo $1,985,850</small></div><div class="bl-bar-track"><div class="bl-bar-fill" style="--w:80%;--c:#374151">piso $860,525</div></div></div>
+    <div class="bl-bar"><div class="bl-bar-label">Cuatro unidades <small>techo $2,468,025</small></div><div class="bl-bar-track"><div class="bl-bar-fill" style="--w:100%;--c:#111827">piso $1,069,475</div></div></div>
   </div>
   <p class="bl-fig-note">Con FHA, por lo menos uno de los compradores tiene que mudarse dentro de 60 días después del cierre y pensar vivir ahí por lo menos un año.</p>
 </figure>

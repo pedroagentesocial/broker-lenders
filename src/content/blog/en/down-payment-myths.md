@@ -2,6 +2,7 @@
 title: "You don't need 20% down — here's what each loan actually requires"
 description: "The 20% rule costs people years of waiting for no reason. Here is the real minimum down payment on every major loan program, what the trade-off is, and where the money can legally come from."
 publishDate: 2026-08-17T13:00:00Z
+updatedDate: 2026-12-28T18:00:00Z
 category: "Buying"
 kicker: "Down payment"
 readingMinutes: 7
@@ -17,8 +18,8 @@ sources:
     url: "https://www.rd.usda.gov/programs-services/single-family-housing-programs/single-family-housing-guaranteed-loan-program"
   - label: "CFPB — What is private mortgage insurance?"
     url: "https://www.consumerfinance.gov/ask-cfpb/what-is-private-mortgage-insurance-en-122/"
-  - label: "FHFA — Conforming Loan Limit Values for 2026"
-    url: "https://www.fhfa.gov/news/news-release/fhfa-announces-conforming-loan-limit-values-for-2026"
+  - label: "FHFA — Conforming Loan Limit for 2027"
+    url: "https://www.fhfa.gov/news/news-release/fhfa-announces-conforming-loan-limit-for-2027"
 ---
 
 I have had this conversation hundreds of times. Someone tells me they're "still saving" and they've been saving for four years. I ask how much they need. They say twenty percent. Nobody ever told them where that number came from.
@@ -49,7 +50,7 @@ It came from nowhere. It is not a rule, it is not a law, and it is not what most
       <tr><td><a href="/loan-options/usda-loan">USDA</a></td><td class="bl-yes">0%</td><td>Set by lender</td><td>1% upfront + 0.35%/yr</td><td>Eligible rural area and income limits</td></tr>
       <tr><td><a href="/loan-options/conventional-loan">Conventional</a></td><td>3%</td><td>620 typical</td><td>PMI, cancellable</td><td>3% usually requires a first-time buyer or income limits</td></tr>
       <tr><td><a href="/loan-options/fha-loan">FHA</a></td><td>3.5%</td><td>580 (10% down if 500–579)</td><td>1.75% upfront + annual MIP</td><td>MIP often lasts the life of the loan</td></tr>
-      <tr><td><a href="/loan-options/jumbo-loan">Jumbo</a></td><td>10%–20%</td><td>700+ typical</td><td class="bl-yes">None</td><td>Above the 2026 conforming limit of $832,750</td></tr>
+      <tr><td><a href="/loan-options/jumbo-loan">Jumbo</a></td><td>10%–20%</td><td>700+ typical</td><td class="bl-yes">None</td><td>Above the 2027 conforming limit of $855,400</td></tr>
     </tbody>
   </table>
 </div>

@@ -1,12 +1,13 @@
 ---
 title: "Hipotecas inversas explicadas: cómo funciona un HECM, cuánto cuesta de verdad y qué pasa después con la casa"
 seoTitle: 'Hipotecas inversas: cómo funciona un HECM y cuánto cuesta'
-description: "Una hipoteca inversa les permite a los propietarios de 62 años o más convertir la plusvalía de su casa en efectivo sin pago mensual de hipoteca, pero el saldo crece y las obligaciones no desaparecen. Aquí están las reglas de HUD, el límite de 2026, el seguro inicial y anual en dólares, las formas de recibir el dinero y qué pasa con el cónyuge y los herederos."
+description: "Una hipoteca inversa les permite a los propietarios de 62 años o más convertir la plusvalía de su casa en efectivo sin pago mensual de hipoteca, pero el saldo crece y las obligaciones no desaparecen. Aquí están las reglas de HUD, el límite de 2027, el seguro inicial y anual en dólares, las formas de recibir el dinero y qué pasa con el cónyuge y los herederos."
 publishDate: 2026-11-19T15:00:00Z
+updatedDate: 2026-12-28T18:00:00Z
 category: "Opciones de préstamo"
 kicker: "Hipotecas inversas"
 readingMinutes: 7
-keywords: "hipoteca inversa explicada, HECM, home equity conversion mortgage, requisitos hipoteca inversa, costos hipoteca inversa, límite hipoteca inversa 2026, hipoteca inversa herederos, cónyuge no prestatario hipoteca inversa, hipoteca inversa Utah"
+keywords: "hipoteca inversa explicada, HECM, home equity conversion mortgage, requisitos hipoteca inversa, costos hipoteca inversa, límite hipoteca inversa 2027, hipoteca inversa herederos, cónyuge no prestatario hipoteca inversa, hipoteca inversa Utah"
 sources:
   - label: "CFPB — Hipotecas inversas"
     url: "https://www.consumerfinance.gov/consumer-tools/reverse-mortgages/"
@@ -18,8 +19,8 @@ sources:
     url: "https://www.consumerfinance.gov/ask-cfpb/when-do-i-have-to-pay-back-a-reverse-mortgage-loan-en-236/"
   - label: "CFPB — ¿Mis hijos podrán quedarse con mi casa cuando yo muera si tengo una hipoteca inversa?"
     url: "https://www.consumerfinance.gov/ask-cfpb/will-my-children-be-able-to-keep-my-home-after-i-die-if-i-have-a-reverse-mortgage-loan-en-242/"
-  - label: "HUD — FHA anuncia los límites de préstamo de 2026 (HUD No. 25-145)"
-    url: "https://www.hud.gov/news/hud-no-25-145"
+  - label: "HUD — FHA anuncia los límites de préstamo de 2027 (HUD No. 26-103)"
+    url: "https://www.hud.gov/news/hud-no-26-103"
   - label: "HUD — Mortgagee Letter 2017-12: Primas de seguro hipotecario de HECM"
     url: "https://www.hud.gov/sites/documents/17-12ml.pdf"
   - label: "HUD — Mortgagee Letter 2010-34 (definición del monto máximo de reclamo)"
@@ -49,7 +50,7 @@ El tipo más común de hipoteca inversa es el **HECM** (Home Equity Conversion M
 
 Lo que puedes pedir prestado se llama **límite principal** (principal limit). Depende de la edad del deudor más joven, de la tasa de interés y del valor de la casa, con un tope que fija FHA. A mayor edad, mayor valor de la casa y menor tasa, más alto el límite.
 
-Para los números de caso de FHA asignados en 2026, el tope es de **$1,249,125** en todo el país, contra $1,209,750 en 2025. No es lo máximo que puedes pedir. Es el valor de casa más alto que puede usar el cálculo. Una casa de $1.5 millones se calcula como si valiera $1,249,125.
+Para los números de caso de FHA asignados desde el 1 de enero de 2027, el tope es de **$1,283,100** en todo el país, contra $1,249,125 en 2026. No es lo máximo que puedes pedir. Es el valor de casa más alto que puede usar el cálculo. Una casa de $1.5 millones se calcula como si valiera $1,283,100.
 
 ## Cómo puedes recibir el dinero
 

@@ -3,6 +3,7 @@ title: "Section 184 home loans for Native American buyers: who qualifies, where 
 seoTitle: 'Section 184 loans: 2.25% down for Native American buyers'
 description: "HUD's Section 184 program guarantees home loans for enrolled members of federally recognized tribes, Alaska Natives, tribes and tribal housing entities. Here is who qualifies, where the loan can be used (including all of Utah's counties), the 2.25% minimum investment, the upfront fee that rose to 1.5% on October 1, 2026, the 2026 loan limits and how it compares with FHA."
 publishDate: 2026-12-15T14:00:00Z
+updatedDate: 2026-12-28T18:00:00Z
 category: "Loan options"
 kicker: "Section 184"
 readingMinutes: 7
@@ -66,7 +67,7 @@ This is the part most people get wrong. The rule defines the approved area as th
   </table>
 </div>
 
-Two details matter. First, the fee: HUD's Federal Register notice of September 28, 2026 raised the upfront fee from 1.00% to 1.50% for loans getting a Firm Commitment on or after October 1, 2026, and kept the annual fee at zero. Some HUD pages still say 1%, so go by the date of your Firm Commitment. Second, the limits: HUD's [February 2026 lender letter](https://www.hud.gov/sites/dfiles/PIH/documents/DLL-2026-02.pdf) bases them on the 2026 FHA limits, and the loan can go over the limit only by the amount of the financed fee. The interest rate can't be priced on your credit score, either.
+Two details matter. First, the fee: HUD's Federal Register notice of September 28, 2026 raised the upfront fee from 1.00% to 1.50% for loans getting a Firm Commitment on or after October 1, 2026, and kept the annual fee at zero. Some HUD pages still say 1%, so go by the date of your Firm Commitment. Second, the limits: HUD's [February 2026 lender letter](https://www.hud.gov/sites/dfiles/PIH/documents/DLL-2026-02.pdf) bases them on the 2026 FHA limits. As of December 28, 2026 we had not found a 2027 Section 184 list, so ask your lender for the limit in force when it orders the case number. Also, the loan can go over the limit only by the amount of the financed fee. The interest rate can't be priced on your credit score, either.
 
 ## Section 184 vs. FHA
 

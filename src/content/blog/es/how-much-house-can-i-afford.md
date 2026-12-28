@@ -14,8 +14,8 @@ sources:
     url: "https://selling-guide.fanniemae.com/sel/b3-6-02/debt-income-ratios"
   - label: "HUD — Manual de Política de Vivienda Unifamiliar FHA 4000.1"
     url: "https://www.hud.gov/hud-partners/single-family-handbook-4000-1"
-  - label: "FHFA — Límites de préstamo conforme para 2026"
-    url: "https://www.fhfa.gov/news/news-release/fhfa-announces-conforming-loan-limit-values-for-2026"
+  - label: "FHFA — Límites de préstamo conforme para 2027"
+    url: "https://www.fhfa.gov/news/news-release/fhfa-announces-conforming-loan-limit-for-2027"
   - label: "CFPB — Owning a Home: cuánto puedes pagar"
     url: "https://www.consumerfinance.gov/owning-a-home/"
 ---

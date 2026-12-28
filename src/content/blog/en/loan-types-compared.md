@@ -3,15 +3,16 @@ title: "Conventional, FHA, VA, USDA or jumbo: which loan is actually yours"
 seoTitle: 'Conventional, FHA, VA, USDA or jumbo: which loan is yours'
 description: "Five loan programs, one house, five different monthly payments. A decision map, a side-by-side comparison, and the one factor that decides it more often than anything else: how long you pay mortgage insurance."
 publishDate: 2026-09-07T13:00:00Z
+updatedDate: 2026-12-28T18:00:00Z
 category: "Loan options"
 kicker: "Program comparison"
 readingMinutes: 9
-keywords: "conventional vs FHA, VA loan, USDA loan, jumbo loan, which mortgage is best, 2026 conforming loan limit, FHA loan limits 2026, mortgage insurance duration"
+keywords: "conventional vs FHA, VA loan, USDA loan, jumbo loan, which mortgage is best, 2027 conforming loan limit, FHA loan limits 2027, mortgage insurance duration"
 sources:
-  - label: "FHFA — Conforming Loan Limit Values for 2026"
-    url: "https://www.fhfa.gov/news/news-release/fhfa-announces-conforming-loan-limit-values-for-2026"
-  - label: "HUD — FHA Announces 2026 Loan Limits"
-    url: "https://www.hud.gov/news/hud-no-25-145"
+  - label: "FHFA — Conforming Loan Limit for 2027"
+    url: "https://www.fhfa.gov/news/news-release/fhfa-announces-conforming-loan-limit-for-2027"
+  - label: "HUD — FHA Announces 2027 Loan Limits"
+    url: "https://www.hud.gov/news/hud-no-26-103"
   - label: "HUD — FHA Single Family Housing Policy Handbook 4000.1"
     url: "https://www.hud.gov/hud-partners/single-family-handbook-4000-1"
   - label: "VA.gov — VA-backed purchase loan"
@@ -57,8 +58,8 @@ The good news: choosing is mostly mechanical. Four questions, in order.
     </g>
     <g>
       <rect x="4" y="242" width="380" height="56" rx="14" fill="#f9fafb" stroke="#e5e7eb" />
-      <text x="24" y="266" font-size="13" font-weight="700" fill="#111827">4. Is the loan above $832,750?</text>
-      <text x="24" y="284" font-size="12" fill="#6b7280">The 2026 baseline conforming limit</text>
+      <text x="24" y="266" font-size="13" font-weight="700" fill="#111827">4. Is the loan above $855,400?</text>
+      <text x="24" y="284" font-size="12" fill="#6b7280">The 2027 baseline conforming limit</text>
       <line x1="384" y1="270" x2="424" y2="270" stroke="#9ca3af" stroke-width="2" marker-end="url(#bl-arrow)" />
       <rect x="432" y="248" width="222" height="44" rx="22" fill="#111827" />
       <text x="543" y="275" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">Jumbo</text>
@@ -83,10 +84,10 @@ The good news: choosing is mostly mechanical. Four questions, in order.
 
 <div class="bl-table-wrap">
   <table class="bl-table">
-    <thead><tr><th>Program</th><th>Min down</th><th>Credit</th><th>Mortgage insurance</th><th>2026 limit</th><th>Best for</th></tr></thead>
+    <thead><tr><th>Program</th><th>Min down</th><th>Credit</th><th>Mortgage insurance</th><th>2027 limit</th><th>Best for</th></tr></thead>
     <tbody>
-      <tr><td><a href="/loan-options/conventional-loan">Conventional</a></td><td>3%</td><td>620 typical</td><td>PMI, cancellable at 80% LTV</td><td>$832,750 baseline</td><td>Credit 680+ or anyone planning to build equity fast</td></tr>
-      <tr><td><a href="/loan-options/fha-loan">FHA</a></td><td>3.5%</td><td>580</td><td>1.75% upfront + 0.55%/yr, usually for the life of the loan</td><td>$541,287 floor, $1,249,125 ceiling</td><td>Lower credit, higher DTI, or a repair-heavy purchase</td></tr>
+      <tr><td><a href="/loan-options/conventional-loan">Conventional</a></td><td>3%</td><td>620 typical</td><td>PMI, cancellable at 80% LTV</td><td>$855,400 baseline</td><td>Credit 680+ or anyone planning to build equity fast</td></tr>
+      <tr><td><a href="/loan-options/fha-loan">FHA</a></td><td>3.5%</td><td>580</td><td>1.75% upfront + 0.55%/yr, usually for the life of the loan</td><td>$556,010 floor, $1,283,100 ceiling</td><td>Lower credit, higher DTI, or a repair-heavy purchase</td></tr>
       <tr><td><a href="/loan-options/va-loan">VA</a></td><td class="bl-yes">0%</td><td>Lender-set</td><td class="bl-yes">None — funding fee only</td><td>No limit with full entitlement</td><td>Anyone with eligible service. Always run it first.</td></tr>
       <tr><td><a href="/loan-options/usda-loan">USDA</a></td><td class="bl-yes">0%</td><td>Lender-set</td><td>1% upfront + 0.35%/yr</td><td>No loan limit — income limits instead</td><td>Eligible rural and semi-rural areas</td></tr>
       <tr><td><a href="/loan-options/jumbo-loan">Jumbo</a></td><td>10%–20%</td><td>700+ typical</td><td class="bl-yes">None</td><td>Above conforming</td><td>Higher-priced homes and strong reserves</td></tr>
@@ -97,11 +98,11 @@ The good news: choosing is mostly mechanical. Four questions, in order.
 Two limits worth remembering, because they move every year:
 
 <figure class="bl-fig">
-  <p class="bl-fig-title">The 2026 numbers</p>
+  <p class="bl-fig-title">The 2027 numbers</p>
   <div class="bl-stats">
-    <div class="bl-stat"><div class="bl-stat-num">$832,750</div><div class="bl-stat-label">Baseline conforming loan limit — above this you're in jumbo territory in most counties</div></div>
-    <div class="bl-stat"><div class="bl-stat-num">$1,249,125</div><div class="bl-stat-label">High-cost area ceiling, for both conforming and FHA</div></div>
-    <div class="bl-stat is-accent"><div class="bl-stat-num">$541,287</div><div class="bl-stat-label">FHA national floor — the FHA limit in a standard-cost county</div></div>
+    <div class="bl-stat"><div class="bl-stat-num">$855,400</div><div class="bl-stat-label">Baseline conforming loan limit — above this you're in jumbo territory in most counties</div></div>
+    <div class="bl-stat"><div class="bl-stat-num">$1,283,100</div><div class="bl-stat-label">High-cost area ceiling, for both conforming and FHA</div></div>
+    <div class="bl-stat is-accent"><div class="bl-stat-num">$556,010</div><div class="bl-stat-label">FHA national floor — the FHA limit in a standard-cost county</div></div>
   </div>
   <p class="bl-fig-note">Limits are set county by county. A house that's jumbo in one county is conforming an hour away.</p>
 </figure>

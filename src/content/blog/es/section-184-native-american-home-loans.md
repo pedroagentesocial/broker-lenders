@@ -3,6 +3,7 @@ title: "Préstamos Section 184 para compradores nativoamericanos: quién calific
 seoTitle: 'Préstamos Section 184: 2.25% de enganche para nativos'
 description: "El programa Section 184 de HUD garantiza préstamos de casa para miembros inscritos de tribus reconocidas por el gobierno federal, nativos de Alaska, tribus y entidades de vivienda tribales. Aquí te explico quién califica, dónde se puede usar (incluidos todos los condados de Utah), la inversión mínima de 2.25%, la cuota inicial que subió a 1.5% el 1 de octubre de 2026, los límites de 2026 y cómo se compara con FHA."
 publishDate: 2026-12-15T14:00:00Z
+updatedDate: 2026-12-28T18:00:00Z
 category: "Opciones de préstamo"
 kicker: "Section 184"
 readingMinutes: 7
@@ -66,7 +67,7 @@ Aquí es donde la mayoría se equivoca. La regla define el área aprobada como e
   </table>
 </div>
 
-Hay dos detalles importantes. Primero, la cuota: el aviso de HUD en el Federal Register del 28 de septiembre de 2026 subió la cuota inicial de 1.00% a 1.50% para los préstamos que reciban un Firm Commitment desde el 1 de octubre de 2026, y dejó la cuota anual en cero. Algunas páginas de HUD todavía dicen 1%, así que guíate por la fecha de tu Firm Commitment. Segundo, los límites: la [carta a prestamistas de febrero de 2026](https://www.hud.gov/sites/dfiles/PIH/documents/DLL-2026-02.pdf) de HUD los basa en los límites FHA de 2026, y el préstamo solo puede pasar el límite por el monto de la cuota financiada. Tampoco se puede fijar la tasa de interés según tu puntaje de crédito.
+Hay dos detalles importantes. Primero, la cuota: el aviso de HUD en el Federal Register del 28 de septiembre de 2026 subió la cuota inicial de 1.00% a 1.50% para los préstamos que reciban un Firm Commitment desde el 1 de octubre de 2026, y dejó la cuota anual en cero. Algunas páginas de HUD todavía dicen 1%, así que guíate por la fecha de tu Firm Commitment. Segundo, los límites: la [carta a prestamistas de febrero de 2026](https://www.hud.gov/sites/dfiles/PIH/documents/DLL-2026-02.pdf) de HUD los basa en los límites FHA de 2026. Al 28 de diciembre de 2026 no encontramos la lista de Section 184 para 2027, así que pídele a tu prestamista el límite vigente cuando pida el número de caso. Además, el préstamo solo puede pasar el límite por el monto de la cuota financiada. Tampoco se puede fijar la tasa de interés según tu puntaje de crédito.
 
 ## Section 184 vs. FHA
 

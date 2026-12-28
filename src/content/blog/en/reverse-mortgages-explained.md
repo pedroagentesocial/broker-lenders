@@ -1,12 +1,13 @@
 ---
 title: "Reverse mortgages, explained: how a HECM works, what it really costs, and what happens to the house later"
 seoTitle: 'Reverse mortgages explained: how a HECM works and what it costs'
-description: "A reverse mortgage lets homeowners 62 and older turn home equity into cash without a monthly mortgage payment, but the balance grows and the obligations don't go away. Here are the HUD rules, the 2026 limit, the upfront and annual insurance in dollars, the payout options, and what happens for a spouse and heirs."
+description: "A reverse mortgage lets homeowners 62 and older turn home equity into cash without a monthly mortgage payment, but the balance grows and the obligations don't go away. Here are the HUD rules, the 2027 limit, the upfront and annual insurance in dollars, the payout options, and what happens for a spouse and heirs."
 publishDate: 2026-11-19T15:00:00Z
+updatedDate: 2026-12-28T18:00:00Z
 category: "Loan options"
 kicker: "Reverse mortgages"
 readingMinutes: 7
-keywords: "reverse mortgage explained, HECM, home equity conversion mortgage, reverse mortgage requirements, reverse mortgage costs, reverse mortgage limit 2026, reverse mortgage heirs, non-borrowing spouse reverse mortgage, reverse mortgage Utah"
+keywords: "reverse mortgage explained, HECM, home equity conversion mortgage, reverse mortgage requirements, reverse mortgage costs, reverse mortgage limit 2027, reverse mortgage heirs, non-borrowing spouse reverse mortgage, reverse mortgage Utah"
 sources:
   - label: "CFPB — Reverse mortgages"
     url: "https://www.consumerfinance.gov/consumer-tools/reverse-mortgages/"
@@ -18,8 +19,8 @@ sources:
     url: "https://www.consumerfinance.gov/ask-cfpb/when-do-i-have-to-pay-back-a-reverse-mortgage-loan-en-236/"
   - label: "CFPB — Will my children be able to keep my home after I die if I have a reverse mortgage?"
     url: "https://www.consumerfinance.gov/ask-cfpb/will-my-children-be-able-to-keep-my-home-after-i-die-if-i-have-a-reverse-mortgage-loan-en-242/"
-  - label: "HUD — FHA announces 2026 loan limits (HUD No. 25-145)"
-    url: "https://www.hud.gov/news/hud-no-25-145"
+  - label: "HUD — FHA announces 2027 loan limits (HUD No. 26-103)"
+    url: "https://www.hud.gov/news/hud-no-26-103"
   - label: "HUD — Mortgagee Letter 2017-12: HECM mortgage insurance premium rates"
     url: "https://www.hud.gov/sites/documents/17-12ml.pdf"
   - label: "HUD — Mortgagee Letter 2010-34 (definition of maximum claim amount)"
@@ -49,7 +50,7 @@ The most common type of reverse mortgage is the **HECM** (Home Equity Conversion
 
 The amount you can borrow is called the **principal limit**. It depends on the age of the youngest borrower, the interest rate and the home's value, capped at the FHA limit. Older borrowers, higher-value homes and lower rates mean a higher limit.
 
-For FHA case numbers assigned in 2026, the limit is **$1,249,125** nationwide, up from $1,209,750 in 2025. That's not the most you can borrow. It's the highest home value the calculation can use. A $1.5 million home is figured as if it were worth $1,249,125.
+For FHA case numbers assigned on or after January 1, 2027, the limit is **$1,283,100** nationwide, up from $1,249,125 in 2026. That's not the most you can borrow. It's the highest home value the calculation can use. A $1.5 million home is figured as if it were worth $1,283,100.
 
 ## How you can take the money
 

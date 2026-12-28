@@ -3,10 +3,11 @@ title: "Buying a duplex, triplex or fourplex to live in: the down payment, how t
 seoTitle: 'Buying a duplex or fourplex to live in: down payment and rent'
 description: "If you live in one unit, a two- to four-unit home can be financed as your primary residence, with 5% down on a conventional loan through Fannie Mae's automated system or 3.5% down with FHA. Here is how much down each option needs, how lenders count the rent from the other units, the reserves you'll need and the extra test FHA puts on three- and four-unit homes."
 publishDate: 2026-11-25T16:00:00Z
+updatedDate: 2026-12-28T18:00:00Z
 category: "Buying"
 kicker: "2–4 units"
 readingMinutes: 6
-keywords: "buying a duplex to live in, house hacking mortgage, fourplex FHA loan, duplex mortgage down payment, 2-4 unit primary residence, conventional 5 percent down multifamily, rental income to qualify duplex, FHA self-sufficiency test, FHA loan limits 2026 two unit, reserves for 2-4 unit"
+keywords: "buying a duplex to live in, house hacking mortgage, fourplex FHA loan, duplex mortgage down payment, 2-4 unit primary residence, conventional 5 percent down multifamily, rental income to qualify duplex, FHA self-sufficiency test, FHA loan limits 2027 two unit, reserves for 2-4 unit"
 sources:
   - label: "Fannie Mae — Eligibility Matrix (August 5, 2026)"
     url: "https://singlefamily.fanniemae.com/media/20786/display"
@@ -16,8 +17,8 @@ sources:
     url: "https://selling-guide.fanniemae.com/sel/b3-4.1-01/minimum-reserve-requirements"
   - label: "HUD — FHA Single Family Housing Policy Handbook 4000.1 (last revised August 12, 2026)"
     url: "https://www.hud.gov/sites/default/files/Housing/documents/40001-hsgh-Update-18.pdf"
-  - label: "HUD — FHA Announces 2026 Loan Limits"
-    url: "https://www.hud.gov/news/hud-no-25-145"
+  - label: "HUD — FHA Announces 2027 Loan Limits"
+    url: "https://www.hud.gov/news/hud-no-26-103"
 ---
 
 Living in one unit and renting out the others is one of the oldest ways to buy a home you couldn't otherwise afford. Lenders treat it differently from buying a rental. As long as you'll live there, a two- to four-unit property can be financed as your **primary residence**, with a far smaller down payment than an investment property, and the rent from the other units can help you qualify.
@@ -38,16 +39,16 @@ Living in one unit and renting out the others is one of the oldest ways to buy a
 
 A high-balance loan is a conventional loan above the standard limit but within the higher limit of an expensive county. If you'd move out and rent every unit instead, it's an investment property, and the conventional minimum jumps to 25% down on two to four units.
 
-FHA also has higher loan limits for bigger buildings. For 2026, its floor and ceiling by number of units are:
+FHA also has higher loan limits for bigger buildings. For 2027, its floor and ceiling by number of units are:
 
 <figure class="bl-fig">
-  <p class="bl-fig-title">FHA loan limits for 2026, by number of units</p>
+  <p class="bl-fig-title">FHA loan limits for 2027, by number of units</p>
   <p class="bl-fig-sub">The floor applies in lower-cost counties and the ceiling in the most expensive ones. Your county's limit can be anywhere in between.</p>
   <div class="bl-bars">
-    <div class="bl-bar"><div class="bl-bar-label">One unit <small>ceiling $1,249,125</small></div><div class="bl-bar-track"><div class="bl-bar-fill" style="--w:52%;--c:#9ca3af">$541,287 floor</div></div></div>
-    <div class="bl-bar"><div class="bl-bar-label">Two units <small>ceiling $1,599,375</small></div><div class="bl-bar-track"><div class="bl-bar-fill" style="--w:67%;--c:#374151">$693,050 floor</div></div></div>
-    <div class="bl-bar"><div class="bl-bar-label">Three units <small>ceiling $1,933,200</small></div><div class="bl-bar-track"><div class="bl-bar-fill" style="--w:80%;--c:#374151">$837,700 floor</div></div></div>
-    <div class="bl-bar"><div class="bl-bar-label">Four units <small>ceiling $2,402,625</small></div><div class="bl-bar-track"><div class="bl-bar-fill" style="--w:100%;--c:#111827">$1,041,125 floor</div></div></div>
+    <div class="bl-bar"><div class="bl-bar-label">One unit <small>ceiling $1,283,100</small></div><div class="bl-bar-track"><div class="bl-bar-fill" style="--w:52%;--c:#9ca3af">$556,010 floor</div></div></div>
+    <div class="bl-bar"><div class="bl-bar-label">Two units <small>ceiling $1,642,875</small></div><div class="bl-bar-track"><div class="bl-bar-fill" style="--w:67%;--c:#374151">$711,900 floor</div></div></div>
+    <div class="bl-bar"><div class="bl-bar-label">Three units <small>ceiling $1,985,850</small></div><div class="bl-bar-track"><div class="bl-bar-fill" style="--w:80%;--c:#374151">$860,525 floor</div></div></div>
+    <div class="bl-bar"><div class="bl-bar-label">Four units <small>ceiling $2,468,025</small></div><div class="bl-bar-track"><div class="bl-bar-fill" style="--w:100%;--c:#111827">$1,069,475 floor</div></div></div>
   </div>
   <p class="bl-fig-note">With FHA, at least one borrower has to move in within 60 days of closing and plan to live there for at least a year.</p>
 </figure>

@@ -3,15 +3,16 @@ title: "Convencional, FHA, VA, USDA o jumbo: cuál préstamo es realmente el tuy
 seoTitle: 'Convencional, FHA, VA, USDA o jumbo: cuál préstamo es el tuyo'
 description: "Cinco programas de préstamo, una casa, cinco pagos mensuales distintos. Un mapa de decisión, una comparación lado a lado y el factor que decide más seguido que cualquier otro: cuántos años pagas seguro hipotecario."
 publishDate: 2026-09-07T13:00:00Z
+updatedDate: 2026-12-28T18:00:00Z
 category: "Opciones de préstamo"
 kicker: "Comparación de programas"
 readingMinutes: 9
-keywords: "convencional vs FHA, préstamo VA, préstamo USDA, préstamo jumbo, qué hipoteca me conviene, límite conforme 2026, límites FHA 2026, duración del seguro hipotecario"
+keywords: "convencional vs FHA, préstamo VA, préstamo USDA, préstamo jumbo, qué hipoteca me conviene, límite conforme 2027, límites FHA 2027, duración del seguro hipotecario"
 sources:
-  - label: "FHFA — Límites de préstamo conforme para 2026"
-    url: "https://www.fhfa.gov/news/news-release/fhfa-announces-conforming-loan-limit-values-for-2026"
-  - label: "HUD — FHA anuncia los límites de préstamo 2026"
-    url: "https://www.hud.gov/news/hud-no-25-145"
+  - label: "FHFA — Límites de préstamo conforme para 2027"
+    url: "https://www.fhfa.gov/news/news-release/fhfa-announces-conforming-loan-limit-for-2027"
+  - label: "HUD — FHA anuncia los límites de préstamo 2027"
+    url: "https://www.hud.gov/news/hud-no-26-103"
   - label: "HUD — Manual de Política de Vivienda Unifamiliar FHA 4000.1"
     url: "https://www.hud.gov/hud-partners/single-family-handbook-4000-1"
   - label: "VA.gov — Préstamo de compra respaldado por VA"
@@ -57,8 +58,8 @@ La buena noticia: elegir es casi mecánico. Cuatro preguntas, en orden.
     </g>
     <g>
       <rect x="4" y="242" width="380" height="56" rx="14" fill="#f9fafb" stroke="#e5e7eb" />
-      <text x="24" y="266" font-size="13" font-weight="700" fill="#111827">4. ¿El préstamo pasa de $832,750?</text>
-      <text x="24" y="284" font-size="12" fill="#6b7280">El límite conforme base de 2026</text>
+      <text x="24" y="266" font-size="13" font-weight="700" fill="#111827">4. ¿El préstamo pasa de $855,400?</text>
+      <text x="24" y="284" font-size="12" fill="#6b7280">El límite conforme base de 2027</text>
       <line x1="384" y1="270" x2="424" y2="270" stroke="#9ca3af" stroke-width="2" marker-end="url(#bl-arrow)" />
       <rect x="432" y="248" width="222" height="44" rx="22" fill="#111827" />
       <text x="543" y="275" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">Jumbo</text>
@@ -83,10 +84,10 @@ La buena noticia: elegir es casi mecánico. Cuatro preguntas, en orden.
 
 <div class="bl-table-wrap">
   <table class="bl-table">
-    <thead><tr><th>Programa</th><th>Enganche mínimo</th><th>Crédito</th><th>Seguro hipotecario</th><th>Límite 2026</th><th>Ideal para</th></tr></thead>
+    <thead><tr><th>Programa</th><th>Enganche mínimo</th><th>Crédito</th><th>Seguro hipotecario</th><th>Límite 2027</th><th>Ideal para</th></tr></thead>
     <tbody>
-      <tr><td><a href="/loan-options/conventional-loan?lang=es">Convencional</a></td><td>3%</td><td>620 típico</td><td>PMI, cancelable al 80% de financiamiento</td><td>$832,750 base</td><td>Crédito 680+ o quien va a construir patrimonio rápido</td></tr>
-      <tr><td><a href="/loan-options/fha-loan?lang=es">FHA</a></td><td>3.5%</td><td>580</td><td>1.75% inicial + 0.55% anual, normalmente de por vida</td><td>$541,287 piso, $1,249,125 techo</td><td>Crédito más bajo, DTI alto o casa que necesita reparaciones</td></tr>
+      <tr><td><a href="/loan-options/conventional-loan?lang=es">Convencional</a></td><td>3%</td><td>620 típico</td><td>PMI, cancelable al 80% de financiamiento</td><td>$855,400 base</td><td>Crédito 680+ o quien va a construir patrimonio rápido</td></tr>
+      <tr><td><a href="/loan-options/fha-loan?lang=es">FHA</a></td><td>3.5%</td><td>580</td><td>1.75% inicial + 0.55% anual, normalmente de por vida</td><td>$556,010 piso, $1,283,100 techo</td><td>Crédito más bajo, DTI alto o casa que necesita reparaciones</td></tr>
       <tr><td><a href="/loan-options/va-loan?lang=es">VA</a></td><td class="bl-yes">0%</td><td>Lo fija el prestamista</td><td class="bl-yes">Ninguno — solo la cuota de financiamiento</td><td>Sin límite con derecho completo</td><td>Cualquiera con servicio elegible. Siempre se revisa primero.</td></tr>
       <tr><td><a href="/loan-options/usda-loan?lang=es">USDA</a></td><td class="bl-yes">0%</td><td>Lo fija el prestamista</td><td>1% inicial + 0.35% anual</td><td>Sin límite de préstamo — límites de ingreso</td><td>Zonas rurales y semirrurales elegibles</td></tr>
       <tr><td><a href="/loan-options/jumbo-loan?lang=es">Jumbo</a></td><td>10%–20%</td><td>700+ típico</td><td class="bl-yes">Ninguno</td><td>Por encima del conforme</td><td>Casas de precio alto y buenas reservas</td></tr>
@@ -97,11 +98,11 @@ La buena noticia: elegir es casi mecánico. Cuatro preguntas, en orden.
 Dos límites que vale la pena memorizar, porque cambian cada año:
 
 <figure class="bl-fig">
-  <p class="bl-fig-title">Los números de 2026</p>
+  <p class="bl-fig-title">Los números de 2027</p>
   <div class="bl-stats">
-    <div class="bl-stat"><div class="bl-stat-num">$832,750</div><div class="bl-stat-label">Límite conforme base — arriba de esto entras en territorio jumbo en casi todos los condados</div></div>
-    <div class="bl-stat"><div class="bl-stat-num">$1,249,125</div><div class="bl-stat-label">Techo en zonas de alto costo, tanto para conforme como para FHA</div></div>
-    <div class="bl-stat is-accent"><div class="bl-stat-num">$541,287</div><div class="bl-stat-label">Piso nacional de FHA — el límite FHA en un condado de costo estándar</div></div>
+    <div class="bl-stat"><div class="bl-stat-num">$855,400</div><div class="bl-stat-label">Límite conforme base — arriba de esto entras en territorio jumbo en casi todos los condados</div></div>
+    <div class="bl-stat"><div class="bl-stat-num">$1,283,100</div><div class="bl-stat-label">Techo en zonas de alto costo, tanto para conforme como para FHA</div></div>
+    <div class="bl-stat is-accent"><div class="bl-stat-num">$556,010</div><div class="bl-stat-label">Piso nacional de FHA — el límite FHA en un condado de costo estándar</div></div>
   </div>
   <p class="bl-fig-note">Los límites se fijan condado por condado. Una casa que es jumbo en un condado es conforme a una hora de distancia.</p>
 </figure>

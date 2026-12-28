@@ -3,6 +3,7 @@ title: "No necesitas 20% de enganche: esto es lo que cada préstamo pide de verd
 seoTitle: 'No necesitas 20% de enganche: lo que pide cada préstamo'
 description: "La regla del 20% le cuesta años de espera a mucha gente, sin razón. Aquí está el enganche mínimo real de cada programa, cuál es el intercambio, y de dónde puede salir legalmente ese dinero."
 publishDate: 2026-08-17T13:00:00Z
+updatedDate: 2026-12-28T18:00:00Z
 category: "Comprar"
 kicker: "Enganche"
 readingMinutes: 7
@@ -18,8 +19,8 @@ sources:
     url: "https://www.rd.usda.gov/programs-services/single-family-housing-programs/single-family-housing-guaranteed-loan-program"
   - label: "CFPB — ¿Qué es el seguro hipotecario privado (PMI)?"
     url: "https://www.consumerfinance.gov/ask-cfpb/what-is-private-mortgage-insurance-en-122/"
-  - label: "FHFA — Límites de préstamo conforme para 2026"
-    url: "https://www.fhfa.gov/news/news-release/fhfa-announces-conforming-loan-limit-values-for-2026"
+  - label: "FHFA — Límites de préstamo conforme para 2027"
+    url: "https://www.fhfa.gov/news/news-release/fhfa-announces-conforming-loan-limit-for-2027"
 ---
 
 He tenido esta conversación cientos de veces. Alguien me dice que "todavía está ahorrando" y lleva cuatro años ahorrando. Le pregunto cuánto necesita. Me dice: veinte por ciento. Nadie le explicó nunca de dónde salió ese número.
@@ -50,7 +51,7 @@ No salió de ningún lado. No es una regla, no es una ley, y no es lo que da de 
       <tr><td><a href="/loan-options/usda-loan?lang=es">USDA</a></td><td class="bl-yes">0%</td><td>Lo fija el prestamista</td><td>1% inicial + 0.35% anual</td><td>Zona rural elegible y límites de ingreso</td></tr>
       <tr><td><a href="/loan-options/conventional-loan?lang=es">Convencional</a></td><td>3%</td><td>620 típico</td><td>PMI, se puede cancelar</td><td>El 3% normalmente exige comprador primerizo o límites de ingreso</td></tr>
       <tr><td><a href="/loan-options/fha-loan?lang=es">FHA</a></td><td>3.5%</td><td>580 (10% si tienes 500–579)</td><td>1.75% inicial + MIP anual</td><td>El MIP suele durar toda la vida del préstamo</td></tr>
-      <tr><td><a href="/loan-options/jumbo-loan?lang=es">Jumbo</a></td><td>10%–20%</td><td>700+ típico</td><td class="bl-yes">Ninguno</td><td>Por encima del límite conforme 2026 de $832,750</td></tr>
+      <tr><td><a href="/loan-options/jumbo-loan?lang=es">Jumbo</a></td><td>10%–20%</td><td>700+ típico</td><td class="bl-yes">Ninguno</td><td>Por encima del límite conforme 2027 de $855,400</td></tr>
     </tbody>
   </table>
 </div>

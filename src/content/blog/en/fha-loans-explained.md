@@ -1,19 +1,20 @@
 ---
 title: "FHA loans, explained: 3.5% down, the 580 credit line, mortgage insurance in dollars and the rules nobody mentions"
 seoTitle: 'FHA loans explained: 3.5% down, 580 credit and mortgage insurance'
-description: "An FHA loan lets you buy with 3.5% down if your credit score is 580 or higher, and with 10% down between 500 and 579. Here is what the 1.75% upfront and 0.55% annual mortgage insurance cost in dollars, the 2026 loan limits, the occupancy rule, how gifts and seller credits work, and when FHA is the right loan."
+description: "An FHA loan lets you buy with 3.5% down if your credit score is 580 or higher, and with 10% down between 500 and 579. Here is what the 1.75% upfront and 0.55% annual mortgage insurance cost in dollars, the 2027 loan limits, the occupancy rule, how gifts and seller credits work, and when FHA is the right loan."
 publishDate: 2026-11-25T13:00:00Z
+updatedDate: 2026-12-28T18:00:00Z
 category: "Loan options"
 kicker: "FHA loans"
 readingMinutes: 7
-keywords: "FHA loan explained, FHA loan requirements, FHA 3.5 percent down, FHA minimum credit score 580, FHA 500 credit score 10 percent down, FHA mortgage insurance premium, FHA MIP 0.55, FHA upfront MIP 1.75, FHA loan limits 2026, FHA seller concessions 6 percent"
+keywords: "FHA loan explained, FHA loan requirements, FHA 3.5 percent down, FHA minimum credit score 580, FHA 500 credit score 10 percent down, FHA mortgage insurance premium, FHA MIP 0.55, FHA upfront MIP 1.75, FHA loan limits 2027, FHA seller concessions 6 percent"
 sources:
   - label: "HUD — FHA Single Family Housing Policy Handbook 4000.1 (last revised August 12, 2026)"
     url: "https://www.hud.gov/sites/default/files/Housing/documents/40001-hsgh-Update-18.pdf"
-  - label: "HUD — Mortgagee Letter 2025-23: 2026 Nationwide Forward Mortgage Loan Limits"
-    url: "https://www.hud.gov/sites/default/files/hudclips/documents/2025-23hsgml.pdf"
-  - label: "HUD — FHA Announces 2026 Loan Limits"
-    url: "https://www.hud.gov/news/hud-no-25-145"
+  - label: "HUD — FHA INFO 2026-29: 2027 Nationwide Mortgage Loan Limits"
+    url: "https://www.hud.gov/hud-partners/single-family-fha-info"
+  - label: "HUD — FHA Announces 2027 Loan Limits"
+    url: "https://www.hud.gov/news/hud-no-26-103"
   - label: "HUD — FHA Mortgage Limits lookup by county"
     url: "https://entp.hud.gov/idapp/html/hicostlook.cfm"
 ---
@@ -66,7 +67,7 @@ FHA charges two premiums. The **upfront premium** is 1.75% of the loan, and it c
 
 ## How big a loan FHA will insure
 
-FHA sets a maximum loan by county. For case numbers assigned in 2026, the limit for a single-family home runs from a **floor of $541,287** in lower-cost areas to a **ceiling of $1,249,125** in the most expensive ones. Homes with two to four units have higher limits. You can look up your county on HUD's FHA Mortgage Limits page.
+FHA sets a maximum loan by county. For case numbers assigned on or after January 1, 2027, the limit for a single-family home runs from a **floor of $556,010** in lower-cost areas to a **ceiling of $1,283,100** in the most expensive ones. Homes with two to four units have higher limits. In Salt Lake County it's $657,800, and in Utah County, $621,000. You can look up your county on HUD's FHA Mortgage Limits page.
 
 ## The rules that catch people off guard
 

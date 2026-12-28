@@ -1,19 +1,20 @@
 ---
 title: "Préstamos FHA, explicados: 3.5% de enganche, la línea de 580 de crédito, el seguro hipotecario en dólares y las reglas que nadie menciona"
 seoTitle: 'Préstamos FHA: 3.5% de enganche, crédito de 580 y seguro'
-description: "Un préstamo FHA te deja comprar con 3.5% de enganche si tu puntaje de crédito es de 580 o más, y con 10% si está entre 500 y 579. Aquí te explico lo que cuesta en dólares el seguro hipotecario de 1.75% inicial y 0.55% anual, los límites de 2026, la regla de ocupación, cómo funcionan los regalos y los créditos del vendedor, y cuándo FHA es el préstamo correcto."
+description: "Un préstamo FHA te deja comprar con 3.5% de enganche si tu puntaje de crédito es de 580 o más, y con 10% si está entre 500 y 579. Aquí te explico lo que cuesta en dólares el seguro hipotecario de 1.75% inicial y 0.55% anual, los límites de 2027, la regla de ocupación, cómo funcionan los regalos y los créditos del vendedor, y cuándo FHA es el préstamo correcto."
 publishDate: 2026-11-25T13:00:00Z
+updatedDate: 2026-12-28T18:00:00Z
 category: "Opciones de préstamo"
 kicker: "Préstamos FHA"
 readingMinutes: 7
-keywords: "préstamo FHA explicado, requisitos préstamo FHA, FHA 3.5 por ciento de enganche, puntaje mínimo FHA 580, FHA con 500 de crédito, seguro hipotecario FHA, MIP FHA 0.55, MIP inicial FHA 1.75, límites FHA 2026, FHA vendedor paga 6 por ciento"
+keywords: "préstamo FHA explicado, requisitos préstamo FHA, FHA 3.5 por ciento de enganche, puntaje mínimo FHA 580, FHA con 500 de crédito, seguro hipotecario FHA, MIP FHA 0.55, MIP inicial FHA 1.75, límites FHA 2027, FHA vendedor paga 6 por ciento"
 sources:
   - label: "HUD — Manual de vivienda unifamiliar FHA 4000.1 (revisado el 12 de agosto de 2026)"
     url: "https://www.hud.gov/sites/default/files/Housing/documents/40001-hsgh-Update-18.pdf"
-  - label: "HUD — Mortgagee Letter 2025-23: límites nacionales de préstamos FHA para 2026"
-    url: "https://www.hud.gov/sites/default/files/hudclips/documents/2025-23hsgml.pdf"
-  - label: "HUD — FHA anuncia los límites de préstamo de 2026"
-    url: "https://www.hud.gov/news/hud-no-25-145"
+  - label: "HUD — FHA INFO 2026-29: límites nacionales de préstamos FHA para 2027"
+    url: "https://www.hud.gov/hud-partners/single-family-fha-info"
+  - label: "HUD — FHA anuncia los límites de préstamo de 2027"
+    url: "https://www.hud.gov/news/hud-no-26-103"
   - label: "HUD — Consulta de límites FHA por condado"
     url: "https://entp.hud.gov/idapp/html/hicostlook.cfm"
 ---
@@ -66,7 +67,7 @@ FHA cobra dos primas. La **prima inicial** es de 1.75% del préstamo, y se puede
 
 ## Qué tan grande puede ser el préstamo
 
-FHA pone un préstamo máximo por condado. Para los números de caso asignados en 2026, el límite para una casa unifamiliar va de un **piso de $541,287** en las zonas más baratas a un **techo de $1,249,125** en las más caras. Las propiedades de dos a cuatro unidades tienen límites más altos. Puedes buscar tu condado en la página de límites FHA de HUD.
+FHA pone un préstamo máximo por condado. Para los números de caso asignados desde el 1 de enero de 2027, el límite para una casa unifamiliar va de un **piso de $556,010** en las zonas más baratas a un **techo de $1,283,100** en las más caras. Las propiedades de dos a cuatro unidades tienen límites más altos. En Salt Lake County es de $657,800 y en Utah County, de $621,000. Puedes buscar tu condado en la página de límites FHA de HUD.
 
 ## Las reglas que toman a la gente por sorpresa
 
