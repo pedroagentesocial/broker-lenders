@@ -1,3 +1,4 @@
+[2026-12-28T21:52:10.873Z] Tasas reales desde FRED, dato del 2026-12-23
 [2026-12-27T17:40:30.430Z] Tasas reales desde FRED, dato del 2026-12-23
 [2026-12-26T17:12:04.404Z] Tasas reales desde FRED, dato del 2026-12-23
 [2026-12-25T18:10:07.254Z] Tasas reales desde FRED, dato del 2026-12-23
