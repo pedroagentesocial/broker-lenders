@@ -45,15 +45,18 @@ const hreflangHref = hreflangPath
   ? `${origin}${hreflangPath === '/' ? '/' : hreflangPath.replace(/\/+$/, '') + '/'}`
   : '';
 const ogImageAbsolute =ogImage.startsWith('http') ? ogImage : `${origin}${ogImage}`;
+// En español las migas llevan a las páginas en español, igual que el canonical.
+const migasEs = lang === 'es' && !!hreflangPath;
+const langQuery = migasEs ? '?lang=es' : '';
 // Migas de pan. El blog y /preapproval ya traen las suyas en la página.
 const migas = /^\/(blog|preapproval)(\/|$)/.test(cleanPath)
   ? null
   : migasDePan({
       ruta: cleanPath,
-      inicio: { name: 'Home', url: `${origin}/` },
+      inicio: { name: migasEs ? 'Inicio' : 'Home', url: `${origin}/${langQuery}` },
       secciones: {
-        '/calculators': { name: 'Calculators', url: `${origin}/calculators/` },
-        '/loan-options': { name: 'Loan Options', url: `${origin}/loan-options/` },
+        '/calculators': { name: migasEs ? 'Calculadoras' : 'Calculators', url: `${origin}/calculators/${langQuery}` },
+        '/loan-options': { name: migasEs ? 'Opciones de Préstamo' : 'Loan Options', url: `${origin}/loan-options/${langQuery}` },
       },
       // Nombre corto: lo de antes de " - ", " | ", " — " o ":".
       actual: title.split(/ - | \| | — |: /)[0],

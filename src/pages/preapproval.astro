@@ -8,7 +8,7 @@ import ImportantLegal from '../components/ImportantLegal.astro';
 import enDict from '../translations/preapproval/en.json';
 import esDict from '../translations/preapproval/es.json';
 
-import { langDePagina } from '../lib/lang';
+import { langDePagina, withLang } from '../lib/lang';
 // Se arma en el servidor en el idioma de `?lang=`, para que Google reciba el
 // español ya escrito. Los scripts de la página siguen cambiando idioma sin recargar.
 export const prerender = false;
@@ -39,9 +39,9 @@ const serviceJsonLd = {
   '@context': 'https://schema.org',
   '@type': 'Service',
   '@id': `${SITE_URL}/preapproval/#service`,
-  name: 'Mortgage pre-approval',
+  name: lang === 'es' ? 'Pre-aprobación hipotecaria' : 'Mortgage pre-approval',
   serviceType: 'Mortgage Pre-Approval',
-  url: `${SITE_URL}/preapproval/`,
+  url: `${SITE_URL}${withLang('/preapproval/', lang)}`,
   provider: { '@id': `${SITE_URL}/#organization` },
   broker: { '@id': 'https://www.senordelascasas.com/about#pedro-lira' },
   areaServed: ['Utah', 'Idaho', 'Nevada', 'California', 'Texas', 'Florida', 'Colorado'].map((name) => ({ '@type': 'State', name })),
@@ -50,8 +50,8 @@ const breadcrumbJsonLd = {
   '@context': 'https://schema.org',
   '@type': 'BreadcrumbList',
   itemListElement: [
-    { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_URL}/` },
-    { '@type': 'ListItem', position: 2, name: 'Pre-approval', item: `${SITE_URL}/preapproval/` },
+    { '@type': 'ListItem', position: 1, name: lang === 'es' ? 'Inicio' : 'Home', item: `${SITE_URL}${withLang('/', lang)}` },
+    { '@type': 'ListItem', position: 2, name: lang === 'es' ? 'Pre-aprobación' : 'Pre-approval', item: `${SITE_URL}${withLang('/preapproval/', lang)}` },
   ],
 };
 ---
