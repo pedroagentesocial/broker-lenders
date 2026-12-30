@@ -11,10 +11,10 @@ interface StatConfig {
 }
 
 const stats: StatConfig[] = [
-  { id: 'closing',     value: 14,  digits: 2 },
-  { id: 'preapproval', value: 24,  digits: 2 },
-  { id: 'states',      value: 7,   digits: 1 },
-  { id: 'bilingual',   value: 100, digits: 3 },
+  { id: 'states',    value: 7,  digits: 1 },
+  { id: 'loans',     value: 9,  digits: 1 },
+  { id: 'languages', value: 2,  digits: 1 },
+  { id: 'call',      value: 15, digits: 2 },
 ];
 ---
 
@@ -65,7 +65,7 @@ const stats: StatConfig[] = [
                   class="stat-number inline-block text-right tabular-nums font-bold text-white leading-none text-5xl sm:text-6xl lg:text-7xl"
                   data-stat-target={stat.value}
                   style={`min-width: ${stat.digits}ch`}
-                >0</span>
+                >{stat.value}</span>
                 {hasSuffix && (
                   <span
                     class={`stat-suffix font-bold text-white leading-none ${isWord ? 'ml-2 text-xl sm:text-2xl' : 'text-3xl sm:text-4xl lg:text-5xl'}`}

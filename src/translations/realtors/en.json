@@ -1,6 +1,6 @@
 {
   "title": "For Realtors: A Lender That Closes Fast | Broker Lenders",
-  "metaDescription": "Partner with Broker Lenders: 14-day closings, 24h pre-approvals, bilingual support, and a free CRM. Trusted by realtors in 7 states.",
+  "metaDescription": "Partner with Broker Lenders: bilingual support in English and Spanish, fast pre-approvals and a free CRM. Licensed in 7 states.",
   "hero": {
     "eyebrow": "For Realtors",
     "rotating": [
@@ -15,7 +15,7 @@
     "secondaryCta": "Call (385) 308-0273",
     "secondaryCtaAria": "Call Broker Lenders at 385 308 0273",
     "microcopy": "No credit card required · 15-minute call · Free strategy",
-    "floatingCard": "Pre-approval ready in 24 hours",
+    "floatingCard": "Pre-approvals for your buyers",
     "imageAlt": "Real estate agent meeting with clients"
   },
   "marquee": {
@@ -63,7 +63,7 @@
       { "name": "Right loan for any situation", "bestFor": "Conventional, FHA, VA, jumbo, USDA" },
       { "name": "Bilingual end-to-end support", "bestFor": "Spanish from first call to closing" },
       { "name": "First-time buyer guidance", "bestFor": "Step-by-step, never alone" },
-      { "name": "Fast, on-time closings", "bestFor": "14-day average close" }
+      { "name": "Fast, on-time closings", "bestFor": "Clear updates from application to closing" }
     ],
     "loansFooter": "Plus refinance options, bank-statement programs, and down payment assistance.",
     "loansFooterLink": "See all programs",
@@ -73,10 +73,10 @@
       "context": "Beyond loans — the systems that help you close more deals with less effort."
     },
     "tools": [
-      { "name": "24-Hour Pre-Approvals", "description": "Get your buyers approved fast so you can win bidding wars." },
+      { "name": "Fast Pre-Approvals", "description": "Get your buyers approved fast so you can win bidding wars." },
       { "name": "Automated CRM & Follow-Up", "description": "Lead capture, SMS/email automations, and pipeline tracking — included free." },
       { "name": "Bilingual Support End-to-End", "description": "Loan officers, processors, and closers all fluent in English and Spanish." },
-      { "name": "14-Day Average Closings", "description": "End-to-end loan management built for speed and on-time closings." },
+      { "name": "Closings Without Surprises", "description": "End-to-end loan management, with updates at every step until closing." },
       { "name": "Done-For-You Marketing", "description": "Ready-to-send real estate campaigns and co-branded materials available on paid plans." },
       { "name": "Direct Line to Your Loan Officer", "description": "No call centers. Real people who know your deals and answer when you call." }
     ],
@@ -201,23 +201,9 @@
   "stats": {
     "eyebrow": "By The Numbers",
     "headline": "Built to deliver, proven to perform.",
-    "subheadline": "Real numbers from real partnerships. This is what working with Broker Lenders looks like.",
+    "subheadline": "What you can count on when you work with Broker Lenders.",
     "updatedNote": "Updated 2026",
     "cards": [
-      {
-        "label": "Average Close",
-        "descriptor": "From application to keys",
-        "suffix": "days",
-        "suffixType": "word",
-        "ariaText": "14 days average close, from application to keys"
-      },
-      {
-        "label": "Pre-Approval",
-        "descriptor": "Turnaround time",
-        "suffix": "h",
-        "suffixType": "symbol",
-        "ariaText": "24 hour pre-approval turnaround"
-      },
       {
         "label": "States Licensed",
         "descriptor": "UT · ID · NV · CA · TX · FL · CO",
@@ -226,11 +212,25 @@
         "ariaText": "Licensed in 7 states"
       },
       {
-        "label": "Bilingual Support",
+        "label": "Types of Loans",
+        "descriptor": "FHA, VA, USDA, conventional, jumbo and more",
+        "suffix": "",
+        "suffixType": "none",
+        "ariaText": "9 types of loans"
+      },
+      {
+        "label": "Languages",
         "descriptor": "English + Spanish, every step",
-        "suffix": "%",
-        "suffixType": "symbol",
-        "ariaText": "100 percent bilingual support, English plus Spanish, every step"
+        "suffix": "",
+        "suffixType": "none",
+        "ariaText": "2 languages, English and Spanish, every step"
+      },
+      {
+        "label": "Intro Call",
+        "descriptor": "No commitment",
+        "suffix": "min",
+        "suffixType": "word",
+        "ariaText": "15 minute intro call, no commitment"
       }
     ]
   },
@@ -276,7 +276,7 @@
       },
       {
         "question": "How fast can you really pre-approve a buyer?",
-        "answer": "Standard pre-approval turnaround is 24 hours from when we receive a complete application. For straightforward files, we've issued pre-approvals same-day. We'll always tell you upfront if a file needs more time — for example, self-employed buyers or unique credit situations may need 48–72 hours to structure properly."
+        "answer": "It depends on the file. We start as soon as we receive a complete application, and we'll tell you upfront how long to expect. Self-employed buyers or unique credit situations usually need more time to structure properly."
       },
       {
         "question": "I already use a CRM. Can yours integrate or replace it?",
@@ -346,9 +346,9 @@
     "ariaLabel": "Key benefits banner",
     "phrases": [
       "Close more deals",
-      "Pre-approval in 24 hours",
+      "Fast pre-approvals",
       "Bilingual support",
-      "Closings in 14 days",
+      "9 types of loans",
       "Licensed in 7 states",
       "Your preferred lender"
     ]

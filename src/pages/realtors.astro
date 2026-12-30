@@ -26,8 +26,10 @@ export const prerender = false;
 
 const lang = langDePagina(Astro);
 const dict = lang === 'es' ? es : en;
-const enB64 = Buffer.from(JSON.stringify(en)).toString('base64');
-const esB64 = Buffer.from(JSON.stringify(es)).toString('base64');
+// Los testimonios y casos de muestra siguen en el JSON, pero no se mandan al navegador.
+const sinMuestras = ({ testimonials, caseStudies, ...resto }: Record<string, unknown>) => resto;
+const enB64 = Buffer.from(JSON.stringify(sinMuestras(en))).toString('base64');
+const esB64 = Buffer.from(JSON.stringify(sinMuestras(es))).toString('base64');
 
 // JSON-LD structured data for SEO rich snippets.
 const faqJsonLd = {
