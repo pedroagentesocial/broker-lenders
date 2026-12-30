@@ -15,7 +15,7 @@ sources:
   - label: "HUD — FHA Single Family Housing Policy Handbook 4000.1"
     url: "https://www.hud.gov/hud-partners/single-family-handbook-4000-1"
   - label: "VA Lenders Handbook (Pamphlet 26-7), Chapter 4 — Credit Underwriting"
-    url: "https://www.benefits.va.gov/WARMS/pam26_7.asp"
+    url: "https://www.knowva.ebenefits.va.gov/system/templates/selfservice/va_ssnew/help/customer/locale/en-US/portal/554400000001018/topic/554400000027323/VAP26-07-Lenders-Handbook"
   - label: "CFPB — How do I get a free copy of my credit reports?"
     url: "https://www.consumerfinance.gov/ask-cfpb/how-do-i-get-a-free-copy-of-my-credit-reports-en-5/"
   - label: "CFPB — What is a credit repair company?"

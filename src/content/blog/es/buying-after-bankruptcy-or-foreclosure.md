@@ -15,7 +15,7 @@ sources:
   - label: "HUD — Manual de Política de Vivienda Unifamiliar FHA 4000.1"
     url: "https://www.hud.gov/hud-partners/single-family-handbook-4000-1"
   - label: "Manual de prestamistas VA (Pamphlet 26-7), Capítulo 4 — Evaluación de crédito"
-    url: "https://www.benefits.va.gov/WARMS/pam26_7.asp"
+    url: "https://www.knowva.ebenefits.va.gov/system/templates/selfservice/va_ssnew/help/customer/locale/en-US/portal/554400000001018/topic/554400000027323/VAP26-07-Lenders-Handbook"
   - label: "CFPB — ¿Cómo obtengo una copia gratis de mis reportes de crédito?"
     url: "https://www.consumerfinance.gov/ask-cfpb/how-do-i-get-a-free-copy-of-my-credit-reports-en-5/"
   - label: "CFPB — ¿Qué es una compañía de reparación de crédito?"

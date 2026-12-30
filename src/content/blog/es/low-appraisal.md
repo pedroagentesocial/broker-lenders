@@ -15,7 +15,7 @@ sources:
   - label: "HUD — Manual de Política de Vivienda Unifamiliar FHA 4000.1"
     url: "https://www.hud.gov/hud-partners/single-family-handbook-4000-1"
   - label: "Manual de prestamistas VA (Pamphlet 26-7), Capítulo 10 — Avalúos"
-    url: "https://www.benefits.va.gov/WARMS/pam26_7.asp"
+    url: "https://www.knowva.ebenefits.va.gov/system/templates/selfservice/va_ssnew/help/customer/locale/en-US/portal/554400000001018/topic/554400000027323/VAP26-07-Lenders-Handbook"
 ---
 
 Hiciste una oferta, te la aceptaron, y tres semanas después llega el avalúo: la casa vale $20,000 menos de lo que acordaste pagar. Se siente como si el trato se estuviera cayendo. Casi nunca es así — pero necesitas entender exactamente qué cambió, porque la diferencia es más grande de lo que parece.

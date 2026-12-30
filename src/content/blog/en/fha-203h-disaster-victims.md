@@ -15,7 +15,7 @@ sources:
   - label: "HUD — FHA Single Family Housing Policy Handbook 4000.1, section II.A.8.b (last revised 8/12/2026)"
     url: "https://www.hud.gov/sites/default/files/Housing/documents/40001-hsgh-Update-18.pdf"
   - label: "HUD — FHA INFO 2024-55, extension of the 203(h) deadline for Maui"
-    url: "https://www.hud.gov/sites/dfiles/SFH/documents/SFH_FHA_INFO_2024-55.pdf"
+    url: "https://web.archive.org/web/20250723191420/https://www.hud.gov/sites/dfiles/SFH/documents/SFH_FHA_INFO_2024-55.pdf"
 ---
 
 When a fire, flood or hurricane takes your home, the last thing you have is a down payment. Your savings may be going to a hotel, a rental and replacing everything you owned. FHA has a program built for exactly this moment, and most people who could use it have never heard of it: Section 203(h), Mortgage Insurance for Disaster Victims.

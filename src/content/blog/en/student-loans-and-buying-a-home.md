@@ -15,7 +15,7 @@ sources:
   - label: "HUD Mortgagee Letter 2021-13 — Student Loan Payment Calculation"
     url: "https://www.hud.gov/sites/dfiles/OCHCO/documents/2021-13hsgml.pdf"
   - label: "VA Lenders Handbook (Pamphlet 26-7), Chapter 4 — Credit Underwriting"
-    url: "https://www.benefits.va.gov/WARMS/pam26_7.asp"
+    url: "https://www.knowva.ebenefits.va.gov/system/templates/selfservice/va_ssnew/help/customer/locale/en-US/portal/554400000001018/topic/554400000027323/VAP26-07-Lenders-Handbook"
   - label: "Federal Student Aid — Income-Driven Repayment Plans"
     url: "https://studentaid.gov/manage-loans/repayment/plans/income-driven"
   - label: "CFPB — What is a debt-to-income ratio?"

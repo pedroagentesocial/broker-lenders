@@ -17,7 +17,7 @@ sources:
   - label: "VA.gov — Cómo pedir tu Certificado de Elegibilidad"
     url: "https://www.va.gov/housing-assistance/home-loans/how-to-request-coe/"
   - label: "Manual de prestamistas VA (Pamphlet 26-7), Capítulo 4 — Evaluación de crédito"
-    url: "https://www.benefits.va.gov/WARMS/pam26_7.asp"
+    url: "https://www.knowva.ebenefits.va.gov/system/templates/selfservice/va_ssnew/help/customer/locale/en-US/portal/554400000001018/topic/554400000027323/VAP26-07-Lenders-Handbook"
 ---
 
 Si serviste en las fuerzas armadas, un préstamo VA suele ser la hipoteca más fuerte que puedes conseguir: sin enganche en la mayoría de los casos, sin seguro hipotecario mensual y con tasas competitivas. Pero no es gratis, y los detalles deciden cuánto te ahorra de verdad.

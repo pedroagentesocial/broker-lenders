@@ -15,7 +15,7 @@ sources:
   - label: "HUD Mortgagee Letter 2021-13 — Cálculo del pago de préstamos estudiantiles"
     url: "https://www.hud.gov/sites/dfiles/OCHCO/documents/2021-13hsgml.pdf"
   - label: "Manual de prestamistas VA (Pamphlet 26-7), Capítulo 4 — Evaluación de crédito"
-    url: "https://www.benefits.va.gov/WARMS/pam26_7.asp"
+    url: "https://www.knowva.ebenefits.va.gov/system/templates/selfservice/va_ssnew/help/customer/locale/en-US/portal/554400000001018/topic/554400000027323/VAP26-07-Lenders-Handbook"
   - label: "Federal Student Aid — Planes de pago según ingresos"
     url: "https://studentaid.gov/manage-loans/repayment/plans/income-driven"
   - label: "CFPB — ¿Qué es la relación deuda-ingreso?"

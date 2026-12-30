@@ -17,7 +17,7 @@ sources:
   - label: "VA.gov — How to request a VA home loan Certificate of Eligibility"
     url: "https://www.va.gov/housing-assistance/home-loans/how-to-request-coe/"
   - label: "VA Lenders Handbook (Pamphlet 26-7), Chapter 4 — Credit Underwriting"
-    url: "https://www.benefits.va.gov/WARMS/pam26_7.asp"
+    url: "https://www.knowva.ebenefits.va.gov/system/templates/selfservice/va_ssnew/help/customer/locale/en-US/portal/554400000001018/topic/554400000027323/VAP26-07-Lenders-Handbook"
 ---
 
 If you served, a VA loan is usually the strongest mortgage you can get: no down payment required in most cases, no monthly mortgage insurance, and competitive rates. It isn't free, though, and the details decide how much it really saves you.

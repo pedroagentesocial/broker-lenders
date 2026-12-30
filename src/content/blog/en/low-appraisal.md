@@ -15,7 +15,7 @@ sources:
   - label: "HUD — FHA Single Family Housing Policy Handbook 4000.1"
     url: "https://www.hud.gov/hud-partners/single-family-handbook-4000-1"
   - label: "VA Lenders Handbook (Pamphlet 26-7), Chapter 10 — Appraisals"
-    url: "https://www.benefits.va.gov/WARMS/pam26_7.asp"
+    url: "https://www.knowva.ebenefits.va.gov/system/templates/selfservice/va_ssnew/help/customer/locale/en-US/portal/554400000001018/topic/554400000027323/VAP26-07-Lenders-Handbook"
 ---
 
 You made an offer, it was accepted, and three weeks later the appraisal arrives: the home is worth $20,000 less than you agreed to pay. It feels like the deal is dying. It usually isn't — but you need to understand exactly what changed, because the gap is bigger than it looks.

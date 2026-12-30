@@ -15,7 +15,7 @@ sources:
   - label: "HUD — Manual de Política de Vivienda Unifamiliar FHA 4000.1, sección II.A.8.b (última revisión: 12 de agosto de 2026) (en inglés)"
     url: "https://www.hud.gov/sites/default/files/Housing/documents/40001-hsgh-Update-18.pdf"
   - label: "HUD — FHA INFO 2024-55, extensión del plazo del 203(h) para Maui (en inglés)"
-    url: "https://www.hud.gov/sites/dfiles/SFH/documents/SFH_FHA_INFO_2024-55.pdf"
+    url: "https://web.archive.org/web/20250723191420/https://www.hud.gov/sites/dfiles/SFH/documents/SFH_FHA_INFO_2024-55.pdf"
 ---
 
 Cuando un incendio, una inundación o un huracán se lleva tu casa, lo último que tienes es un enganche. Tus ahorros probablemente se están yendo en hotel, renta y en reponer todo lo que tenías. FHA tiene un programa hecho justo para ese momento, y la mayoría de la gente que podría usarlo nunca ha oído de él: la Sección 203(h), Mortgage Insurance for Disaster Victims (seguro hipotecario para víctimas de desastres).
