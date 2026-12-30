@@ -4,7 +4,6 @@ import enRates from '../translations/rates/en.json';
 import esRates from '../translations/rates/es.json';
 import Contact from '../components/Contact.astro';
 import RewardsCard from '../components/RewardsCard.astro';
-import TestimonialsSection from '../components/TestimonialsSection.astro';
 import ImportantLegal from '../components/ImportantLegal.astro';
 import { langDePagina } from '../lib/lang';
 // Se arma en el servidor en el idioma de `?lang=`, para que Google reciba el
@@ -283,8 +282,6 @@ const dict = lang === 'es' ? esRates : enRates;
   <!-- RewardsCard Section -->
   <RewardsCard />
 
-  <!-- TestimonialsSection -->
-  <TestimonialsSection />
 
   <!-- FAQ Section -->
   <div class="bg-white py-16">

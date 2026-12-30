@@ -4,7 +4,6 @@ import RealtorsHero from '../components/realtors/Hero.astro';
 import LogoMarquee from '../components/realtors/LogoMarquee.astro';
 import PainPoints from '../components/realtors/PainPoints.astro';
 import Services from '../components/realtors/Services.astro';
-import ResultsCarousel from '../components/realtors/ResultsCarousel.astro';
 import StatsCounters from '../components/realtors/StatsCounters.astro';
 import Pricing from '../components/realtors/Pricing.astro';
 import MarqueeStrip from '../components/realtors/MarqueeStrip.astro';
@@ -89,16 +88,14 @@ const orgJsonLd = {
 
   <Services />
 
-  <ResultsCarousel />
-
   <StatsCounters />
 
   <Pricing />
 
   <MarqueeStrip />
 
-  {/* Testimonios de muestra (así lo dice su propio aviso): fuera hasta tener reseñas
-      reales y autorizadas. El componente sigue en components/realtors/Testimonials.astro. */}
+  {/* Testimonios y casos de éxito de muestra: fuera hasta tener reales y autorizados (Pedro, 30-dic-2026).
+      Siguen en components/realtors/Testimonials.astro y ResultsCarousel.astro. */}
 
   <FAQ />
 

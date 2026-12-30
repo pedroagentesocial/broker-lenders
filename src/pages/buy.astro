@@ -5,7 +5,6 @@ import { langDePagina } from '../lib/lang';
 // español ya escrito. Los scripts de la página siguen cambiando idioma sin recargar.
 export const prerender = false;
 import { ensureLangInUrl } from '../utils/langHandler.js';
-import TestimonialsSection from '../components/TestimonialsSection.astro';
 import ImportantLegal from '../components/ImportantLegal.astro';
 import RewardsCard from '../components/RewardsCard.astro';
 import WaysHelp from '../components/WaysHelp.astro';
@@ -399,8 +398,6 @@ const esB64 = Buffer.from(JSON.stringify(dicts.es)).toString('base64');
 	<!-- More ways we can help -->
 	<WaysHelp />
 
-	<!-- Testimonials Section -->
-	<TestimonialsSection />
 
 	<!-- Not sure what's best section -->
 	<Contact lang={lang} />
