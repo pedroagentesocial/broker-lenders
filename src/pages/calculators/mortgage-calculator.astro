@@ -154,7 +154,7 @@ const dict = lang === 'es' ? esDict : enDict;
 				<ol class="flex items-center space-x-4">
 					<li>
 						<div>
-							<a href={`/?lang=${lang}`} class="text-gray-400 hover:text-gray-500 text-sm font-medium" id="mc-breadcrumb-home" data-i18n="breadcrumb.home">
+							<a href={`/?lang=${lang}`} class="text-gray-600 hover:text-gray-800 text-sm font-medium" id="mc-breadcrumb-home" data-i18n="breadcrumb.home">
 								{dict.breadcrumb.home}
 							</a>
 						</div>
@@ -274,7 +274,7 @@ const dict = lang === 'es' ? esDict : enDict;
 								</div>
 								<!-- Select Field -->
 								<select 
-									id="loanTerm" 
+									id="loanTerm" aria-labelledby="mc-label-loan-term" 
 									name="loanTerm"
 									class="w-full px-1.5 py-1.5 bg-transparent border-0 focus:outline-none text-sm"
 								>
@@ -450,7 +450,7 @@ const dict = lang === 'es' ? esDict : enDict;
 						<span>|</span>
 						<button 
 							id="legalDisclosuresBtn"
-							class="underline hover:text-gray-700 transition-colors cursor-pointer"
+							class="text-gray-600 underline hover:text-gray-800 transition-colors cursor-pointer"
 						>
 							{dict.form.buttons.legal_disclosures}
 						</button>

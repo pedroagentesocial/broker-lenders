@@ -128,7 +128,7 @@ const dict = lang === 'es' ? esDict : enDict;
 				<ol class="flex items-center space-x-4">
 					<li>
 						<div>
-							<a href={`/?lang=${lang}`} class="text-gray-400 hover:text-gray-500 text-sm font-medium" data-i18n="breadcrumb.home">
+							<a href={`/?lang=${lang}`} class="text-gray-600 hover:text-gray-800 text-sm font-medium" data-i18n="breadcrumb.home">
 								{dict.breadcrumb.home}
 							</a>
 						</div>
@@ -265,11 +265,11 @@ const dict = lang === 'es' ? esDict : enDict;
 							<div class="bg-white p-1.5 rounded-lg">
 								<!-- Label positioned above input, aligned with placeholder text -->
 								<div class="flex justify-start px-1.5 mb-0.5">
-									<span class="text-xs font-medium text-gray-700" data-i18n="form.labels.credit_profile">{dict.form.labels.credit_profile}</span>
+									<span id="mp-label-credit-profile" class="text-xs font-medium text-gray-700" data-i18n="form.labels.credit_profile">{dict.form.labels.credit_profile}</span>
 								</div>
 								<!-- Select Field -->
 								<select 
-									id="creditProfile" 
+									id="creditProfile" aria-labelledby="mp-label-credit-profile" 
 									name="creditProfile"
 									class="w-full px-1.5 py-1.5 bg-transparent border-0 focus:outline-none text-sm credit-profile-select"
 								>
@@ -323,7 +323,7 @@ const dict = lang === 'es' ? esDict : enDict;
 						<span>|</span>
 						<button 
 							id="legalDisclosuresBtn"
-							class="underline hover:text-gray-700 transition-colors cursor-pointer"
+							class="text-gray-600 underline hover:text-gray-800 transition-colors cursor-pointer"
 						>
                             <span data-i18n="form.buttons.legal_disclosures">{dict.form.buttons.legal_disclosures}</span>
 						</button>
