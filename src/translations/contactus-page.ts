@@ -20,7 +20,7 @@ export const traduccionesContacto: Record<string, any> = {
     },
     cards: {
       phone: { title: 'Call Us', desc: 'Speak with our mortgage experts directly', hours: 'Mon-Fri: 8AM-6PM MST' },
-      email: { title: 'Email Us', desc: 'Send us your questions anytime', response: 'Response within 24 hours' },
+      email: { title: 'Email Us', desc: 'Send us your questions anytime', response: 'Response within 1 hour during business hours' },
       visit: { title: 'Visit Us', desc: 'Our office in Cottonwood Heights', hours: 'By appointment only' }
     },
     form: {
@@ -63,7 +63,7 @@ export const traduccionesContacto: Record<string, any> = {
     },
     cards: {
       phone: { title: 'Llámanos', desc: 'Habla directamente con nuestros expertos hipotecarios', hours: 'Lun-Vie: 8AM-6PM MST' },
-      email: { title: 'Envíanos un correo', desc: 'Envíanos tus preguntas en cualquier momento', response: 'Respuesta dentro de 24 horas' },
+      email: { title: 'Envíanos un correo', desc: 'Envíanos tus preguntas en cualquier momento', response: 'Respuesta en 1 hora, en horas de oficina' },
       visit: { title: 'Visítanos', desc: 'Nuestra oficina en Cottonwood Heights', hours: 'Solo con cita previa' }
     },
     form: {
