@@ -42,8 +42,6 @@ const dict = (Astro.url.searchParams.get('lang') === 'es' ? i18nEsRealtors : en)
           class="hero-stagger mb-8 flex flex-wrap items-center gap-x-3 gap-y-2 text-sm text-gray-600"
           style="--stagger:3"
         >
-          <span class="text-yellow-500 text-base tracking-wider" aria-hidden="true">★★★★★</span>
-          <span class="text-gray-300" aria-hidden="true">·</span>
           <span data-i18n="hero.trustBadgeStates">{dict.hero.trustBadgeStates}</span>
           <span class="text-gray-300" aria-hidden="true">·</span>
           <span class="font-semibold text-gray-700" data-i18n="hero.trustBadgeNmls">{dict.hero.trustBadgeNmls}</span>
