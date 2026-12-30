@@ -22,29 +22,30 @@ const tI18n = (clave: string): string => {
       <p class="text-lg text-gray-600 max-w-2xl mx-auto" data-i18n="neighborhood_description">{tI18n('neighborhood_description')}</p>
     </div>
     
+    {/* Solo datos comprobables en el sitio: estados con licencia, idiomas y páginas de /loan-options. */}
     <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
       <!-- Stat 1 -->
       <div class="text-center bg-gray-50 p-8 rounded-xl shadow-sm">
         <div class="text-5xl font-bold text-red-500 mb-2">
-          <span class="speedometer-value" data-type="percent" data-target="96">0%</span>
+          7
         </div>
-        <p class="text-gray-600" data-i18n="customer_satisfaction">{tI18n('customer_satisfaction')}</p>
+        <p class="text-gray-600" data-i18n="states_licensed">{tI18n('states_licensed')}</p>
       </div>
       
       <!-- Stat 2 -->
       <div class="text-center bg-gray-50 p-8 rounded-xl shadow-sm">
         <div class="text-5xl font-bold text-red-500 mb-2">
-          <span class="speedometer-value" data-type="thousands" data-target="400000">+0k</span>
+          2
         </div>
-        <p class="text-gray-600" data-i18n="families_helped">{tI18n('families_helped')}</p>
+        <p class="text-gray-600" data-i18n="languages">{tI18n('languages')}</p>
       </div>
       
       <!-- Stat 3 -->
       <div class="text-center bg-gray-50 p-8 rounded-xl shadow-sm">
         <div class="text-5xl font-bold text-red-500 mb-2">
-          <span class="speedometer-value" data-type="trillions" data-target="3.4">$0.0T</span>
+          9
         </div>
-        <p class="text-gray-600" data-i18n="loan_volume">{tI18n('loan_volume')}</p>
+        <p class="text-gray-600" data-i18n="loan_types">{tI18n('loan_types')}</p>
       </div>
     </div>
   </div>
@@ -127,65 +128,3 @@ const tI18n = (clave: string): string => {
   })();
 </script>
 
-<script>
-  // Easing cubic (ease-out) para efecto de velocímetro
-  const easeOutCubic = (t: number) => 1 - Math.pow(1 - t, 3);
-
-  function animateValue(el: Element, start: number, end: number, duration: number, formatter: (v: number) => string) {
-    const startTime = performance.now();
-
-    function frame(now: number) {
-      const elapsed = now - startTime;
-      const progress = Math.min(elapsed / duration, 1);
-      const eased = easeOutCubic(progress);
-      const current = start + (end - start) * eased;
-      el.textContent = formatter(current);
-      if (progress < 1) {
-        requestAnimationFrame(frame);
-      }
-    }
-
-    requestAnimationFrame(frame);
-  }
-
-  function format(type: string, value: number) {
-    switch (type) {
-      case 'percent':
-        return Math.round(value) + '%';
-      case 'thousands':
-        return '+' + Math.round(value / 1000) + 'k';
-      case 'trillions':
-        return '$' + value.toFixed(1) + 'T';
-      default:
-        return String(value);
-    }
-  }
-
-  // Iniciar animación cuando el bloque sea visible
-  document.addEventListener('DOMContentLoaded', () => {
-    const values = document.querySelectorAll('.speedometer-value');
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          const el = entry.target as HTMLElement;
-          if (el.dataset && el.dataset.animated === 'true') return; // evitar repetir
-          if (el.dataset) el.dataset.animated = 'true';
-
-          const type = el.getAttribute('data-type') || '';
-          const targetAttr = el.getAttribute('data-target') || '0';
-          const target = parseFloat(targetAttr);
-          let duration = 1200; // ms
-
-          // Ajuste de duración según tipo para sensación premium
-          if (type === 'thousands') duration = 1400;
-          if (type === 'trillions') duration = 1600;
-
-          animateValue(el, 0, target, duration, (v: number) => format(type, v));
-          observer.unobserve(el);
-        }
-      });
-    }, { threshold: 0.3 });
-
-    values.forEach((el) => observer.observe(el));
-  });
-</script>
