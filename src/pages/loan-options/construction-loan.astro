@@ -94,11 +94,12 @@ const esB64 = Buffer.from(JSON.stringify(esDict)).toString('base64');
     };
     // Este script va antes del contenido de la página: si traduce de inmediato no
     // encuentra los [data-i18n] y ?lang=es se quedaba en inglés. Esperar al DOM.
-    const __initLang = getInitialLang();
+    // El idioma se lee hasta entonces: el Layout, que va después, fija primero el de
+    // la página. Leerlo antes tomaba el guardado de otra visita y mezclaba idiomas.
     if (document.readyState === 'loading') {
-      document.addEventListener('DOMContentLoaded', () => applyTranslations(__initLang), { once: true });
+      document.addEventListener('DOMContentLoaded', () => applyTranslations(getInitialLang()), { once: true });
     } else {
-      applyTranslations(__initLang);
+      applyTranslations(getInitialLang());
     }
     document.addEventListener('click', (e) => {
       const a = e.target.closest('a[href*="?lang="]');
