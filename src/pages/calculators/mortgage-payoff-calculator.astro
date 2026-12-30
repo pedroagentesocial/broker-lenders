@@ -126,7 +126,7 @@ const dict = lang === 'es' ? esDict : enDict;
 	<section class="bg-white py-4">
 		<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 			<nav class="flex" aria-label="Breadcrumb">
-				<ol class="flex items-center space-x-4">
+				<ol class="flex flex-wrap items-center gap-x-4 gap-y-1">
 					<li>
 						<div>
 							<a href={`/?lang=${lang}`} class="text-gray-600 hover:text-gray-800 text-sm font-medium" data-i18n="breadcrumb.home">
@@ -181,7 +181,7 @@ const dict = lang === 'es' ? esDict : enDict;
 										<span class="text-white text-xs font-bold">i</span>
 									</div>
 									<!-- Tooltip -->
-									<div class="absolute bottom-full left-1/2 transform -translate-x-1/2 mb-1 px-2 py-1 bg-black text-white text-[9px] rounded opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50 w-48 text-center leading-tight">
+									<div class="absolute bottom-full left-1/2 transform -translate-x-1/2 mb-1 px-2 py-1 bg-black text-white text-[9px] rounded opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50 w-40 sm:w-48 text-center leading-tight">
 										<span data-i18n="form.tooltips.current_mortgage_balance">{dict.form.tooltips.current_mortgage_balance}</span>
 										<!-- Arrow pointing down -->
 										<div class="absolute top-full left-1/2 transform -translate-x-1/2 w-0 h-0 border-l-2 border-r-2 border-t-2 border-transparent border-t-black"></div>
@@ -212,7 +212,7 @@ const dict = lang === 'es' ? esDict : enDict;
 										<span class="text-white text-xs font-bold">i</span>
 									</div>
 									<!-- Tooltip -->
-									<div class="absolute bottom-full left-1/2 transform -translate-x-1/2 mb-1 px-2 py-1 bg-black text-white text-[9px] rounded opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50 w-48 text-center leading-tight">
+									<div class="absolute bottom-full left-1/2 transform -translate-x-1/2 mb-1 px-2 py-1 bg-black text-white text-[9px] rounded opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50 w-40 sm:w-48 text-center leading-tight">
 										<span data-i18n="form.tooltips.years_left">{dict.form.tooltips.years_left}</span>
 										<!-- Arrow pointing down -->
 										<div class="absolute top-full left-1/2 transform -translate-x-1/2 w-0 h-0 border-l-2 border-r-2 border-t-2 border-transparent border-t-black"></div>
@@ -240,7 +240,7 @@ const dict = lang === 'es' ? esDict : enDict;
 										<span class="text-white text-xs font-bold">i</span>
 									</div>
 									<!-- Tooltip -->
-									<div class="absolute bottom-full left-1/2 transform -translate-x-1/2 mb-1 px-2 py-1 bg-black text-white text-[9px] rounded opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50 w-48 text-center leading-tight">
+									<div class="absolute bottom-full left-1/2 transform -translate-x-1/2 mb-1 px-2 py-1 bg-black text-white text-[9px] rounded opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50 w-40 sm:w-48 text-center leading-tight">
 										<span data-i18n="form.tooltips.current_home_value">{dict.form.tooltips.current_home_value}</span>
 										<!-- Arrow pointing down -->
 										<div class="absolute top-full left-1/2 transform -translate-x-1/2 w-0 h-0 border-l-2 border-r-2 border-t-2 border-transparent border-t-black"></div>

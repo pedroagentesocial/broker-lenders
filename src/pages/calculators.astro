@@ -87,7 +87,7 @@ const esB64 = toB64(es);
 				</p>
         <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
 					<!-- Calculator 1 - Mortgage Calculator -->
-                    <a data-calc-link href={withLang('/calculators/mortgage-calculator')} class="bg-white p-6 rounded-xl shadow-sm cursor-pointer transition-all duration-300 hover:shadow-md hover:bg-gray-50 border-2 border-transparent hover:border-blue-600 block">
+                    <a data-calc-link href={withLang('/calculators/mortgage-calculator')} class="bg-white p-4 sm:p-6 rounded-xl shadow-sm cursor-pointer transition-all duration-300 hover:shadow-md hover:bg-gray-50 border-2 border-transparent hover:border-blue-600 block">
 						<div class="flex items-center">
 							<!-- Icon on the left -->
 							<div class="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center flex-shrink-0">
@@ -97,13 +97,13 @@ const esB64 = toB64(es);
 							</div>
 							
 							<!-- Content in the center -->
-							<div class="flex-1 ml-4 text-left">
+							<div class="flex-1 min-w-0 ml-3 sm:ml-4 text-left">
 								<h3 id="calculators-mc-title" data-i18n="mortgageCalculators.cards.mortgage.title" class="text-lg font-semibold text-gray-900 mb-1">{dict.mortgageCalculators?.cards?.mortgage?.title || 'Mortgage Calculator'}</h3>
 								<p id="calculators-mc-desc" data-i18n="mortgageCalculators.cards.mortgage.description" class="text-sm text-gray-600">{dict.mortgageCalculators?.cards?.mortgage?.description || 'Calculate your monthly mortgage payment and see how much home you can afford'}</p>
 							</div>
 							
 							<!-- Arrow positioned center-right -->
-							<div class="flex items-center justify-center ml-4">
+							<div class="hidden min-[400px]:flex items-center justify-center shrink-0 ml-2 sm:ml-4">
 								<div class="w-8 h-8 bg-gray-200 rounded-full flex items-center justify-center">
 									<svg class="w-4 h-4 text-black" fill="none" stroke="currentColor" viewBox="0 0 24 24">
 										<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
@@ -114,7 +114,7 @@ const esB64 = toB64(es);
 					</a>
 
                     <!-- Calculator 2 - Refinance Calculator -->
-                    <a data-calc-link href={withLang('/calculators/refinance-calculator')} class="bg-white p-6 rounded-xl shadow-sm cursor-pointer transition-all duration-300 hover:shadow-md hover:bg-gray-50 border-2 border-transparent hover:border-green-600 block">
+                    <a data-calc-link href={withLang('/calculators/refinance-calculator')} class="bg-white p-4 sm:p-6 rounded-xl shadow-sm cursor-pointer transition-all duration-300 hover:shadow-md hover:bg-gray-50 border-2 border-transparent hover:border-green-600 block">
 						<div class="flex items-center">
 							<!-- Icon on the left -->
 							<div class="w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center flex-shrink-0">
@@ -124,13 +124,13 @@ const esB64 = toB64(es);
 							</div>
 							
 							<!-- Content in the center -->
-							<div class="flex-1 ml-4 text-left">
+							<div class="flex-1 min-w-0 ml-3 sm:ml-4 text-left">
 								<h3 id="calculators-rc-title" data-i18n="mortgageCalculators.cards.refinance.title" class="text-lg font-semibold text-gray-900 mb-1">{dict.mortgageCalculators?.cards?.refinance?.title || 'Refinance Calculator'}</h3>
 								<p id="calculators-rc-desc" data-i18n="mortgageCalculators.cards.refinance.description" class="text-sm text-gray-600">{dict.mortgageCalculators?.cards?.refinance?.description || 'See if refinancing makes sense for you and calculate potential savings'}</p>
 							</div>
 							
 							<!-- Arrow positioned center-right -->
-							<div class="flex items-center justify-center ml-4">
+							<div class="hidden min-[400px]:flex items-center justify-center shrink-0 ml-2 sm:ml-4">
 								<div class="w-8 h-8 bg-gray-200 rounded-full flex items-center justify-center">
 									<svg class="w-4 h-4 text-black" fill="none" stroke="currentColor" viewBox="0 0 24 24">
 										<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
@@ -141,7 +141,7 @@ const esB64 = toB64(es);
 					</a>
 
 					<!-- Calculator 3 - Mortgage Payoff Calculator -->
-                    <a data-calc-link href={withLang('/calculators/mortgage-payoff-calculator')} class="bg-white p-6 rounded-xl shadow-sm cursor-pointer transition-all duration-300 hover:shadow-md hover:bg-gray-50 border-2 border-transparent hover:border-purple-600 block">
+                    <a data-calc-link href={withLang('/calculators/mortgage-payoff-calculator')} class="bg-white p-4 sm:p-6 rounded-xl shadow-sm cursor-pointer transition-all duration-300 hover:shadow-md hover:bg-gray-50 border-2 border-transparent hover:border-purple-600 block">
 						<div class="flex items-center">
 							<!-- Icon on the left -->
 							<div class="w-12 h-12 bg-purple-100 rounded-lg flex items-center justify-center flex-shrink-0">
@@ -151,13 +151,13 @@ const esB64 = toB64(es);
 							</div>
 							
 							<!-- Content in the center -->
-							<div class="flex-1 ml-4 text-left">
+							<div class="flex-1 min-w-0 ml-3 sm:ml-4 text-left">
 								<h3 id="calculators-po-title" data-i18n="mortgageCalculators.cards.payoff.title" class="text-lg font-semibold text-gray-900 mb-1">{dict.mortgageCalculators?.cards?.payoff?.title || 'Mortgage Payoff Calculator'}</h3>
 								<p id="calculators-po-desc" data-i18n="mortgageCalculators.cards.payoff.description" class="text-sm text-gray-600">{dict.mortgageCalculators?.cards?.payoff?.description || 'Calculate how much you can save by making extra payments on your mortgage'}</p>
 							</div>
 							
 							<!-- Arrow positioned center-right -->
-							<div class="flex items-center justify-center ml-4">
+							<div class="hidden min-[400px]:flex items-center justify-center shrink-0 ml-2 sm:ml-4">
 								<div class="w-8 h-8 bg-gray-200 rounded-full flex items-center justify-center">
 									<svg class="w-4 h-4 text-black" fill="none" stroke="currentColor" viewBox="0 0 24 24">
 										<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
@@ -168,18 +168,18 @@ const esB64 = toB64(es);
                 </a>
 
                     <!-- Calculator 4 - Rent vs Buy Calculator -->
-                    <a data-calc-link href={withLang('/calculators/rent-buy-calculator')} class="bg-white p-6 rounded-xl shadow-sm cursor-pointer transition-all duration-300 hover:shadow-md hover:bg-gray-50 border-2 border-transparent hover:border-orange-600 block">
+                    <a data-calc-link href={withLang('/calculators/rent-buy-calculator')} class="bg-white p-4 sm:p-6 rounded-xl shadow-sm cursor-pointer transition-all duration-300 hover:shadow-md hover:bg-gray-50 border-2 border-transparent hover:border-orange-600 block">
                         <div class="flex items-center">
                             <div class="w-12 h-12 bg-orange-100 rounded-lg flex items-center justify-center flex-shrink-0">
                                 <svg class="w-6 h-6 text-orange-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
                                 </svg>
                             </div>
-                            <div class="flex-1 ml-4 text-left">
+                            <div class="flex-1 min-w-0 ml-3 sm:ml-4 text-left">
                                 <h3 id="calculators-rb-title" data-i18n="mortgageCalculators.cards.rentbuy.title" class="text-lg font-semibold text-gray-900 mb-1">{dict.mortgageCalculators?.cards?.rentbuy?.title || 'Rent vs Buy Calculator'}</h3>
                                 <p id="calculators-rb-desc" data-i18n="mortgageCalculators.cards.rentbuy.description" class="text-sm text-gray-600">{dict.mortgageCalculators?.cards?.rentbuy?.description || 'Compare monthly costs and long-term savings of renting versus buying'}</p>
                             </div>
-                            <div class="flex items-center justify-center ml-4">
+                            <div class="hidden min-[400px]:flex items-center justify-center shrink-0 ml-2 sm:ml-4">
                                 <div class="w-8 h-8 bg-gray-200 rounded-full flex items-center justify-center">
                                     <svg class="w-4 h-4 text-black" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
@@ -190,7 +190,7 @@ const esB64 = toB64(es);
                     </a>
 
                     <!-- Calculator 5 - Home Valuation Tool -->
-					<button id="openValuationModal" class="bg-white p-6 rounded-xl shadow-sm cursor-pointer transition-all duration-300 hover:shadow-md hover:bg-gray-50 border-2 border-transparent hover:border-orange-600 block w-full">
+					<button id="openValuationModal" class="bg-white p-4 sm:p-6 rounded-xl shadow-sm cursor-pointer transition-all duration-300 hover:shadow-md hover:bg-gray-50 border-2 border-transparent hover:border-orange-600 block w-full">
 						<div class="flex items-center">
 							<!-- Icon on the left -->
 							<div class="w-12 h-12 bg-orange-100 rounded-lg flex items-center justify-center flex-shrink-0">
@@ -200,13 +200,13 @@ const esB64 = toB64(es);
 							</div>
 							
 							<!-- Content in the center -->
-							<div class="flex-1 ml-4 text-left">
+							<div class="flex-1 min-w-0 ml-3 sm:ml-4 text-left">
 								<h3 id="calculators-hv-title" data-i18n="mortgageCalculators.cards.valuation.title" class="text-lg font-semibold text-gray-900 mb-1">{dict.mortgageCalculators?.cards?.valuation?.title || 'Home Valuation Tool'}</h3>
 								<p id="calculators-hv-desc" data-i18n="mortgageCalculators.cards.valuation.description" class="text-sm text-gray-600">{dict.mortgageCalculators?.cards?.valuation?.description || "Get an instant estimate of your property's current market value"}</p>
 							</div>
 							
 							<!-- Arrow positioned center-right -->
-							<div class="flex items-center justify-center ml-4">
+							<div class="hidden min-[400px]:flex items-center justify-center shrink-0 ml-2 sm:ml-4">
 								<div class="w-8 h-8 bg-gray-200 rounded-full flex items-center justify-center">
 									<svg class="w-4 h-4 text-black" fill="none" stroke="currentColor" viewBox="0 0 24 24">
 										<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
