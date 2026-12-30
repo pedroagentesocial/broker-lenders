@@ -1,5 +1,12 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    {
+      "source": "/:ruta((?!api/|_actions/|_server-islands/|_astro/|_vercel/|_image|\\.well-known/)(?:[^/]+/)*[^/.]+)",
+      "destination": "/:ruta/",
+      "permanent": true
+    }
+  ],
   "headers": [
     {
       "source": "/(.*)",
