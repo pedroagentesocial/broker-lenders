@@ -1,7 +1,6 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import RealtorsHero from '../components/realtors/Hero.astro';
-import LogoMarquee from '../components/realtors/LogoMarquee.astro';
 import PainPoints from '../components/realtors/PainPoints.astro';
 import Services from '../components/realtors/Services.astro';
 import StatsCounters from '../components/realtors/StatsCounters.astro';
@@ -13,12 +12,6 @@ import MobileFloatingCTA from '../components/realtors/MobileFloatingCTA.astro';
 import en from '../translations/realtors/en.json';
 import es from '../translations/realtors/es.json';
 
-const brokerageLogos = Array.from({ length: 10 }, (_, i) => ({
-  src: `/brokerages/placeholder-${i + 1}.svg`,
-  alt: `Brokerage ${i + 1} logo`,
-  name: `Brokerage ${i + 1}`,
-}));
-
 import { langDePagina } from '../lib/lang';
 // Se arma en el servidor en el idioma de `?lang=`, para que Google reciba el
 // español ya escrito. Los scripts de la página siguen cambiando idioma sin recargar.
@@ -26,8 +19,8 @@ export const prerender = false;
 
 const lang = langDePagina(Astro);
 const dict = lang === 'es' ? es : en;
-// Los testimonios y casos de muestra siguen en el JSON, pero no se mandan al navegador.
-const sinMuestras = ({ testimonials, caseStudies, ...resto }: Record<string, unknown>) => resto;
+// Los testimonios, casos y logos de muestra siguen en el JSON, pero no se mandan al navegador.
+const sinMuestras = ({ testimonials, caseStudies, marquee, ...resto }: Record<string, unknown>) => resto;
 const enB64 = Buffer.from(JSON.stringify(sinMuestras(en))).toString('base64');
 const esB64 = Buffer.from(JSON.stringify(sinMuestras(es))).toString('base64');
 
@@ -84,7 +77,8 @@ const orgJsonLd = {
   <script type="application/ld+json" is:inline set:html={JSON.stringify(orgJsonLd)} slot="head" />
   <RealtorsHero />
 
-  <LogoMarquee logos={brokerageLogos} />
+  {/* Franja de firmas: eran logos de relleno. Fuera hasta tener firmas reales que lo autoricen (Pedro, 30-dic-2026).
+      Sigue en components/realtors/LogoMarquee.astro. */}
 
   <PainPoints />
 
