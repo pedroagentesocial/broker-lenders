@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-30T18:55:13.053Z",
-  "asOf": "2026-12-29",
+  "timestamp": "2026-12-31T19:20:08.262Z",
+  "asOf": "2026-12-30",
   "source": {
     "name": "ICE Mortgage Technology (Optimal Blue) — OBMMI",
     "via": "FRED, Federal Reserve Bank of St. Louis",
@@ -10,163 +10,163 @@
   },
   "national": {
     "30-year-fixed": {
-      "rate": "7.256%"
+      "rate": "7.216%"
     },
     "15-year-fixed": {
-      "rate": "6.544%"
+      "rate": "6.598%"
     },
     "30-year-fha": {
-      "rate": "7.020%"
+      "rate": "7.050%"
     },
     "30-year-va": {
-      "rate": "6.815%"
+      "rate": "6.783%"
     },
     "30-year-usda": {
-      "rate": "7.070%"
+      "rate": "7.106%"
     },
     "30-year-jumbo": {
-      "rate": "7.544%"
+      "rate": "7.223%"
     }
   },
   "states": {
     "utah": {
       "30-year-fixed": {
-        "rate": "7.256%"
+        "rate": "7.216%"
       },
       "15-year-fixed": {
-        "rate": "6.544%"
+        "rate": "6.598%"
       },
       "30-year-fha": {
-        "rate": "7.020%"
+        "rate": "7.050%"
       },
       "30-year-va": {
-        "rate": "6.815%"
+        "rate": "6.783%"
       },
       "30-year-usda": {
-        "rate": "7.070%"
+        "rate": "7.106%"
       },
       "30-year-jumbo": {
-        "rate": "7.544%"
+        "rate": "7.223%"
       }
     },
     "idaho": {
       "30-year-fixed": {
-        "rate": "7.256%"
+        "rate": "7.216%"
       },
       "15-year-fixed": {
-        "rate": "6.544%"
+        "rate": "6.598%"
       },
       "30-year-fha": {
-        "rate": "7.020%"
+        "rate": "7.050%"
       },
       "30-year-va": {
-        "rate": "6.815%"
+        "rate": "6.783%"
       },
       "30-year-usda": {
-        "rate": "7.070%"
+        "rate": "7.106%"
       },
       "30-year-jumbo": {
-        "rate": "7.544%"
+        "rate": "7.223%"
       }
     },
     "nevada": {
       "30-year-fixed": {
-        "rate": "7.256%"
+        "rate": "7.216%"
       },
       "15-year-fixed": {
-        "rate": "6.544%"
+        "rate": "6.598%"
       },
       "30-year-fha": {
-        "rate": "7.020%"
+        "rate": "7.050%"
       },
       "30-year-va": {
-        "rate": "6.815%"
+        "rate": "6.783%"
       },
       "30-year-usda": {
-        "rate": "7.070%"
+        "rate": "7.106%"
       },
       "30-year-jumbo": {
-        "rate": "7.544%"
+        "rate": "7.223%"
       }
     },
     "california": {
       "30-year-fixed": {
-        "rate": "7.256%"
+        "rate": "7.216%"
       },
       "15-year-fixed": {
-        "rate": "6.544%"
+        "rate": "6.598%"
       },
       "30-year-fha": {
-        "rate": "7.020%"
+        "rate": "7.050%"
       },
       "30-year-va": {
-        "rate": "6.815%"
+        "rate": "6.783%"
       },
       "30-year-usda": {
-        "rate": "7.070%"
+        "rate": "7.106%"
       },
       "30-year-jumbo": {
-        "rate": "7.544%"
+        "rate": "7.223%"
       }
     },
     "texas": {
       "30-year-fixed": {
-        "rate": "7.256%"
+        "rate": "7.216%"
       },
       "15-year-fixed": {
-        "rate": "6.544%"
+        "rate": "6.598%"
       },
       "30-year-fha": {
-        "rate": "7.020%"
+        "rate": "7.050%"
       },
       "30-year-va": {
-        "rate": "6.815%"
+        "rate": "6.783%"
       },
       "30-year-usda": {
-        "rate": "7.070%"
+        "rate": "7.106%"
       },
       "30-year-jumbo": {
-        "rate": "7.544%"
+        "rate": "7.223%"
       }
     },
     "florida": {
       "30-year-fixed": {
-        "rate": "7.256%"
+        "rate": "7.216%"
       },
       "15-year-fixed": {
-        "rate": "6.544%"
+        "rate": "6.598%"
       },
       "30-year-fha": {
-        "rate": "7.020%"
+        "rate": "7.050%"
       },
       "30-year-va": {
-        "rate": "6.815%"
+        "rate": "6.783%"
       },
       "30-year-usda": {
-        "rate": "7.070%"
+        "rate": "7.106%"
       },
       "30-year-jumbo": {
-        "rate": "7.544%"
+        "rate": "7.223%"
       }
     },
     "colorado": {
       "30-year-fixed": {
-        "rate": "7.256%"
+        "rate": "7.216%"
       },
       "15-year-fixed": {
-        "rate": "6.544%"
+        "rate": "6.598%"
       },
       "30-year-fha": {
-        "rate": "7.020%"
+        "rate": "7.050%"
       },
       "30-year-va": {
-        "rate": "6.815%"
+        "rate": "6.783%"
       },
       "30-year-usda": {
-        "rate": "7.070%"
+        "rate": "7.106%"
       },
       "30-year-jumbo": {
-        "rate": "7.544%"
+        "rate": "7.223%"
       }
     }
   }
